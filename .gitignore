@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.avi
+.DS_Store
