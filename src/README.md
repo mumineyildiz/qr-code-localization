@@ -1,5 +1,7 @@
-# Kod
+# Source code
 
-Kaynak proje sonuç raporunda Python, OpenCV, pyzbar, qrcode, numpy, imutils ve Aiphile bildirilmektedir. Ancak gerçek kaynak kodlar bu dosyalarla birlikte verilmediği için burada oluşturulan `qr_reader_demo.py` **özgün uygulamanın kopyası değildir**; yalnızca belgede geçen QR okuma işini gösteren yeni ve bağımsız bir örnektir.
+- `legacy/qr_kod_asil_okuma.py`: original uploaded script, unchanged bytes and normalized filename.
+- `legacy/Aiphile.py`: original third-party helper; attribution retained.
+- `qr_reader_demo.py`: existing independent demo from the initial repository, not original project code.
 
-Gerçek proje dosyaları getirildiğinde bu klasör altında modül yapısı korunarak aktarılmalı ve kodun kaynağı belirtilmelidir.
+The legacy main script imports `Aiphile` from the same directory. Read `../docs/code_review.md` before execution. This update organizes sources and research documentation; it does not implement or validate the proposed improved method.

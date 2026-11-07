@@ -1,0 +1,6 @@
+# Historical imports; versions were not supplied or validated.
+# Linux runtime also needs libzbar0; GUI use needs a desktop.
+opencv-python
+numpy
+pyzbar
+imutils

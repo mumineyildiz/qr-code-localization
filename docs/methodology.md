@@ -1,20 +1,16 @@
-# Kaynak rapora dayalı yöntem özeti
+# Methodology and implementation status
 
-1. **Kat planı:** Konumlar piksel tabanlı bir 2B matris/harita üzerinde işaretlenmiştir.
-2. **QR üretimi:** Python `qrcode` ile `(x, y)` konum verileri taşıyan QR kodlar hazırlanmıştır.
-3. **Görüntü toplama:** Raspberry Pi ve Pi Kamera kullanılmıştır.
-4. **Ön işleme:** Gri tonlama, `medianBlur`, `GaussianBlur`, eşikleme/ikili görüntüye dönüştürme uygulanmıştır.
-5. **Algılama:** `pyzbar` ile QR çözümlenmesi; raporda ayrıca `Aiphile` ve köşe tespiti yer alır.
-6. **Takip:** QR işaretçinin köşeleri çevresinde ROI tanımı ve optik akış kullanımı raporlanmıştır.
-7. **Yön belirleme:** QR kod merkezi ve kamera görüntü merkezi, QR eksenlerinin dönmesi, sonraki hedefe doğru ok çizimi ele alınmıştır.
-8. **Navigasyon:** Konum bilgisi taşıyan QR noktalarını izleyerek hedef QR koda ulaşma ve ekranda varış bilgisini gösterme anlatılmıştır.
+## Historical implementation
+The archived main script uses OpenCV camera capture, Pyzbar payload decoding, Lucas–Kanade optical flow and exploratory Harris/threshold/perspective operations. AiPhile provides drawing helpers. See `code_review.md` for defects that prevent interpreting it as a reliable complete pipeline.
 
-Bu özet, kaynakta anlatılan adımları yansıtır; algoritmanın eksiksiz kaynak kodunu veya yeniden üretilebilir gerçek deney koşullarını temsil etmez.
+## Proposed method — not yet implemented
+1. Detect candidate QR regions on clean camera frames.
+2. Attempt direct payload decoding.
+3. Track candidate corners between consecutive frames with forward/backward and geometric consistency checks.
+4. On failure, attempt ROI rectification and a bounded set of preprocessing variants.
+5. Validate decoded content against independent ground truth during evaluation.
+6. Invalidate tracked identity after loss, inconsistent geometry or ambiguous reassociation.
+7. Log actual decode events separately from track predictions and cached payloads.
 
-## Aktarım öncesi gerekli bilgiler
-- QR payload formatı ve geçerli harita koordinat sistemi
-- Gerçek algoritmaya ait Python modülleri ve sürümleri
-- Kamera kalibrasyonu, montaj konumu ve dönüşüm bağıntıları
-- Kat planı kullanım izni
-- Görsellerin izinleri ve anonimleştirilmesi
-- Mevcut ölçümler ile tekrar üretme yönergesi
+## Application interface
+A verified QR identifier may confirm a topological hospital waypoint. Route planning, motor control, obstacle avoidance, voice interaction and wheelchair validation are outside the decoding benchmark. Legacy script has no complete implementation of these interfaces.

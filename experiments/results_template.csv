@@ -1,1 +1,2 @@
 sequence_id,qr_condition,lighting_lux,angle_deg,distance_cm,motion_state,frames_total,frames_decoded,decode_success_rate,latency_ms,route_success,notes
+

@@ -1,0 +1,1 @@
+sequence_id,frame_index,video_time_s,method,marker_id,event_type,decoded_payload,correct_payload,processing_ms,tracking_valid

@@ -1,64 +1,49 @@
-# QR Code Localization — QR Kod ile Konum Belirleme
+# QR Code Reading Reliability for Indoor Assistive Navigation
 
-**TÜBİTAK 2209-A öğrenci araştırma projesi (2023–2024)**  
-**Yürütücü:** Arzu Coşgun  
-**Danışman:** Arş. Gör. Dr. Mümine Yıldız  
-**Kurum:** Necmettin Erbakan Üniversitesi  
-**Proje dönemi:** 29.09.2023–29.12.2024
+**Research focus:** reliable QR payload decoding from moving-camera sequences. Hospital wayfinding is the intended application context, not a clinically validated navigation result.
 
-## Proje özeti
-Bu çalışmada hastane, okul ve kütüphane gibi iç mekânlarda, yerleştirilmiş QR kodlardan **konum belirleme ve hedefe yönelik yönlendirme** gerçekleştirilmesi araştırılmıştır. QR kodlar, bir kat planı üzerine konumlandırılmış noktaların koordinat bilgisini taşır. Raspberry Pi kamera ile okunan QR kodlar yardımıyla kullanıcının konumunu saptama ve hedefe doğru adım adım yol gösterme amaçlanır.
+**Project:** QR Code Localization — QR Kod ile Konum Belirleme  
+**Student researcher:** Arzu Coşgun  
+**Advisor:** Arş. Gör. Dr. Mümine Yıldız  
+**Institution:** Necmettin Erbakan University
 
-**Kaynak sonuç raporunda bildirilen çalışmalar:** QR kod üretimi ve kamera ile okunması; gri tonlama, Gaussian/median bulanıklaştırma, eşikleme ve köşe tespiti; pyzbar ve Aiphile ile tespit/çözümleme; optik akış ve ROI kullanımı; QR kod merkezi ve görüntü merkezi üzerinden yön çizimi; hastane kat planına yerleştirilmiş QR noktalarıyla hedefe yönlendirme.
+## Research question
+Can a confidence-controlled combination of QR-region tracking, perspective rectification and adaptive preprocessing improve correct payload decoding during a marker passage, at an acceptable computational cost?
 
-Bu depo, **mevcut projenin teknik dokümantasyonu için hazırlanmış bir iskelet** sunar. Kaynak rapordaki asıl Python dosyaları, fotoğraflar, kat planları ve deney ölçümleri bu pakette bulunmaz; aktarılmadan önce izinleri ve içerikleri doğrulanmalıdır. `src/` altındaki örnek kodlar özgün proje kodu değildir.
+This is a research hypothesis. Comparative improvement has **not yet been demonstrated**. The original scripts are archived unchanged; the proposed pipeline is not implemented by this update.
 
-## Sistem akışı
+## Repository contents
+| Location | Contents |
+|---|---|
+| `src/legacy/` | Original uploaded Python files, including the third-party AiPhile helper |
+| `src/qr_reader_demo.py` | Previously added independent demo; not the original algorithm |
+| `reports/2242/` | Selected original QR-HYS reports and working notes |
+| `data/raw/2242/` | Seven historical videos: floor-camera, QR-reader screen recordings and external robot demonstrations |
+| `data/manifests/2242_assets.json` | Original archive paths, sizes and SHA-256 checksums |
+| `docs/research_scope.md` | Scope, hypothesis and permissible claims |
+| `docs/code_review.md` | Known issues in the historical code |
+| `experiments/` | Proposed evaluation protocol and empty annotation templates |
 
-```text
-Konum bilgisi içeren QR işaretçiler + kat planı
-                    ↓
-       Raspberry Pi + Pi Camera
-                    ↓
-  Görüntü ön işleme ve QR kod tespiti
-                    ↓
-  QR içeriğinden (x,y) konum okuma
-                    ↓
- QR merkezi / kamera merkezi ve yönelim
-                    ↓
-    Hedefe yönelik rota ve yön oku
-```
+## Historical context
+The TÜBİTAK 2242 QR-HYS work describes hospital assistance using floor QR markers, a mobile application and a proposed wheelchair architecture. The related 2209-A project investigates QR-based indoor localization. Historical records include a small robot prototype and QR reading demonstrations. These do not establish full-size autonomous wheelchair performance or accessibility outcomes with users.
 
-## Kullanılan teknolojiler (sonuç raporuna göre)
-Python, Raspberry Pi, Pi Kamera, OpenCV (`cv2`), `qrcode`, `numpy`, `pyzbar`, `imutils`, Aiphile; ayrıca optik akış ve ROI yaklaşımları. Raporda Raspberry Pi üzerinde Ubuntu 18.04 kurulduğu belirtilmiştir. Bu tarihsel ortam güncel kurulum önerisi değildir.
-
-## Bulguların kapsamı
-Sonuç raporu, QR işaretçilerin okunup kat planında hedefe yönlendirme için kullanıldığını bildirmektedir. Bu iskelet **nicel konum hata oranı, QR okuma yüzdesi veya rota süresi gibi doğrulanmamış başarı değerleri iddia etmez**. Ayrıntılı yöntem için `docs/methodology.md`, doğrulama ihtiyaçları için `experiments/README.md` dosyasına bakın.
-
-## Dosyalar
-- `docs/`: kaynak tabanlı proje özeti, yöntem, kaynak envanteri
-- `src/`: özgün kodlar buraya aktarılacak; ayrıca **yeni, örnek** QR kod tarama betiği
-- `experiments/`: test protokolü ve boş sonuç şablonu
-- `data/`: yalnızca izinli anonim/temsili harita ve QR veri örnekleri
-- `reports/`: özgün 2209-A belgeleri için aktarım yönergesi
-- `figures/`: erişim izni verilen proje görüntüleri
-
-## Çalıştırılabilir örnek
-`src/qr_reader_demo.py` yalnızca **yeni hazırlanmış basit bir başlangıç örneğidir**; kaynak projede kullanılmış özgün algoritma değildir.
+## Code and environment
+Historical code only:
 
 ```bash
-python3 -m pip install -r requirements-demo.txt
-python3 src/qr_reader_demo.py --camera 0
+python3 -m venv .venv
+source .venv/bin/activate
+sudo apt-get install libzbar0
+python -m pip install -r requirements-legacy.txt
+python src/legacy/qr_kod_asil_okuma.py
 ```
 
-Kamera erişimi ve OpenCV kurulumu sisteminize bağlıdır. Gerçek proje kodları getirildiğinde bunların bağımlılıkları ayrıca belgelenmelidir.
+The script opens camera 0 and GUI windows. Known runtime and tracking defects are documented in `docs/code_review.md`; this is an archival invocation, not a validated benchmark. Press `q` to quit. Original scripts require a desktop/camera; do not use them to control a wheelchair.
 
-## Veri ve paylaşım notu
-Kaynak raporda Konya Meram Devlet Hastanesi kat planının kullanıldığı belirtiliyor. Kat planının paylaşımı için izin ve güvenlik değerlendirmesi yapılmadan **özgün planı veya kurum içi konum bilgilerini kamuya açık depoya eklemeyin**.
+The separate demo uses `requirements-demo.txt`. No tested historical dependency lockfile was supplied.
 
-## Kaynak belgeler
-- `2209_proje.docx` — TÜBİTAK 2209-A araştırma önerisi (2023 yılı 1. dönem)
-- `QR_Kod_ile_Konum_Belirleme.pdf` — araştırma önerisi PDF
-- `2209_rapor (1).docx` — proje sonuç raporu
+## Evaluation status
+No benchmark results are claimed. Track predictions and cached identities must never be counted as fresh decoded payloads. Use independently labelled marker passages and compare identical frames across methods. See `experiments/README.md`.
 
-Bu belgeler başlangıç paketinin hazırlanmasında incelenmiştir; ham dosyalar otomatik olarak yayımlanmamıştır.
+## Source provenance and rights
+Source files are preserved with checksums. Unrelated projects, team contact sheets, incomplete downloads, third-party reference PDFs and obvious duplicate video containers were excluded. Historical reports may contain third-party figures and draft claims. Their inclusion in this private research repository does not grant redistribution rights. See `LICENSE-NOTE.md` and `docs/source_manifest.md`.

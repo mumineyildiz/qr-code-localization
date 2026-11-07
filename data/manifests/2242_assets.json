@@ -1,0 +1,92 @@
+[
+  {
+    "path": "reports/2242/QR_HYS_report.pdf",
+    "source": "2242/Raporlar/İlteriş_Feza_Takımı.pdf",
+    "bytes": 1196599,
+    "sha256": "f99d899709e377c80e9ee7851ed31c36df36afeaaae8f340bb6c6f37d92bfabd"
+  },
+  {
+    "path": "reports/2242/QR_project_report.docx",
+    "source": "2242/Raporlar/QR_Proje_raporu.docx",
+    "bytes": 2284785,
+    "sha256": "0ed7ebf0c1fe491da16c9fc6764f27430609e0284f900fb5229fbba6e4851bf5"
+  },
+  {
+    "path": "reports/2242/mobile_application_report.docx",
+    "source": "2242/Raporlar/MobileUygulamaRaporu(1).docx",
+    "bytes": 563919,
+    "sha256": "83f70236c9e090fd1ff86515eb688672e9c5155ce2153a0565d38cdc22c5f332"
+  },
+  {
+    "path": "reports/2242/mechanical_design_notes.docx",
+    "source": "2242/Raporlar/Proje_Rapor.docx",
+    "bytes": 1536027,
+    "sha256": "70d732849e22c126e63602475cc7d1820c64a2de63b0985d9592f41631950c86"
+  },
+  {
+    "path": "reports/2242/findings_notes.txt",
+    "source": "2242/Raporlar/bulgu.txt",
+    "bytes": 4114,
+    "sha256": "42c6d4afdb6ad0bfe7c6b1a4a6e933242e1cc7da81cc876b0862f83448e8847b"
+  },
+  {
+    "path": "reports/2242/discussion_notes.txt",
+    "source": "2242/Raporlar/tartışma_not.txt",
+    "bytes": 417,
+    "sha256": "6cf87d813f7c6d96ae20251d5e47cab67546c337d00237ad20a4f76a8a7a40e7"
+  },
+  {
+    "path": "src/legacy/qr_kod_asil_okuma.py",
+    "source": "uploaded_python/01-qr_kod_as-l_okuma.py",
+    "bytes": 7488,
+    "sha256": "da0b006b9a626a6e0303339ad10e83504cb5dbf69295d8275319c02c42cce179"
+  },
+  {
+    "path": "src/legacy/Aiphile.py",
+    "source": "uploaded_python/02-Aiphile.py",
+    "bytes": 8834,
+    "sha256": "4a4e41bb46944f40445a4e298805b5852b1003cd22eff514d92b3a20400f28f9"
+  },
+  {
+    "path": "data/raw/2242/qr_floor_video10.mp4",
+    "source": "2242/sunum/videolar/video10.mp4",
+    "bytes": 6452082,
+    "sha256": "74db36c6fe4b960624c228761aaa6c87ad5effc08e0d254d3f1117ca9430047e"
+  },
+  {
+    "path": "data/raw/2242/qr_floor_video11.mp4",
+    "source": "2242/sunum/videolar/video11.mp4",
+    "bytes": 7330841,
+    "sha256": "0a1bdd7087a9774fd34ac136558c1e4313a16869de6921ff5c341c9e4f942dd2"
+  },
+  {
+    "path": "data/raw/2242/qr_reader_single.mp4",
+    "source": "2242/sunum/videolar/WhatsApp Video 2023-03-19 at 19.49.39.mp4",
+    "bytes": 4317570,
+    "sha256": "c4547141c5b98d6b9de80957f1ba46609fe9479b25eb3757c30e8b4199a8f914"
+  },
+  {
+    "path": "data/raw/2242/qr_reader_multiple.mp4",
+    "source": "2242/sunum/videolar/WhatsApp Video 2023-03-19 at 19.49.39 (1).mp4",
+    "bytes": 3610098,
+    "sha256": "98b903204c31f28e3e12e3c34f5b4b70c3fb1cf7520dc78e2b761e76b0fa4f67"
+  },
+  {
+    "path": "data/raw/2242/robot_demo_01.mp4",
+    "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.04.mp4",
+    "bytes": 1641144,
+    "sha256": "3911993613f6ea982e7f0a9d022d6f9196bdd3a2926bb86e24621fab8e73ea19"
+  },
+  {
+    "path": "data/raw/2242/robot_demo_02.mp4",
+    "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.17.mp4",
+    "bytes": 4512564,
+    "sha256": "f0dcab620e75ed07a57f273786a955ed53c64c71468d45a3507ca5bd3df341b3"
+  },
+  {
+    "path": "data/raw/2242/robot_demo_03.mp4",
+    "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.41.mp4",
+    "bytes": 1668808,
+    "sha256": "163c63a35eefb260b0e8c7508e28ce40e3279e524172fc2e3047421f52e8c5ef"
+  }
+]

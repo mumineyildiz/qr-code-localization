@@ -1,9 +1,9 @@
-# Kaynak belge envanteri
+# Source inventory
 
-| Kaynak | Tür | Kapsam |
-|---|---|---|
-| `2209_proje.docx` | TÜBİTAK 2209-A başvuru | Amaç, gerekçe, önerilen yöntem ve iş planı |
-| `QR_Kod_ile_Konum_Belirleme.pdf` | Başvuru PDF | QR işaretçiler, görüntü iyileştirme ve rota planlama yöntemi |
-| `2209_rapor (1).docx` | Sonuç raporu | Raspberry Pi ve Pi Kamera, tespit algoritması, hastane kat planı ve sonuç anlatımı |
+Original archive: `2242.zip`. Exact selected-file provenance and SHA-256 checksums are in `../data/manifests/2242_assets.json`.
 
-Kaynaklar kullanıcıya ait proje materyallerinde bulunmuştur. Başlangıç paketine ham raporlar ve görseller dahil edilmemiştir. Depoya aktarılmadan önce öğrencinin onayı ve kurum/harita paylaşım kısıtları kontrol edilmelidir.
+Included: four QR-HYS-related reports, two text working notes, two original Python files and seven relevant video recordings. Normalized names preserve source bytes. Excluded: unrelated projects, team contact sheets, reference publications, incomplete downloads, electronics-CAD demonstration and apparent duplicate video containers.
+
+The 2209-A proposal, proposal PDF and final report were referenced by the previous repository documentation; their raw files are not part of this 2242 import.
+
+Use `evidence_audit.md` to interpret historical numerical statements and `research_scope.md` for the current research question. Historical reports are sources, not authoritative benchmark results.
