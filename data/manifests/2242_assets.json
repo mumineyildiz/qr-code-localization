@@ -88,5 +88,53 @@
     "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.41.mp4",
     "bytes": 1668808,
     "sha256": "163c63a35eefb260b0e8c7508e28ce40e3279e524172fc2e3047421f52e8c5ef"
+  },
+  {
+    "source": "2242/Raporlar/2.hafta_2242.projesi.docx",
+    "path": "reports/2242/2.hafta_2242.projesi.docx",
+    "bytes": 791394,
+    "sha256": "2683295a7d9da080c7cfb1a6bc447ba6d57e783a78ff4c21f88e22db404b7063"
+  },
+  {
+    "source": "2242/Raporlar/haritalama.docx",
+    "path": "reports/2242/haritalama.docx",
+    "bytes": 567280,
+    "sha256": "00e25533f56db97386787351883b29c3f65031bb35ef5804ca689ce56b2cb5a0"
+  },
+  {
+    "source": "2242/Raporlar/Navigasyon sistemleri dış mekanlarda kullanım için çok kullanışlı iken iç mekanlarda yetersiz kalmaktadır.docx",
+    "path": "reports/2242/navigasyon_taslak_notu.docx",
+    "bytes": 13322,
+    "sha256": "4ecf98793b26027e33e6fd1ff5939ef2b7dd0c7c8e7d9de5c0333fb399f83d92"
+  },
+  {
+    "source": "2242/rapor_foto/uygulama2.jpg",
+    "path": "figures/2242/mobile_app_prototype.jpg",
+    "bytes": 29147,
+    "sha256": "5024dc56eb14c9b68e3e698b5ed16a003950f1e8ab3a4fbfa80aeb2209207b1d"
+  },
+  {
+    "source": "2242/rapor_foto/veri1.jpg",
+    "path": "figures/2242/qr_output_timing_example_1.jpg",
+    "bytes": 15522,
+    "sha256": "81ef608f3f0b3fd28d2c06b5e82c98483b711e58b6e0e6c61785d4faf03ae132"
+  },
+  {
+    "source": "2242/rapor_foto/veri2.jpg",
+    "path": "figures/2242/qr_output_timing_example_2.jpg",
+    "bytes": 16788,
+    "sha256": "1e85692be1fda4c2f938e31ad21b650089e2074195696983fba53ad7c2d365a7"
+  },
+  {
+    "source": "2242/rapor_foto/WhatsApp Image 2023-05-17 at 22.54.46.jpeg",
+    "path": "figures/2242/qr_marker_example.jpeg",
+    "bytes": 22427,
+    "sha256": "b03e1237f678f570b19a90bab4e26ec12b68ba8f68990ee5207f5837332b7d9f"
+  },
+  {
+    "source": "2242/rapor_foto/şablon.jpg",
+    "path": "figures/2242/navigation_flowchart.jpg",
+    "bytes": 14214,
+    "sha256": "2c81e80c7e975a88f6ed16417d143fd8c4a0ceec52d340ab213b78dc78e6a1b2"
   }
 ]

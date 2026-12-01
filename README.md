@@ -18,6 +18,8 @@ This is a research hypothesis. Comparative improvement has **not yet been demons
 | `src/legacy/` | Original uploaded Python files, including the third-party AiPhile helper |
 | `src/qr_reader_demo.py` | Previously added independent demo; not the original algorithm |
 | `reports/2242/` | Selected original QR-HYS reports and working notes |
+| `reports/2209/` | Original TÜBİTAK 2209-A proposal PDF |
+| `figures/2242/` | Historical project figures, including a QR marker and prototype app screenshot |
 | `data/raw/2242/` | Seven historical videos: floor-camera, QR-reader screen recordings and external robot demonstrations |
 | `data/manifests/2242_assets.json` | Original archive paths, sizes and SHA-256 checksums |
 | `docs/research_scope.md` | Scope, hypothesis and permissible claims |
