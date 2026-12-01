@@ -1,0 +1,1540 @@
+{
+  "source_archive": "arzu qr code navigation.zip",
+  "file_count": 232,
+  "files": [
+    {
+      "source": "2209_rapor (1).docx",
+      "path": "reports/2209/2209_rapor (1).docx",
+      "bytes": 7897043,
+      "sha256": "c38d58f509a5635083062d4141d90bc24bf483acbd112e027e30a0d49906c0a7"
+    },
+    {
+      "source": "2209_proje.docx",
+      "path": "reports/2209/2209_proje.docx",
+      "bytes": 4956998,
+      "sha256": "24acdb3fb75d542ec46f083535fe7fbf702eeee4a844d59c30ea5b7699815afc"
+    },
+    {
+      "source": "2242/2242-proje_rehberi_2020.pdf",
+      "path": "reports/2242/materials/2242-proje_rehberi_2020.pdf",
+      "bytes": 1534916,
+      "sha256": "2b0b661e54e5fcd66a988882affe2cceb84f6a822dc587cd74bc3a17a1d31926"
+    },
+    {
+      "source": "2242/2242_2024/1. DERS  GRAFOLOJİYE GİRİŞ.pdf",
+      "path": "archive/2242/2242_2024/1. DERS  GRAFOLOJİYE GİRİŞ.pdf",
+      "bytes": 1050368,
+      "sha256": "81600620a28a10b1aa3e7159b9d6c57084ff3419deaebdb571e8e25b8c6a2d4d"
+    },
+    {
+      "source": "2242/2242_2024/TAKIM BİLGİSİ.docx",
+      "path": "archive/2242/2242_2024/TAKIM BİLGİSİ.docx",
+      "bytes": 234731,
+      "sha256": "205cafdc4ace78e3240499ba5d623451059b55bbd36009036269126d9c9dbdcb"
+    },
+    {
+      "source": "2242/2242_2024/WhatsApp Image 2024-02-15 at 00.16.01.jpeg",
+      "path": "archive/2242/2242_2024/WhatsApp Image 2024-02-15 at 00.16.01.jpeg",
+      "bytes": 25156,
+      "sha256": "c78e1db253df7661a90db59d5df9dfa87028adb24da9a5310ad059f0944780ef"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_ Takım Bilgisi Takımımız 2022 yılında Necmettin Erbakan Üniversitesi‘nde Mekatronik Mühendiliği 2.sınıf öğrencileri tarafından kurulmuştur. takımımız şuan Mekatronik Mühendisliği öğrencile.pdf (1).opdownload",
+      "path": "archive/workspace_artifacts/2242/2242_2024/İLTERİŞ_ Takım Bilgisi Takımımız 2022 yılında Necmettin Erbakan Üniversitesi‘nde Mekatronik Mühendiliği 2.sınıf öğrencileri tarafından kurulmuştur. takımımız şuan Mekatronik Mühendisliği öğrencile.pdf (1).opdownload",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_ Takım Bilgisi Takımımız 2022 yılında Necmettin Erbakan Üniversitesi‘nde Mekatronik Mühendiliği 2.sınıf öğrencileri tarafından kurulmuştur. takımımız şuan Mekatronik Mühendisliği öğrencile.pdf.opdownload",
+      "path": "archive/workspace_artifacts/2242/2242_2024/İLTERİŞ_ Takım Bilgisi Takımımız 2022 yılında Necmettin Erbakan Üniversitesi‘nde Mekatronik Mühendiliği 2.sınıf öğrencileri tarafından kurulmuştur. takımımız şuan Mekatronik Mühendisliği öğrencile.pdf.opdownload",
+      "bytes": 16889,
+      "sha256": "c81f6e7cd7309579b6308dd2f53d5b5ba1ad9ace8e7dbf4608104c014c22cebf"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_FEZA.pdf",
+      "path": "archive/2242/2242_2024/İLTERİŞ_FEZA.pdf",
+      "bytes": 1128896,
+      "sha256": "6f1e8c9f65edcb846a0555ed13181b640553a28f12e29b91f40d5d71790302d7"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_PsikoAnaliz(2).pdf",
+      "path": "archive/2242/2242_2024/İLTERİŞ_PsikoAnaliz(2).pdf",
+      "bytes": 141051,
+      "sha256": "17cb6ac80a0f52f011c621dc3672053983e014620f6138f4eea4ed37b79599c1"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_PsikoAnaliz(3).pdf",
+      "path": "archive/2242/2242_2024/İLTERİŞ_PsikoAnaliz(3).pdf",
+      "bytes": 167459,
+      "sha256": "b496a4f92251f3c7bcf2eaa5fc029746bbb240aaf1d520dbe4851dc689c4f9a9"
+    },
+    {
+      "source": "2242/2242_2024/İLTERİŞ_PsikoAnaliz.pdf",
+      "path": "archive/2242/2242_2024/İLTERİŞ_PsikoAnaliz.pdf",
+      "bytes": 177808,
+      "sha256": "f8b8e97cc9aa5b6398086081030effbb6f60e968ca46e1768b05b7f4e0183645"
+    },
+    {
+      "source": "2242/proje_yazma_sablonu (1).docx",
+      "path": "reports/2242/materials/proje_yazma_sablonu (1).docx",
+      "bytes": 19334,
+      "sha256": "57b1d12f5908e3c88e27f44018fd03c31f5afa2fa5a13bff2b70d390cd0bcd4a"
+    },
+    {
+      "source": "2242/Raporlar/2.hafta_2242.projesi.docx",
+      "path": "reports/2242/2.hafta_2242.projesi.docx",
+      "bytes": 791394,
+      "sha256": "2683295a7d9da080c7cfb1a6bc447ba6d57e783a78ff4c21f88e22db404b7063"
+    },
+    {
+      "source": "2242/Raporlar/bulgu.txt",
+      "path": "reports/2242/findings_notes.txt",
+      "bytes": 4114,
+      "sha256": "42c6d4afdb6ad0bfe7c6b1a4a6e933242e1cc7da81cc876b0862f83448e8847b"
+    },
+    {
+      "source": "2242/Raporlar/eş_zamanlı_haritalama_RFID.pdf",
+      "path": "reports/2242/eş_zamanlı_haritalama_RFID.pdf",
+      "bytes": 2501486,
+      "sha256": "0d0f39af76a1ca0fe9e1f8e5ab06f32b09471350c8d9017d9bf2919229979266"
+    },
+    {
+      "source": "2242/Raporlar/haritalama.docx",
+      "path": "reports/2242/haritalama.docx",
+      "bytes": 567280,
+      "sha256": "00e25533f56db97386787351883b29c3f65031bb35ef5804ca689ce56b2cb5a0"
+    },
+    {
+      "source": "2242/Raporlar/MobileUygulamaRaporu(1).docx",
+      "path": "reports/2242/mobile_application_report.docx",
+      "bytes": 563919,
+      "sha256": "83f70236c9e090fd1ff86515eb688672e9c5155ce2153a0565d38cdc22c5f332"
+    },
+    {
+      "source": "2242/Raporlar/Navigasyon sistemleri dış mekanlarda kullanım için çok kullanışlı iken iç mekanlarda yetersiz kalmaktadır.docx",
+      "path": "reports/2242/navigasyon_taslak_notu.docx",
+      "bytes": 13322,
+      "sha256": "4ecf98793b26027e33e6fd1ff5939ef2b7dd0c7c8e7d9de5c0333fb399f83d92"
+    },
+    {
+      "source": "2242/Raporlar/proje raporu.docx",
+      "path": "reports/2242/proje raporu.docx",
+      "bytes": 2400785,
+      "sha256": "79f57d684b600d402e605868a1b74b75586138fbde20d0bab0e16feffd15e8cc"
+    },
+    {
+      "source": "2242/Raporlar/Proje_Rapor.docx",
+      "path": "reports/2242/mechanical_design_notes.docx",
+      "bytes": 1536027,
+      "sha256": "70d732849e22c126e63602475cc7d1820c64a2de63b0985d9592f41631950c86"
+    },
+    {
+      "source": "2242/Raporlar/proje_yazma_sablonu_0 (1).docx",
+      "path": "reports/2242/proje_yazma_sablonu_0 (1).docx",
+      "bytes": 20952,
+      "sha256": "8800019a6dd57d423bfd5f0593aae9dd56f9697862dea102cb1abf9b242b33f1"
+    },
+    {
+      "source": "2242/Raporlar/QR_Proje_raporu.docx",
+      "path": "reports/2242/QR_project_report.docx",
+      "bytes": 2284785,
+      "sha256": "0ed7ebf0c1fe491da16c9fc6764f27430609e0284f900fb5229fbba6e4851bf5"
+    },
+    {
+      "source": "2242/Raporlar/rfıd_iç_mekan.pdf",
+      "path": "reports/2242/rfıd_iç_mekan.pdf",
+      "bytes": 465202,
+      "sha256": "0c50f1a98acc9ad7da58fa405547779e9f336080d7322e7191f6c5bf17d3c353"
+    },
+    {
+      "source": "2242/Raporlar/tartışma_not.txt",
+      "path": "reports/2242/discussion_notes.txt",
+      "bytes": 417,
+      "sha256": "6cf87d813f7c6d96ae20251d5e47cab67546c337d00237ad20a4f76a8a7a40e7"
+    },
+    {
+      "source": "2242/Raporlar/İlteriş_Feza_Takımı.pdf",
+      "path": "reports/2242/QR_HYS_report.pdf",
+      "bytes": 1196599,
+      "sha256": "f99d899709e377c80e9ee7851ed31c36df36afeaaae8f340bb6c6f37d92bfabd"
+    },
+    {
+      "source": "2242/rapor_foto/Ekran Görüntüsü (207).png",
+      "path": "figures/2242/report_assets/Ekran Görüntüsü (207).png",
+      "bytes": 234170,
+      "sha256": "c85a8407bdf4e887dc0876551f2ccaa092ff55abca6b43095206bc12fad287ab"
+    },
+    {
+      "source": "2242/rapor_foto/hastane.jpg",
+      "path": "figures/2242/report_assets/hastane.jpg",
+      "bytes": 89386,
+      "sha256": "6838ab3fe480993f9bd5a15ddb9d1b460a2bd1567ca7701277fe326e21e2e3ac"
+    },
+    {
+      "source": "2242/rapor_foto/hastane1.jpg",
+      "path": "figures/2242/report_assets/hastane1.jpg",
+      "bytes": 25252,
+      "sha256": "3b7374d4479236534e98075eef02a27d68c45222063fe4b78737edb1a60b3513"
+    },
+    {
+      "source": "2242/rapor_foto/iç_mekan.png",
+      "path": "figures/2242/report_assets/iç_mekan.png",
+      "bytes": 290667,
+      "sha256": "488cc629f3343c502eaec431f9ab3d290a6fd50f8f0b0f9bd294e72dd44f905a"
+    },
+    {
+      "source": "2242/rapor_foto/uygulama.jpg",
+      "path": "figures/2242/report_assets/uygulama.jpg",
+      "bytes": 146995,
+      "sha256": "ae850fa6ad08c93a1905efa501d9fbb03fd5769456520f1cc4a666883da411fd"
+    },
+    {
+      "source": "2242/rapor_foto/uygulama2.jpg",
+      "path": "figures/2242/mobile_app_prototype.jpg",
+      "bytes": 29147,
+      "sha256": "5024dc56eb14c9b68e3e698b5ed16a003950f1e8ab3a4fbfa80aeb2209207b1d"
+    },
+    {
+      "source": "2242/rapor_foto/veri1.jpg",
+      "path": "figures/2242/qr_output_timing_example_1.jpg",
+      "bytes": 15522,
+      "sha256": "81ef608f3f0b3fd28d2c06b5e82c98483b711e58b6e0e6c61785d4faf03ae132"
+    },
+    {
+      "source": "2242/rapor_foto/veri2.jpg",
+      "path": "figures/2242/qr_output_timing_example_2.jpg",
+      "bytes": 16788,
+      "sha256": "1e85692be1fda4c2f938e31ad21b650089e2074195696983fba53ad7c2d365a7"
+    },
+    {
+      "source": "2242/rapor_foto/WhatsApp Image 2023-05-17 at 22.54.46.jpeg",
+      "path": "figures/2242/qr_marker_example.jpeg",
+      "bytes": 22427,
+      "sha256": "b03e1237f678f570b19a90bab4e26ec12b68ba8f68990ee5207f5837332b7d9f"
+    },
+    {
+      "source": "2242/rapor_foto/şablon.jpg",
+      "path": "figures/2242/navigation_flowchart.jpg",
+      "bytes": 14214,
+      "sha256": "2c81e80c7e975a88f6ed16417d143fd8c4a0ceec52d340ab213b78dc78e6a1b2"
+    },
+    {
+      "source": "2242/rapor_foto/şablon_1.pptx",
+      "path": "figures/2242/report_assets/şablon_1.pptx",
+      "bytes": 56743,
+      "sha256": "234374f71a43e1804320fea5cbccb2ea0add8d7029881476f100e12721ebd82e"
+    },
+    {
+      "source": "2242/sunum/den.jpg",
+      "path": "figures/2242/presentation/den.jpg",
+      "bytes": 63726,
+      "sha256": "f4574f1caa0b6ddbffb04f2de30bc77c2585c68a99fa887a0730259a2456186d"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/0282c37a197b8844b0630bae7c1a41a2.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/0282c37a197b8844b0630bae7c1a41a2.jpg",
+      "bytes": 20398,
+      "sha256": "96331d864d3c48c45e2e614469c51630f5a6dbcebe71330fdaf3e71dce618fce"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/179364a9683f5fc3d19881e00bb5c076.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/179364a9683f5fc3d19881e00bb5c076.jpg",
+      "bytes": 2421,
+      "sha256": "23fe94f52d73a4c67f68b7e48b98fb05bea84bbfa15cfb69ced13417406dc282"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/1c7273ce66eb5dad6c772d1e8de3cf4a.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/1c7273ce66eb5dad6c772d1e8de3cf4a.jpg",
+      "bytes": 6268,
+      "sha256": "1480347d3984b53468966422d2ba287753d5381b21a09092d56f9cfa44ef154d"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/21abdfda934be5850cbb699d22c1eaac.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/21abdfda934be5850cbb699d22c1eaac.jpg",
+      "bytes": 17901,
+      "sha256": "72af77132786b4f3658dfb04f41ea9043d015b5190f66ee2bd719ebfb98b95c6"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/3366d32c1152e863ae2c9c301e6a2315.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/3366d32c1152e863ae2c9c301e6a2315.jpg",
+      "bytes": 2397,
+      "sha256": "406f4c0bc3207d5b2e2a404b70247c6847c3c340fd46651a170bbba90a18dddb"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/3ad114c2ca418b3efa63c73349cbce3f.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/3ad114c2ca418b3efa63c73349cbce3f.jpg",
+      "bytes": 36994,
+      "sha256": "7eeaad9d9bbf942f53391377b6ebedfb0b18d2cf6c0e38594e94477963d3ff35"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/3ee8685777e27feefbf9fce1c3b522b9.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/3ee8685777e27feefbf9fce1c3b522b9.jpg",
+      "bytes": 2294,
+      "sha256": "0d5aa3b1c8aef764c7137a0ef6d43fb8e10fafa771e49581ae408ef6d7c622ad"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/421b3cc10f98cad2fbcfa7d0218031df.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/421b3cc10f98cad2fbcfa7d0218031df.jpg",
+      "bytes": 17419,
+      "sha256": "e1f9269282fa69f18877bbfb1c951ea35020da48a84acf90cfa96027be16a504"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/43650ff65abfd2473c9128e00be40655.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/43650ff65abfd2473c9128e00be40655.jpg",
+      "bytes": 8897,
+      "sha256": "9bc532735abad53147d68eb4ffda90f0a81a233b9e6d00ea9b38ac5abcb9879b"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/4892ca8df903810aaf81b0fee9d133a6 (1).jpg",
+      "path": "figures/2242/presentation/fotoğraflar/4892ca8df903810aaf81b0fee9d133a6 (1).jpg",
+      "bytes": 37909,
+      "sha256": "fa3e21e02a505d53797874898d8c64974e69f768b9e635cb1f9528d08b05befe"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/4892ca8df903810aaf81b0fee9d133a6.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/4892ca8df903810aaf81b0fee9d133a6.jpg",
+      "bytes": 37909,
+      "sha256": "fa3e21e02a505d53797874898d8c64974e69f768b9e635cb1f9528d08b05befe"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/4b7d01c4136958e94560ee742ed71971.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/4b7d01c4136958e94560ee742ed71971.jpg",
+      "bytes": 6057,
+      "sha256": "cabb5901f94529264be64cccb7dc4353e1cbcc06750685e05dd1b4512f288fd9"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/508f39ce0e6a67c98ce92caecb7e89b1.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/508f39ce0e6a67c98ce92caecb7e89b1.jpg",
+      "bytes": 15160,
+      "sha256": "ddd144bc5d3e418bdd0deac3b9c47f941d9955237b6f8cb5e1d891c3cbaabae9"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/61070c98f2f5aa22559d5470352cac14.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/61070c98f2f5aa22559d5470352cac14.jpg",
+      "bytes": 18654,
+      "sha256": "95f65a1f6d0495c754691f94140980deaf647f0cec13718c646d338c01b2af17"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/611bcb65229d5b8a302058c6f4746a63.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/611bcb65229d5b8a302058c6f4746a63.jpg",
+      "bytes": 4284,
+      "sha256": "c329df4af8a87ef6f89ffc6b55fbe18b4fc58bc9239d903a1cf8380efe00d126"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/652d89a1c0091cea97b154c80420571b.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/652d89a1c0091cea97b154c80420571b.jpg",
+      "bytes": 53492,
+      "sha256": "429076584f1f5e7b0ac1c7e8e1b7f40138f3c12be15d445c4a16eab53eb03f81"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/692f8cc481806411f86e2a4ec2da98ff.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/692f8cc481806411f86e2a4ec2da98ff.jpg",
+      "bytes": 1972,
+      "sha256": "5c4849d9aab3171f454bb4262ff3ddac99f7d6b15fd8f8dc677e653173797e90"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/6a15fa6d0b3990dc98bd1a66cf8bedbe.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/6a15fa6d0b3990dc98bd1a66cf8bedbe.jpg",
+      "bytes": 60050,
+      "sha256": "2ff253c84b0290450d3d2e67ebb469f8cca76cdbea312d6bcd6c101dab468efc"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/7090596a89bce518faaa5048a6f0afe7.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/7090596a89bce518faaa5048a6f0afe7.jpg",
+      "bytes": 8949,
+      "sha256": "a26eb4cd04adf2e408420661ee478aad2c9e3daacf43a4dc9d7bd5936910bf68"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/98f30343e980b3850c75a641bb0f689d.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/98f30343e980b3850c75a641bb0f689d.jpg",
+      "bytes": 25307,
+      "sha256": "6bdce362fbfaf16c63b629250cd0be3882415c5eb8dca1c703b7a23de4635dc8"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/99b15e45c4e9a42d1dc71d86906c23ea.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/99b15e45c4e9a42d1dc71d86906c23ea.jpg",
+      "bytes": 13347,
+      "sha256": "33cad8b2b3ae17473f0543bddf0bc0f7ef55c006d3bab675194618b726bb3045"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/9e3f0ebfc12756d8d32369d4ed820ea5.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/9e3f0ebfc12756d8d32369d4ed820ea5.jpg",
+      "bytes": 24159,
+      "sha256": "6efd1a081d0373744d5c9da531b89cbf6ecad1f38ea6e74707be0c21a395bfd4"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/a098898f46257837daafeaf14d025e49.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/a098898f46257837daafeaf14d025e49.jpg",
+      "bytes": 13603,
+      "sha256": "ff1aa7e09f2fe7844245813e3d6425d599e2c78a0fe8c825d1beedd6e729a62a"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/a48be6d7a6eb94a2c7c007596dbe6f01.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/a48be6d7a6eb94a2c7c007596dbe6f01.jpg",
+      "bytes": 22935,
+      "sha256": "fc5d1d4f5fcfa15e8dd8b246213139d67223e02301ce20e92913f2cc4e2c53ed"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/a62954215ac297525d432cdf2decae9d (1).jpg",
+      "path": "figures/2242/presentation/fotoğraflar/a62954215ac297525d432cdf2decae9d (1).jpg",
+      "bytes": 11790,
+      "sha256": "7b41037d8977f5abb764c83f1db7225902fc8dbafca18722178b3c9ef8f51833"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/a62954215ac297525d432cdf2decae9d.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/a62954215ac297525d432cdf2decae9d.jpg",
+      "bytes": 9665,
+      "sha256": "3c3f91ad83cf59ceaf7f14f7001cacecfeea9143e668323ae73be98d711c6641"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/b11644f0b78ed8c8f3d1a02566a76308.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/b11644f0b78ed8c8f3d1a02566a76308.jpg",
+      "bytes": 7485,
+      "sha256": "f7e57b1fc23c8a9bc7a61e75a5e1afb64d6f781bd2b2c854092360852dda45db"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/b1d5d75a549a582f1dc39c483930bd3f.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/b1d5d75a549a582f1dc39c483930bd3f.jpg",
+      "bytes": 16728,
+      "sha256": "0d507680b689fe89537cf1246e4cea1644b8b6f550bc7e73f106fcba9d205284"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/b1f31ae51b19fcdc738be6ce6193e290.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/b1f31ae51b19fcdc738be6ce6193e290.jpg",
+      "bytes": 18593,
+      "sha256": "0aab94d2d2053dca5c6be5cb867f5d32d7c2ee9a553a7f5b85b49faab9f3951e"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/b96f45d91edb2565761d0ad3fcb21df3.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/b96f45d91edb2565761d0ad3fcb21df3.jpg",
+      "bytes": 2420,
+      "sha256": "8af160eaa44f854a2f5bdafd26f3b0eecfd7384182b4871fae8bab9433f4182e"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/bc38435ccda47c0979cb5e3c294af4ce.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/bc38435ccda47c0979cb5e3c294af4ce.jpg",
+      "bytes": 29907,
+      "sha256": "9eaab6c1ef79a45b50a2cd25d5fb428c81430b3a7b0ae01326f748f73be6c258"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/bc7f099dacd43946a99750641744bf47.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/bc7f099dacd43946a99750641744bf47.jpg",
+      "bytes": 18241,
+      "sha256": "682d5e111d7e9914d591ff969360520ae22ee1211deceb7098127cf5a1d8548e"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/bf554e0239511ac3ca83883520d6c408.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/bf554e0239511ac3ca83883520d6c408.jpg",
+      "bytes": 11315,
+      "sha256": "18f7e43dd1fc1da74d8ecb6e85e4eacbd9933b81204a37d722074a3e0df86f42"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/bf9f3a31efe8bf3d9eaafb2e0a58b8d4.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/bf9f3a31efe8bf3d9eaafb2e0a58b8d4.jpg",
+      "bytes": 2476,
+      "sha256": "b449baa20b50269e065312beec5c0af7fcaa2c935e8c505654d9718da9011175"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/c17ee2be2076400331a50cdf2d96500e.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/c17ee2be2076400331a50cdf2d96500e.jpg",
+      "bytes": 14284,
+      "sha256": "b11c24ed06cdb1c0e954c23894afef74c04b4ee96fdcd494c678f8f29852acf2"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/c1bf1209363e7aa0ab08264838b1dda1.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/c1bf1209363e7aa0ab08264838b1dda1.jpg",
+      "bytes": 2332,
+      "sha256": "9527c6fdd322bfa058e924b92afe4456987de5d20854fc92eba68cf444f6e4d0"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/c9580822b6446c3a136a112fdec669e5.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/c9580822b6446c3a136a112fdec669e5.jpg",
+      "bytes": 19986,
+      "sha256": "7f5a39577ff46cb36b07b7cbd7299ef4df426c44dd1ce1d8aaaea6dc8c227e58"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/d6e3656d464dc9170d01a22473e00010.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/d6e3656d464dc9170d01a22473e00010.jpg",
+      "bytes": 8839,
+      "sha256": "ba024d1086e9b0d11df67322e3cb79cca46e4112a329658f367026b0e112048f"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/Day of people with disability Customizable Cartoon Illustrations _ Bro Style.png",
+      "path": "figures/2242/presentation/fotoğraflar/Day of people with disability Customizable Cartoon Illustrations _ Bro Style.png",
+      "bytes": 109984,
+      "sha256": "07017950eaa87ae20e28e575f2d3aa35ffa450e12c74573dc59d8dbf32778449"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/dc1487337eee0b0465db0798afd63daf.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/dc1487337eee0b0465db0798afd63daf.jpg",
+      "bytes": 13723,
+      "sha256": "b03975860f8d86bb14f96f386353830f322da19ce9be24d62584342307757cf1"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/def5dabc133c5f9e7dd553dd7e0f2d47.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/def5dabc133c5f9e7dd553dd7e0f2d47.jpg",
+      "bytes": 18417,
+      "sha256": "f5c2215b1fa5795a1cfec42ed99e974a89bbdd9dcf898031cdd3fe8e26e3d8d8"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/e47039fab317ca34545ed40660a9c00e.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/e47039fab317ca34545ed40660a9c00e.jpg",
+      "bytes": 13943,
+      "sha256": "2f3ed3ca07289f96d0f314f19666558688cbc7a16750b13eca4fef6770e02188"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/e69456b89bc7678e785262929f8bfe09.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/e69456b89bc7678e785262929f8bfe09.jpg",
+      "bytes": 6211,
+      "sha256": "be56dcca0662369dd03651db235e9d1845fb538fd3122cf901cf8beb8c51b095"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/efb9ce66a18b6a388b27816aee033561.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/efb9ce66a18b6a388b27816aee033561.jpg",
+      "bytes": 6731,
+      "sha256": "bde714752943178c7f3557160e67623855453f0126187ec469ddff00aa697cb4"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/f474cb2c58705a291354a60701c310ab.jpg",
+      "path": "figures/2242/presentation/fotoğraflar/f474cb2c58705a291354a60701c310ab.jpg",
+      "bytes": 29172,
+      "sha256": "0f5d175d9c34176805d3e60890bb8bf64b4fe2439ae4bea36db1beef5ef63ad0"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/images (1).png",
+      "path": "figures/2242/presentation/fotoğraflar/images (1).png",
+      "bytes": 2974,
+      "sha256": "aa7c96d7b002f7ed3fd5494783fd0ae48d1ea1a6df3d843c624250241fa4a28f"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/images.png",
+      "path": "figures/2242/presentation/fotoğraflar/images.png",
+      "bytes": 3780,
+      "sha256": "8a103b81ec154438e45fcb12e75f772e4cafedc0ed457e197c04e19f5205f7dc"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/png-transparent-tourism-drawing-telephony-cartoon-hand-drawing-mobile-phone-cartoon-character-angle-rectangle-thumbnail.png",
+      "path": "figures/2242/presentation/fotoğraflar/png-transparent-tourism-drawing-telephony-cartoon-hand-drawing-mobile-phone-cartoon-character-angle-rectangle-thumbnail.png",
+      "bytes": 10264,
+      "sha256": "5be2d91e0b1be79be507ede2e97a6878652ad5f6f1f4c8e18a5440f924c4fcbc"
+    },
+    {
+      "source": "2242/sunum/fotoğraflar/WhatsApp Image 2023-03-20 at 23.49.47.jpeg",
+      "path": "figures/2242/presentation/fotoğraflar/WhatsApp Image 2023-03-20 at 23.49.47.jpeg",
+      "bytes": 46607,
+      "sha256": "5257f5b3cac7862ea45d969dd43f16669c17127523645fbf64295f7f4e9e3201"
+    },
+    {
+      "source": "2242/sunum/Resim10.png",
+      "path": "figures/2242/presentation/Resim10.png",
+      "bytes": 55592,
+      "sha256": "e6c828512783c3f11a4f84a1357c85b16191219d2d275bed3ca43e2ca9ac20fc"
+    },
+    {
+      "source": "2242/sunum/Resim11.png",
+      "path": "figures/2242/presentation/Resim11.png",
+      "bytes": 42272,
+      "sha256": "d409440ea1e9170d8021d7074fdffa0ec30e6638ffd11f4469006e30a2b8de30"
+    },
+    {
+      "source": "2242/sunum/Resim12.png",
+      "path": "figures/2242/presentation/Resim12.png",
+      "bytes": 46755,
+      "sha256": "c86c0a873bf52d06b9d96599bbf022ae4031c38268dd2e958aa5cea69838077b"
+    },
+    {
+      "source": "2242/sunum/Resim13.png",
+      "path": "figures/2242/presentation/Resim13.png",
+      "bytes": 43838,
+      "sha256": "fe5291453d77c62f5449dc1f3e9023ad32bc7fd95343174ab67c00f01572b779"
+    },
+    {
+      "source": "2242/sunum/Resim2.jpg",
+      "path": "figures/2242/presentation/Resim2.jpg",
+      "bytes": 63726,
+      "sha256": "f4574f1caa0b6ddbffb04f2de30bc77c2585c68a99fa887a0730259a2456186d"
+    },
+    {
+      "source": "2242/sunum/Resim3.jpg",
+      "path": "figures/2242/presentation/Resim3.jpg",
+      "bytes": 63726,
+      "sha256": "f4574f1caa0b6ddbffb04f2de30bc77c2585c68a99fa887a0730259a2456186d"
+    },
+    {
+      "source": "2242/sunum/Resim6.jpg",
+      "path": "figures/2242/presentation/Resim6.jpg",
+      "bytes": 23808,
+      "sha256": "5b417094ad0b2cb7b3b457625afef3d59ed8010f7a338db2a983224c8cc1b330"
+    },
+    {
+      "source": "2242/sunum/Resim7.jpg",
+      "path": "figures/2242/presentation/Resim7.jpg",
+      "bytes": 23198,
+      "sha256": "c210ecbd1e87df706f938086b75a57d2a9b0311c74f2aad1e1d2bac0f6e1d4e5"
+    },
+    {
+      "source": "2242/sunum/Resim8.jpg",
+      "path": "figures/2242/presentation/Resim8.jpg",
+      "bytes": 24475,
+      "sha256": "a580a9042ae5d2e31114825e6a011bc5c3173392e7dd8e0446571645faa7ae35"
+    },
+    {
+      "source": "2242/sunum/Resim9.jpg",
+      "path": "figures/2242/presentation/Resim9.jpg",
+      "bytes": 23896,
+      "sha256": "d9d77f4e14d77ff9d9ad449bee5748ce7c143da5dfcd4805ea6528f78bb65d01"
+    },
+    {
+      "source": "2242/sunum/videolar/Medya1.mp4",
+      "path": "data/raw/2242/Medya1.mp4",
+      "bytes": 16714889,
+      "sha256": "e40ef2118c510c2f5cc909a7346a17f07202662c67fd0c658938110e93fbff07",
+      "parts": [
+        {
+          "path": "data/raw/2242/Medya1.mp4.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "369fbdf2d467d71b8b7d304797f3848a385975cc0264894b0e68a9c242ca5287"
+        },
+        {
+          "path": "data/raw/2242/Medya1.mp4.parts/part-002",
+          "bytes": 6714889,
+          "sha256": "dfc7437ece8022cb08dfaf6b17da058b7699a8c249f8d11530c7ae6a36bc7a15"
+        }
+      ]
+    },
+    {
+      "source": "2242/sunum/videolar/video10.mp4",
+      "path": "data/raw/2242/qr_floor_video10.mp4",
+      "bytes": 6452082,
+      "sha256": "74db36c6fe4b960624c228761aaa6c87ad5effc08e0d254d3f1117ca9430047e"
+    },
+    {
+      "source": "2242/sunum/videolar/video11.h264",
+      "path": "data/raw/2242/video11.h264",
+      "bytes": 20771783,
+      "sha256": "4caa964b557247eee35792bb498fc26969d6c9de03f2e53455686a9dc49a4abd",
+      "parts": [
+        {
+          "path": "data/raw/2242/video11.h264.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "19ace634a20e8c1e60d6803714fb4f7225214b6ab82e36b98c1a0affa94e95e1"
+        },
+        {
+          "path": "data/raw/2242/video11.h264.parts/part-002",
+          "bytes": 10000000,
+          "sha256": "627bbac0d8f9396bd1df00e4696fb8dbae66612e80c2a6e4fdc32a0b53b82464"
+        },
+        {
+          "path": "data/raw/2242/video11.h264.parts/part-003",
+          "bytes": 771783,
+          "sha256": "593d9e29ba1f769191a33f19ffb32edb802c5722acf5c66ebaa932095730913a"
+        }
+      ]
+    },
+    {
+      "source": "2242/sunum/videolar/video11.h264.mp4",
+      "path": "data/raw/2242/video11.h264.mp4",
+      "bytes": 7329891,
+      "sha256": "2b660b780d3d510b8376a4f2636226317595c3f9164741950ee37031899bd474"
+    },
+    {
+      "source": "2242/sunum/videolar/video11.mp4",
+      "path": "data/raw/2242/qr_floor_video11.mp4",
+      "bytes": 7330841,
+      "sha256": "0a1bdd7087a9774fd34ac136558c1e4313a16869de6921ff5c341c9e4f942dd2"
+    },
+    {
+      "source": "2242/sunum/videolar/video11.zip",
+      "path": "data/raw/2242/video11.zip",
+      "bytes": 7329506,
+      "sha256": "b21602a48ad3104014383f63c56ed2409ad091738129a0343d2e7f2528fb708f"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.04.mp4",
+      "path": "data/raw/2242/robot_demo_01.mp4",
+      "bytes": 1641144,
+      "sha256": "3911993613f6ea982e7f0a9d022d6f9196bdd3a2926bb86e24621fab8e73ea19"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.17.mp4",
+      "path": "data/raw/2242/robot_demo_02.mp4",
+      "bytes": 4512564,
+      "sha256": "f0dcab620e75ed07a57f273786a955ed53c64c71468d45a3507ca5bd3df341b3"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-18 at 17.33.41.mp4",
+      "path": "data/raw/2242/robot_demo_03.mp4",
+      "bytes": 1668808,
+      "sha256": "163c63a35eefb260b0e8c7508e28ce40e3279e524172fc2e3047421f52e8c5ef"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-19 at 19.49.39 (1).mp4",
+      "path": "data/raw/2242/qr_reader_multiple.mp4",
+      "bytes": 3610098,
+      "sha256": "98b903204c31f28e3e12e3c34f5b4b70c3fb1cf7520dc78e2b761e76b0fa4f67"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-19 at 19.49.39.mp4",
+      "path": "data/raw/2242/qr_reader_single.mp4",
+      "bytes": 4317570,
+      "sha256": "c4547141c5b98d6b9de80957f1ba46609fe9479b25eb3757c30e8b4199a8f914"
+    },
+    {
+      "source": "2242/sunum/videolar/WhatsApp Video 2023-03-20 at 22.30.17.mp4",
+      "path": "data/raw/2242/WhatsApp Video 2023-03-20 at 22.30.17.mp4",
+      "bytes": 2352486,
+      "sha256": "38b811bd179827a5547c69461297d4f16a81f03e49c07183281cfbbe7c21f9a1"
+    },
+    {
+      "source": "2242/YASAR-UNIVERSİTESİ-ELEKTRİK-ELEKTRONİK-MUHENDİSLİĞİ-BİTİRME-PROJELERİ-KİTAPÇIĞI.pdf",
+      "path": "reports/2242/materials/YASAR-UNIVERSİTESİ-ELEKTRİK-ELEKTRONİK-MUHENDİSLİĞİ-BİTİRME-PROJELERİ-KİTAPÇIĞI.pdf",
+      "bytes": 3713550,
+      "sha256": "cca3ed42915240c23c7b6e5be40397bae64887c9743ea47069d150df84397f58"
+    },
+    {
+      "source": "qr/Aiphile.py",
+      "path": "src/legacy/Aiphile.py",
+      "bytes": 8834,
+      "sha256": "4a4e41bb46944f40445a4e298805b5852b1003cd22eff514d92b3a20400f28f9"
+    },
+    {
+      "source": "qr/qr_kod_asıl_okuma.py",
+      "path": "src/legacy/qr_kod_asil_okuma.py",
+      "bytes": 7488,
+      "sha256": "da0b006b9a626a6e0303339ad10e83504cb5dbf69295d8275319c02c42cce179"
+    },
+    {
+      "source": "qr/__pycache__/Aiphile.cpython-310.pyc",
+      "path": "archive/workspace_artifacts/qr/__pycache__/Aiphile.cpython-310.pyc",
+      "bytes": 6473,
+      "sha256": "7c78015f7b361935ec3b620ef94f62313bac54fe92c6b98398d910909314f736"
+    },
+    {
+      "source": "src/qr_video_common.py",
+      "path": "src/qr_video_common.py",
+      "bytes": 8307,
+      "sha256": "73dbbe960862109d6841c468ae37731ce0bbf7e182436f6d64520698ff4f302f"
+    },
+    {
+      "source": "src/qr_reader_demo_v2.py",
+      "path": "src/qr_reader_demo_v2.py",
+      "bytes": 910,
+      "sha256": "0480a159c146414ec02fef34dc0e00092c17d158aefe2389198b7809b661beea"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2.py",
+      "path": "src/qr_kod_asil_okuma_v2.py",
+      "bytes": 5240,
+      "sha256": "a09f17f3ddd6916b339b54d5d7f10d9936bcde6892d15504a8c468709a49ee27"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_ali.py",
+      "path": "src/qr_kod_asil_okuma_v2_ali.py",
+      "bytes": 1997,
+      "sha256": "952ffec2eac032661aca8832013d6ecc0c064df762efe1ce6eaea616123ae220"
+    },
+    {
+      "source": "src/qr_pyzbar_region_retry.py",
+      "path": "src/qr_pyzbar_region_retry.py",
+      "bytes": 2442,
+      "sha256": "2bce13ec34820b7a701dc932ec2d059bae7f1aa8d2abe326073aa68bbe344ff9"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_clahe.py",
+      "path": "src/qr_kod_asil_okuma_v2_clahe.py",
+      "bytes": 534,
+      "sha256": "feaf55315ffeb97c2166c6d7cbae95464477e28bc3657a637a78e7c5b4631ea2"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_roi_threshold.py",
+      "path": "src/qr_kod_asil_okuma_v2_roi_threshold.py",
+      "bytes": 515,
+      "sha256": "a89262e1367a8568f3e103ecd9e47664418767992f633880e3c8dcb09dd253e1"
+    },
+    {
+      "source": "src/qr_video_isik_tahmini.py",
+      "path": "src/qr_video_isik_tahmini.py",
+      "bytes": 5186,
+      "sha256": "ec02fbafedf32ec4b689e29487e1ab60a0072c6247cec8a6ae43733dae8de424"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_aydinlatma.py",
+      "path": "src/qr_kod_asil_okuma_v2_aydinlatma.py",
+      "bytes": 1996,
+      "sha256": "128b895295fb8153b9f8096c23d9e4ae266161733e3510097f69da02f918a1ee"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_kare_birlestirme.py",
+      "path": "src/qr_kod_asil_okuma_v2_kare_birlestirme.py",
+      "bytes": 4306,
+      "sha256": "633a889f8b8fd6a5195c1d6bbad8e17235358475722395e30bd2e3d4cd5dcefa"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_renk_kanali.py",
+      "path": "src/qr_kod_asil_okuma_v2_renk_kanali.py",
+      "bytes": 1638,
+      "sha256": "2ecabd8d051d2cec05b4b2afb44ed629d95e3d2493e7cf72dff8f2dba9706768"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_chen.py",
+      "path": "src/qr_kod_asil_okuma_v2_chen.py",
+      "bytes": 4943,
+      "sha256": "a29757e9fcfc1fda739273b1ec951a28ddf600bc8be6d16c584d76048cce4c1f"
+    },
+    {
+      "source": "src/qr_retinex_unet.py",
+      "path": "src/qr_retinex_unet.py",
+      "bytes": 4258,
+      "sha256": "189f77200b3542728b3636578387326f1437110357421a5cc6a1a943f3d0b2c4"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_retinex_unet.py",
+      "path": "src/qr_kod_asil_okuma_v2_retinex_unet.py",
+      "bytes": 1673,
+      "sha256": "361cbc35b82d0d3d1b1b2785983ee75ed38ecbd193058fa806d330e4c6539fa4"
+    },
+    {
+      "source": "src/models/qr_retinex_unet_lolv1.pt",
+      "path": "src/models/qr_retinex_unet_lolv1.pt",
+      "bytes": 36053,
+      "sha256": "9c9181713ec2af337b91f2440dff224738adce200f41d293ac19f0dc70e0df91"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_adaptif_unet.py",
+      "path": "src/qr_kod_asil_okuma_v2_adaptif_unet.py",
+      "bytes": 2244,
+      "sha256": "cba856a8ab507202fe9fac03ea5d598aa0e1dfd1196ba87665b5ecca37346836"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_dondurme.py",
+      "path": "src/qr_kod_asil_okuma_v2_dondurme.py",
+      "bytes": 1976,
+      "sha256": "03551ae5b442d21b1f6e0ef914f0124a493879296de36f9b34506da81b75f7df"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_vlight.py",
+      "path": "src/qr_kod_asil_okuma_v2_vlight.py",
+      "bytes": 1764,
+      "sha256": "3816302989a41215ea6370858e65555eb296630dfaecd409e0c28223c2488e9b"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_retinex_sonra_dondurme.py",
+      "path": "src/qr_kod_asil_okuma_v2_retinex_sonra_dondurme.py",
+      "bytes": 1419,
+      "sha256": "ebf7fee0ba667aa1526463661c3b8613b1c41b0ee8201506dd5efa33d53a62ed"
+    },
+    {
+      "source": "src/qr_kod_okuma_opencv_retinex.py",
+      "path": "src/qr_kod_okuma_opencv_retinex.py",
+      "bytes": 1959,
+      "sha256": "b8468cd9611b6b14cd8fe6abe495fa4c64ffe4ebc5906363eaf458932ad814e5"
+    },
+    {
+      "source": "src/qr_kod_asil_okuma_v2_clahe_retinex_dondurme.py",
+      "path": "src/qr_kod_asil_okuma_v2_clahe_retinex_dondurme.py",
+      "bytes": 1925,
+      "sha256": "0c9591d4c61c6846b4abce992ab65cd83c15983454f523134ecac4a588ab1e6a"
+    },
+    {
+      "source": "makale/.~lock.QR_okuma_makale_bilesen_analizi.docx#",
+      "path": "archive/workspace_artifacts/makale/.~lock.QR_okuma_makale_bilesen_analizi.docx#",
+      "bytes": 74,
+      "sha256": "9ae735a1070dea84de470a114bf6373437d8f893e93787276882d7e85ba2f4a3"
+    },
+    {
+      "source": "makale/.~lock.QR_okuma_makale_CLAHE_adaptif_Retinex.docx#",
+      "path": "archive/workspace_artifacts/makale/.~lock.QR_okuma_makale_CLAHE_adaptif_Retinex.docx#",
+      "bytes": 74,
+      "sha256": "1c34bcb1fd77ac1298ae7fe88683c8879dc0db3789dc5f15dcba20d33b42ba65"
+    },
+    {
+      "source": "makale/QR_okuma_makale_taslagi.docx",
+      "path": "manuscript/QR_okuma_makale_taslagi.docx",
+      "bytes": 46067,
+      "sha256": "1b8e9b1ead0f7c344e6a67a9e7d9e016332163ecfd00ba6ad9856317d0912466"
+    },
+    {
+      "source": "makale/QR_okuma_makale_bilesen_analizi.docx",
+      "path": "manuscript/QR_okuma_makale_bilesen_analizi.docx",
+      "bytes": 48158,
+      "sha256": "5297adbc44286050b2c8a7632085e445dc5b1f4f95d5aa463f8db0fc9a261cf4"
+    },
+    {
+      "source": "makale/QR_okuma_makale_kare_birlestirme.docx",
+      "path": "manuscript/QR_okuma_makale_kare_birlestirme.docx",
+      "bytes": 49812,
+      "sha256": "b169a317b70ba99f534f71095e877ab01b9a6b4e686e055add308b11a0d6f48b"
+    },
+    {
+      "source": "makale/QR_okuma_makale_CLAHE_adaptif_Retinex.docx",
+      "path": "manuscript/QR_okuma_makale_CLAHE_adaptif_Retinex.docx",
+      "bytes": 50854,
+      "sha256": "194b20ba28d2f25dfad3688e0b442ca3c280788def17d7ff5b323011907af4d5"
+    },
+    {
+      "source": "makale/qr_makale temiz.docx",
+      "path": "manuscript/qr_makale temiz.docx",
+      "bytes": 48718,
+      "sha256": "110bb9c844e345d550a55753186ae9cbb3a0edcf80e53819639f386fef768d9b"
+    },
+    {
+      "source": "makale/ieee-taxonomy.pdf",
+      "path": "manuscript/ieee-taxonomy.pdf",
+      "bytes": 23177988,
+      "sha256": "c195ad8e9f76b1f1b7057e2fc82fe8f2cff622ecbc6d23f7b7e753dfff272d5b",
+      "parts": [
+        {
+          "path": "manuscript/ieee-taxonomy.pdf.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "ff038864190d3b593db257d8ffecb2fbcda5090ea4d796f66e90005d014b3513"
+        },
+        {
+          "path": "manuscript/ieee-taxonomy.pdf.parts/part-002",
+          "bytes": 10000000,
+          "sha256": "23054b39a87041f876ae26a744ee0e53d1e119cf0f59b1eed110c7e75399f6d0"
+        },
+        {
+          "path": "manuscript/ieee-taxonomy.pdf.parts/part-003",
+          "bytes": 3177988,
+          "sha256": "cb3d5ce899104db97d7d652e5cb129c428c9a36999fe40d85383b5f4064975f5"
+        }
+      ]
+    },
+    {
+      "source": "makale/.~lock.qr_makale temiz.docx#",
+      "path": "archive/workspace_artifacts/makale/.~lock.qr_makale temiz.docx#",
+      "bytes": 74,
+      "sha256": "faa596ad1b06e4bfd20026f002f7bf7b65da02283b0d512b271fb0411be22d3e"
+    },
+    {
+      "source": "makale/Sekil_Onerilen_QR_Okuma_Akisi.pdf",
+      "path": "manuscript/Sekil_Onerilen_QR_Okuma_Akisi.pdf",
+      "bytes": 26355,
+      "sha256": "78433faccca2b45cf0608733f8d42d22b27925bc1a1cbc91f89060912fccc180"
+    },
+    {
+      "source": "makale/Sekil_Onerilen_QR_Okuma_Akisi.png",
+      "path": "manuscript/Sekil_Onerilen_QR_Okuma_Akisi.png",
+      "bytes": 339931,
+      "sha256": "856db8f019553fb251c9d95d97d82b955447f80cb552e2545c8548948e8f6fd3"
+    },
+    {
+      "source": "makale/Figure_Proposed_QR_Decoding_Workflow.pdf",
+      "path": "manuscript/Figure_Proposed_QR_Decoding_Workflow.pdf",
+      "bytes": 26234,
+      "sha256": "9f367af16b14c2d25ef8ec8886a14909b8cfd4094ca3ecceb44732fe9945946d"
+    },
+    {
+      "source": "makale/Figure_Proposed_QR_Decoding_Workflow.png",
+      "path": "manuscript/Figure_Proposed_QR_Decoding_Workflow.png",
+      "bytes": 348182,
+      "sha256": "ded73a6984fdf7ae73d2fec3137777d99a0389c69633482c32fef612f61bcad3"
+    },
+    {
+      "source": "QR_Kod_ile_Konum_Belirleme.pdf",
+      "path": "reports/2209/QR_Kod_ile_Konum_Belirleme.pdf",
+      "bytes": 685131,
+      "sha256": "274101b944077325e5621012df64b9a1810839bd9baea8e5492ab825a135d24c"
+    },
+    {
+      "source": "referanslar/s11554-024-01532-7.pdf",
+      "path": "references/s11554-024-01532-7.pdf",
+      "bytes": 5043767,
+      "sha256": "64846669eb72bd8f83049eb06b68b24e374c379aa3ff06c8c9ab1550158b8390"
+    },
+    {
+      "source": "referanslar/Ma_2025_Meas._Sci._Technol._36_016331.pdf",
+      "path": "references/Ma_2025_Meas._Sci._Technol._36_016331.pdf",
+      "bytes": 4634524,
+      "sha256": "b1f086e04a0222a8815b35f06b683f07513049d95393ae4f645d851c0e3f484a"
+    },
+    {
+      "source": "referanslar/1-s2.0-S092523122200409X-main.pdf",
+      "path": "references/1-s2.0-S092523122200409X-main.pdf",
+      "bytes": 3622479,
+      "sha256": "ba67d2e65088b38a4c91ce73b63dbf12cc3edbb6552f9a2cf50c9c230b4f3155"
+    },
+    {
+      "source": "referanslar/sensors-19-05466-v2.pdf",
+      "path": "references/sensors-19-05466-v2.pdf",
+      "bytes": 7716682,
+      "sha256": "10c0bf3db613c859e0ad838fdb5695772be156f1d6294f9c98bb447adff7479d"
+    },
+    {
+      "source": "referanslar/s41598-025-34165-2.pdf",
+      "path": "references/s41598-025-34165-2.pdf",
+      "bytes": 4228577,
+      "sha256": "05452748f729a4be86818b44275de277e8e1fb48e7f6a490c6c85d6eae691b28"
+    },
+    {
+      "source": "referanslar/IJSREM49890.pdf",
+      "path": "references/IJSREM49890.pdf",
+      "bytes": 376470,
+      "sha256": "678a47a2ae513b786e7136737800d6d905ae9aa72df499b5740da27eed8dde35"
+    },
+    {
+      "source": "referanslar/doc.pdf",
+      "path": "references/doc.pdf",
+      "bytes": 1032111,
+      "sha256": "0d1d87070140787ef678bb4e31211b75d833f86d1022529d65fd3d130833b325"
+    },
+    {
+      "source": "referanslar/RAZ_Modic_Robert_2025.pdf",
+      "path": "references/RAZ_Modic_Robert_2025.pdf",
+      "bytes": 459851,
+      "sha256": "5847d505169bf1cbc951c05c7012b803bc59eda8d656b448e2cdaadf9d92f5c1"
+    },
+    {
+      "source": "referanslar/QR_Based_Smart_Parking_Navigation_System_for_Vehicle_Localization_and_Route_Guidance.pdf",
+      "path": "references/QR_Based_Smart_Parking_Navigation_System_for_Vehicle_Localization_and_Route_Guidance.pdf",
+      "bytes": 1539163,
+      "sha256": "6cacb591f4f4bfc1457e6d59ee9fdc198d4466b9cf21397c63c09bf36df1eb92"
+    },
+    {
+      "source": "referanslar/From_GPS_to_AR_Leveraging_Augmented_Reality_and_Grid-Based_Systems_for_Improved_Indoor_Navigation.pdf",
+      "path": "references/From_GPS_to_AR_Leveraging_Augmented_Reality_and_Grid-Based_Systems_for_Improved_Indoor_Navigation.pdf",
+      "bytes": 2486833,
+      "sha256": "2be33eaa6cdc8bff372852acac4f291d5d97b256a6ffd65ccd14cc516b4c8bb0"
+    },
+    {
+      "source": "referanslar/2310.03470v1.pdf",
+      "path": "references/2310.03470v1.pdf",
+      "bytes": 1208076,
+      "sha256": "dbd357a3eca3108551837515a946cf276612c27613ed8b4e2fb4b7954ef72940"
+    },
+    {
+      "source": "referanslar/QR_Code_based_Indoor_Navigation_for_Mobile_Robot.pdf",
+      "path": "references/QR_Code_based_Indoor_Navigation_for_Mobile_Robot.pdf",
+      "bytes": 1175688,
+      "sha256": "a0f56359d16477c21470e7ffbcb9638a247091ac3c0c33e368cfddeeb3668a63"
+    },
+    {
+      "source": "referanslar/A_QR_Code_Enabled_Intelligent_Navigation_Assistance_System_fo_Public_and_Indoor_Spaces.pdf",
+      "path": "references/A_QR_Code_Enabled_Intelligent_Navigation_Assistance_System_fo_Public_and_Indoor_Spaces.pdf",
+      "bytes": 1116819,
+      "sha256": "91257be7b3c0fc255f170ee5c0558ab441b0236a0078d09291458a281348f62c"
+    },
+    {
+      "source": "referanslar/sriatmaja,+21.+Sunarko+12951-AAP.pdf",
+      "path": "references/sriatmaja,+21.+Sunarko+12951-AAP.pdf",
+      "bytes": 1928318,
+      "sha256": "7ffe48e6cf758f27f8354724389dd98b29645f63f98afdc1f47f5d6de8f35e27"
+    },
+    {
+      "source": "referanslar/export_ed55a368-fe40-4e40-9dd9-a494ac202ff8_2026-11-30T135039.324138449.csv",
+      "path": "references/export_ed55a368-fe40-4e40-9dd9-a494ac202ff8_2026-11-30T135039.324138449.csv",
+      "bytes": 206356,
+      "sha256": "30b1a5ba809115993f8a778931e13e3629718acc28af75c43986f2f9903b4ce1"
+    },
+    {
+      "source": "referanslar/s11760-020-01714-3.pdf",
+      "path": "references/s11760-020-01714-3.pdf",
+      "bytes": 1897163,
+      "sha256": "a51f57dca65cf956713734976e187b8a6753cb0f9750fccee4ad51072ed8c6d0"
+    },
+    {
+      "source": "referanslar/2211.16135v2.pdf",
+      "path": "references/2211.16135v2.pdf",
+      "bytes": 30867658,
+      "sha256": "b7f1fb52285f285e6e726efd9750e44c391d46210b8181fc30e8814396991d83",
+      "parts": [
+        {
+          "path": "references/2211.16135v2.pdf.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "8268e32fef55aed3f90fc295dbce49a5ef8433df15de3dfc307b81d2d57c675f"
+        },
+        {
+          "path": "references/2211.16135v2.pdf.parts/part-002",
+          "bytes": 10000000,
+          "sha256": "a232180c2eb8cb54ee411f2bc1666547ca0b67849acd3ea4a6dae7b036d4f976"
+        },
+        {
+          "path": "references/2211.16135v2.pdf.parts/part-003",
+          "bytes": 10000000,
+          "sha256": "a576b4c1c573ef59f726f078f03f662f1259f8230090b0e802714e52aa9c565f"
+        },
+        {
+          "path": "references/2211.16135v2.pdf.parts/part-004",
+          "bytes": 867658,
+          "sha256": "6411a56769424bfa50c4c2c67ba0436a1e784989419132263ca06a45374bf926"
+        }
+      ]
+    },
+    {
+      "source": "referanslar/s11263-024-02084-w.pdf",
+      "path": "references/s11263-024-02084-w.pdf",
+      "bytes": 4323416,
+      "sha256": "aeeb9a905b88f8cb3fbd0f87e4c65d5492653c95e970de0baa09002da20f57ac"
+    },
+    {
+      "source": "referanslar/My Collection.bib",
+      "path": "references/My Collection.bib",
+      "bytes": 61674,
+      "sha256": "34b71a394d0b420b0525bce5b377c0b5f2977b6c620d72a89eb631a0f85fd8c7"
+    },
+    {
+      "source": "referanslar/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf",
+      "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf",
+      "bytes": 108637289,
+      "sha256": "7bea0beb4700f9b9d0a59466ae91c5811b95583d549657ecb281cb53bcc63150",
+      "parts": [
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "94cd47171565fe519d0a9954082568f154b4b7ce9df8f46df29313a396002c32"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-002",
+          "bytes": 10000000,
+          "sha256": "00087f5a9411280e82d761cbf014d23b8594065d335bfecfa8609213459fafa9"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-003",
+          "bytes": 10000000,
+          "sha256": "b9dab80d7d29c5bbd6af392fef3d8cda419180df74aae594e2f7754694a7b32c"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-004",
+          "bytes": 10000000,
+          "sha256": "fde346a479cc6817136c8a38f716bed00b4a0ff05b9a467fe7a3c711b65ab221"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-005",
+          "bytes": 10000000,
+          "sha256": "cc29662d15814b4fa70695e943322f82cfb776f9a346ab709bf646948ff7d0b3"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-006",
+          "bytes": 10000000,
+          "sha256": "bd082b699be6cc3dba4595ba0cd0dcc9080354fc110c5c8d3291382ab3387da4"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-007",
+          "bytes": 10000000,
+          "sha256": "fd464031cb057e31b0449d217fe7d005ed172a6c13d0c3017c3caece3600be99"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-008",
+          "bytes": 10000000,
+          "sha256": "e6d70af394fcf996520b68f999afd548b1b9534c16cf2b3d7e66961f25de18c4"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-009",
+          "bytes": 10000000,
+          "sha256": "c6bfe09e43a6cc39085eaf81b0c1a6b66024374f4dedff958ea9c9114063a554"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-010",
+          "bytes": 10000000,
+          "sha256": "870245a6fa0602b68a6c5003a0013370e284e51b4fe5213b7df55ae27136343e"
+        },
+        {
+          "path": "references/Yang, Sun - 2021 - A Robotic Arm Aided Writing Learning Companion for Children.pdf.parts/part-011",
+          "bytes": 8637289,
+          "sha256": "28a6519f8688169801824b823cfb306c80c818bbd1f85295021547f58804e66b"
+        }
+      ]
+    },
+    {
+      "source": "referanslar/Unknown - 2017 - 2017 International Conference on Indoor Positioning and Indoor Navigation (IPIN).pdf",
+      "path": "references/Unknown - 2017 - 2017 International Conference on Indoor Positioning and Indoor Navigation (IPIN).pdf",
+      "bytes": 1670794,
+      "sha256": "6d2b82199d4ddf02821adaf08d58168730c310eff4545228aa058795eccb63cf"
+    },
+    {
+      "source": "referanslar/Kantawong - 2022 - Indoor Fire Evacuation Guidance Using QR Code Vision-based combine with an Adaptive Routing Localization.pdf",
+      "path": "references/Kantawong - 2022 - Indoor Fire Evacuation Guidance Using QR Code Vision-based combine with an Adaptive Routing Localization.pdf",
+      "bytes": 3191073,
+      "sha256": "c79e3514b249f0d2e86108588b9fdda6f84fe3815d864e7a0aaf58b6edfe3c58"
+    },
+    {
+      "source": "referanslar/Yang et al. - 2025 - Lidar-Inertial SLAM Method Integrated with Visual QR Codes for Indoor Mobile Robots.pdf",
+      "path": "references/Yang et al. - 2025 - Lidar-Inertial SLAM Method Integrated with Visual QR Codes for Indoor Mobile Robots.pdf",
+      "bytes": 819254,
+      "sha256": "6424a137e1e0acc4909b5280083a8f18b548a9b38c6e35586dd93ccb134612b9"
+    },
+    {
+      "source": "referanslar/Zhu2007__getPDF.pdf",
+      "path": "references/Zhu2007__getPDF.pdf",
+      "bytes": 537799,
+      "sha256": "6d3f0d2e52dbb1c9b0d085b3c688a89d97f9b84785930decbf5415513b2d2a2b"
+    },
+    {
+      "source": "referanslar/Lee2022a__sensors-22-09654.pdf",
+      "path": "references/Lee2022a__sensors-22-09654.pdf",
+      "bytes": 4982725,
+      "sha256": "39195a91bf817f3ce83943a6d307fdae233601b09543415ab128c4420e21b4b0"
+    },
+    {
+      "source": "referanslar/Patel2021__Asmara, Fabroyir - 2023 - Marker vs. Markerless Usability Insights for Indoor Navigation with Handheld Augmented Reality Systems.pdf",
+      "path": "references/Patel2021__Asmara, Fabroyir - 2023 - Marker vs. Markerless Usability Insights for Indoor Navigation with Handheld Augmented Reality Systems.pdf",
+      "bytes": 677922,
+      "sha256": "65c56f81dc08aece0b642a1233f78d4e07269b6e4a141b0858e174b25a44ef07"
+    },
+    {
+      "source": "referanslar/Deliyska2021__e3sconf_icsf2021_04001.pdf",
+      "path": "references/Deliyska2021__e3sconf_icsf2021_04001.pdf",
+      "bytes": 369598,
+      "sha256": "38d76f1033dd6c27befca7f5b8d16ebf18edb40e4b0d30fc47486cc6304ae964"
+    },
+    {
+      "source": "referanslar/Rohmann2022__getPDF (3).pdf",
+      "path": "references/Rohmann2022__getPDF (3).pdf",
+      "bytes": 1625564,
+      "sha256": "e8ddddb3a0dde1b19923e0e78058cd1b926bef72961e972c21fd05e1171a18f2"
+    },
+    {
+      "source": "referanslar/Wada2020__getPDF (1).pdf",
+      "path": "references/Wada2020__getPDF (1).pdf",
+      "bytes": 558041,
+      "sha256": "8c097a356467874cbb0bdefed9a1eb023381a3856fe83f55317fdc9e213ce9f0"
+    },
+    {
+      "source": "referanslar/Huy2022__getPDF (4).pdf",
+      "path": "references/Huy2022__getPDF (4).pdf",
+      "bytes": 4378716,
+      "sha256": "465ce817e980d576e7429cd5c304af8568ea634bab73c26ef73e9f99b74c91b4"
+    },
+    {
+      "source": "referanslar/Bach2023__Application_of_QR_Code_for_Localization_and_Navigation_of_Indoor_Mobile_Robot.pdf",
+      "path": "references/Bach2023__Application_of_QR_Code_for_Localization_and_Navigation_of_Indoor_Mobile_Robot.pdf",
+      "bytes": 3218385,
+      "sha256": "99f1c8cd657813ff496f74e9979d92c031cc7a7bf6a2d5eac8f488d0ee6f2d67"
+    },
+    {
+      "source": "referanslar/Mamaeva2019__getPDF.pdf",
+      "path": "references/Mamaeva2019__getPDF.pdf",
+      "bytes": 698189,
+      "sha256": "ee8fc3df0331821b42f94452364f2e56ed9fa24113c6b1611148f9b35bf78096"
+    },
+    {
+      "source": "referanslar/Antunes2019__download.pdf",
+      "path": "references/Antunes2019__download.pdf",
+      "bytes": 2421564,
+      "sha256": "41e5e0bf044310a1e8b8334b31b00165f83507acea8300a5dd19eeee00b092eb"
+    },
+    {
+      "source": "referanslar/Habha2021__habha2021.pdf",
+      "path": "references/Habha2021__habha2021.pdf",
+      "bytes": 555428,
+      "sha256": "a2668a26a7e8bfab735f78b8fa71eb9efa29cb01d5900e8ab01697711967af80"
+    },
+    {
+      "source": "referanslar/Zheng2022__getPDF (2).pdf",
+      "path": "references/Zheng2022__getPDF (2).pdf",
+      "bytes": 864319,
+      "sha256": "64d87936e61a7d8f28a9782a3e78aa5d40db2266b7c4ea3ecc4f836d11d131cc"
+    },
+    {
+      "source": "referanslar/Liandana2022__getPDF (5).pdf",
+      "path": "references/Liandana2022__getPDF (5).pdf",
+      "bytes": 618020,
+      "sha256": "852bc0fa7e18f7637d23f5db62124df946567bd5d046ef5618bd16da29f7ab6b"
+    },
+    {
+      "source": "referanslar/Gu, Lo, Niemegeers - 2009 - A survey of indoor positioning systems for wireless personal networks.pdf",
+      "path": "references/Gu, Lo, Niemegeers - 2009 - A survey of indoor positioning systems for wireless personal networks.pdf",
+      "bytes": 1860656,
+      "sha256": "0b0089af154d06a20186a25af83b5a158503f1cde916f22983573bce355f7855"
+    },
+    {
+      "source": "referanslar/Patel, Subramanian - 2021 - AUGMENTED REALITY BASED INDOOR NAVIGATION USING POINT CLOUD LOCALIZATION.pdf",
+      "path": "references/Patel, Subramanian - 2021 - AUGMENTED REALITY BASED INDOOR NAVIGATION USING POINT CLOUD LOCALIZATION.pdf",
+      "bytes": 2049344,
+      "sha256": "5df2950a5dc59a10fa9afb0e70d2002844b3610ecd6a14d853792ce2b03d53d8"
+    },
+    {
+      "source": "referanslar/Zhou - 2021 - Hospital Indoor Navigation System Based on QR Codes.pdf",
+      "path": "references/Zhou - 2021 - Hospital Indoor Navigation System Based on QR Codes.pdf",
+      "bytes": 395640,
+      "sha256": "981d0d9d9dbdf1b6c8f8c46748b4d19f08002a1b0772ecf1b125ca1fea730f4c"
+    },
+    {
+      "source": "referanslar/Alkady et al. - 2024 - SINS_AR An Efficient Smart Indoor Navigation System Based on Augmented Reality.pdf",
+      "path": "references/Alkady et al. - 2024 - SINS_AR An Efficient Smart Indoor Navigation System Based on Augmented Reality.pdf",
+      "bytes": 2040343,
+      "sha256": "dc126d248f97c6c112bdba4f0b1a2b2984794f59e111b5c21127526c97d00a3f"
+    },
+    {
+      "source": "referanslar/Ogrinc et al. - 2024 - Passive Tag-Based Indoor Navigation and Localization System Using QR Codes A Proof of Concept.pdf",
+      "path": "references/Ogrinc et al. - 2024 - Passive Tag-Based Indoor Navigation and Localization System Using QR Codes A Proof of Concept.pdf",
+      "bytes": 563582,
+      "sha256": "1ce78d8860d3baffa168495373e3a8e4f28548691eb9869e1e4862c705d37b8e"
+    },
+    {
+      "source": "referanslar/Umaria, Jethava - 2016 - Enhancing the Data Storage Capacity in QR Code Using Compression Algorithm and Achieving Security and Further D.pdf",
+      "path": "references/Umaria, Jethava - 2016 - Enhancing the Data Storage Capacity in QR Code Using Compression Algorithm and Achieving Security and Further D.pdf",
+      "bytes": 241411,
+      "sha256": "7c2f11e0eb5832d336558b8fccff67a3d870306715004bb80b4eaffd3fabd267"
+    },
+    {
+      "source": "referanslar/Xu et al. - 2022 - A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR.pdf",
+      "path": "references/Xu et al. - 2022 - A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR.pdf",
+      "bytes": 21793755,
+      "sha256": "7a6f0f6d076e6bd5e51493389546644f89e6e1c41845c80b412fcebaa2fe07b6",
+      "parts": [
+        {
+          "path": "references/Xu et al. - 2022 - A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR.pdf.parts/part-001",
+          "bytes": 10000000,
+          "sha256": "df65f0a990e304d5389aa9ac6fee1b85faa239825281b45a29a8acabf48e74cb"
+        },
+        {
+          "path": "references/Xu et al. - 2022 - A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR.pdf.parts/part-002",
+          "bytes": 10000000,
+          "sha256": "33084b816ef24c684ccc7a7f4bf6e57bea20548b97af3b87951741c11e861752"
+        },
+        {
+          "path": "references/Xu et al. - 2022 - A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR.pdf.parts/part-003",
+          "bytes": 1793755,
+          "sha256": "a7e44aaab41841157ff075f3a0930c71d6f8c1d32eeb9048ea48bde678d717c6"
+        }
+      ]
+    },
+    {
+      "source": "referanslar/Maraşlı - 2018 - Design of a New Fuel Recognation System Based on RFID View project.pdf",
+      "path": "references/Maraşlı - 2018 - Design of a New Fuel Recognation System Based on RFID View project.pdf",
+      "bytes": 1082081,
+      "sha256": "51308628e766f257d69d36c0030084f9aa6d0ed1c87adfceec9071b18d95e2b3"
+    },
+    {
+      "source": "referanslar/Pagar et al. - 2024 - Literature Survey on Indoor Navigation System Using QR Code and OSM.pdf",
+      "path": "references/Pagar et al. - 2024 - Literature Survey on Indoor Navigation System Using QR Code and OSM.pdf",
+      "bytes": 174001,
+      "sha256": "0811408ea2379eaacc17805389e048f01c7755101aba04b0ebdb03a2cb9ba3e1"
+    },
+    {
+      "source": "referanslar/Mishra, Tech Scholar, Mathuria - 2017 - A Review on QR Code.pdf",
+      "path": "references/Mishra, Tech Scholar, Mathuria - 2017 - A Review on QR Code.pdf",
+      "bytes": 458156,
+      "sha256": "fb751b1115a12ace201730d879853839394da216b049944d9e9211a262c3f6f6"
+    },
+    {
+      "source": "referanslar/Liu et al. - 2007 - Survey of wireless indoor positioning techniques and systems.pdf",
+      "path": "references/Liu et al. - 2007 - Survey of wireless indoor positioning techniques and systems.pdf",
+      "bytes": 732175,
+      "sha256": "e1eb22a75672b47b665ec9fc903fdeb16ff781edaf6d7d285d483421e28f7912"
+    },
+    {
+      "source": "referanslar/Thesis, Mautz - Unknown - ETH Library Indoor positioning technologies.pdf",
+      "path": "references/Thesis, Mautz - Unknown - ETH Library Indoor positioning technologies.pdf",
+      "bytes": 3828671,
+      "sha256": "fe8679a88532420ae08357934fbd3a3fe61930f317c8b56a2976aee4af9a33df"
+    },
+    {
+      "source": "referanslar/Liu, Zhang - 2023 - INDOOR POSITIONING AND NAVIGATION BASED ON QR CODE MAP.pdf",
+      "path": "references/Liu, Zhang - 2023 - INDOOR POSITIONING AND NAVIGATION BASED ON QR CODE MAP.pdf",
+      "bytes": 3635563,
+      "sha256": "c645b392edf8b66895ffadec003e4f274eb6b19c8f241b4ae028d29250bb82c5"
+    },
+    {
+      "source": "referanslar/Alarifi et al. - 2016 - Ultra wideband indoor positioning technologies Analysis and recent advances.pdf",
+      "path": "references/Alarifi et al. - 2016 - Ultra wideband indoor positioning technologies Analysis and recent advances.pdf",
+      "bytes": 674005,
+      "sha256": "34c4c28e3167aea4b0de2e498a4e85edfe3672b92c0075ca43e4037a2218ea0b"
+    },
+    {
+      "source": "experiments/compare_ali.py",
+      "path": "experiments/compare_ali.py",
+      "bytes": 1814,
+      "sha256": "321407b63cd80edab6b278bbd1740b9c90ef765b603a3cc144795a3622cf5bf4"
+    },
+    {
+      "source": "experiments/results/.~lock.72_video_qr_okuma_sonuclari.xlsx#",
+      "path": "archive/workspace_artifacts/experiments/results/.~lock.72_video_qr_okuma_sonuclari.xlsx#",
+      "bytes": 74,
+      "sha256": "d1b499a2b1939dda61a983884825e8c53649e0ad0c03143c1afbe3569d1aed38"
+    },
+    {
+      "source": "experiments/results/aydinlik_180_qr_baski_sonuclari.csv",
+      "path": "experiments/results/aydinlik_180_qr_baski_sonuclari.csv",
+      "bytes": 4663,
+      "sha256": "742012a925bb4ec9a883340793ebc7c2c9021c54cf04ea49061c9712885ab229"
+    },
+    {
+      "source": "experiments/results/aydinlik_180_qr_baskilari.jpg",
+      "path": "experiments/results/aydinlik_180_qr_baskilari.jpg",
+      "bytes": 334057,
+      "sha256": "e9b684dcb41c59510a5e4e8ee812486618246b572cda21a5592750756a377330"
+    },
+    {
+      "source": "experiments/results/72_video_qr_okuma_sonuclari.xlsx",
+      "path": "experiments/results/72_video_qr_okuma_sonuclari.xlsx",
+      "bytes": 70146,
+      "sha256": "db263b380d97099c18323a6b6f3fc76cc5ffa978bbc9e3856f6b311f446b577f"
+    },
+    {
+      "source": "experiments/results/72_video_qr_bilesen_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_bilesen_karsilastirmasi.xlsx",
+      "bytes": 172254,
+      "sha256": "ce6c867a405006f7d8e549c538513340e29c4e986256ba91e86a2b3428d36405"
+    },
+    {
+      "source": "experiments/results/72_video_qr_clahe_esikleme_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_clahe_esikleme_karsilastirmasi.xlsx",
+      "bytes": 108393,
+      "sha256": "e4a83b1e85cfa4c0fd2892200ded36d611e35a8f55c37a9e9135a192b1f4e7ac"
+    },
+    {
+      "source": "experiments/results/uc_pyzbar_surumuyle_okunamayan_baskilar.csv",
+      "path": "experiments/results/uc_pyzbar_surumuyle_okunamayan_baskilar.csv",
+      "bytes": 13789,
+      "sha256": "aa71da8ea95c796a0d52c515e1e8114908799e95e37da54dc2b72e3e245a9063"
+    },
+    {
+      "source": "experiments/results/72_video_qr_aydinlatma_normalizasyonu_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_aydinlatma_normalizasyonu_karsilastirmasi.xlsx",
+      "bytes": 80360,
+      "sha256": "d65c9c2b5d8b41546cb39ec9c1908fccfb41434ea13edb043926d4cab987cbbb"
+    },
+    {
+      "source": "experiments/results/72_video_qr_los_kare_birlestirme_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_los_kare_birlestirme_karsilastirmasi.xlsx",
+      "bytes": 82952,
+      "sha256": "ed59e28229fd0fe113ae266ca17fcbda7039197652503760416f93e20a32fc16"
+    },
+    {
+      "source": "experiments/results/24_los_video_qr_1_5x_buyutme_karsilastirmasi.xlsx",
+      "path": "experiments/results/24_los_video_qr_1_5x_buyutme_karsilastirmasi.xlsx",
+      "bytes": 38538,
+      "sha256": "05d98cf0695242ea6541b0a4c1df3bb38a1e872c49d750b354276712cd58289f"
+    },
+    {
+      "source": "experiments/results/24_los_video_qr_renk_kanali_karsilastirmasi.xlsx",
+      "path": "experiments/results/24_los_video_qr_renk_kanali_karsilastirmasi.xlsx",
+      "bytes": 38565,
+      "sha256": "542c770d9f748d2044a0d0b39292710d948d753c84439eab761a92ba5027ee74"
+    },
+    {
+      "source": "experiments/results/qr_02_aydinlik_180_pyzbar.csv",
+      "path": "experiments/results/qr_02_aydinlik_180_pyzbar.csv",
+      "bytes": 31910,
+      "sha256": "5b50697ed9139bfdf709aed12d444762faedb1e9e137f917e0314aa3fd3cc8bb"
+    },
+    {
+      "source": "experiments/results/qr_02_aydinlik_180_opencv.csv",
+      "path": "experiments/results/qr_02_aydinlik_180_opencv.csv",
+      "bytes": 16756,
+      "sha256": "c36aaeb64687a6cd4812622f03f79e034d50fadbff40ccfc9c5d60fa7a9423a9"
+    },
+    {
+      "source": "experiments/results/24_los_video_qr_chen_karsilastirmasi.xlsx",
+      "path": "experiments/results/24_los_video_qr_chen_karsilastirmasi.xlsx",
+      "bytes": 454355,
+      "sha256": "60ba2bfddbd98c2af7e82fa61c7dfe75abb5fb3641b71834f26ade88e9094ce6"
+    },
+    {
+      "source": "experiments/results/72_video_qr_dondurme_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_dondurme_karsilastirmasi.xlsx",
+      "bytes": 1600838,
+      "sha256": "853ff825559c864ba02a4ad53d95ba03f333d683ba4e3e28ff7eb9305d97080a"
+    },
+    {
+      "source": "experiments/results/24_los_video_qr_retinex_unet_karsilastirmasi.xlsx",
+      "path": "experiments/results/24_los_video_qr_retinex_unet_karsilastirmasi.xlsx",
+      "bytes": 552926,
+      "sha256": "87a0da8c0bcdeec5484ecb422af1f8eae2fb7cd66ba567c7a2bff9c67f053965"
+    },
+    {
+      "source": "experiments/results/72_video_qr_adaptif_unet_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_adaptif_unet_karsilastirmasi.xlsx",
+      "bytes": 1499983,
+      "sha256": "09fac7435d0c1256995aed6269c59d3697081811d485ed87db0dae15e286e002"
+    },
+    {
+      "source": "experiments/results/72_video_qr_vlight_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_vlight_karsilastirmasi.xlsx",
+      "bytes": 1571684,
+      "sha256": "69f957e4fec875f0f7b32cfbe5bdd9af47c9ca366939b33dc15d8cd1439a247d"
+    },
+    {
+      "source": "experiments/results/72_video_qr_ali_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_ali_karsilastirmasi.xlsx",
+      "bytes": 1561255,
+      "sha256": "ada7ec73eba2cbe3154c76a2a1fd9821fd2fbbff42b90e7b24dc51fb6f504848"
+    },
+    {
+      "source": "experiments/results/72_video_qr_retinex_sonra_dondurme_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_retinex_sonra_dondurme_karsilastirmasi.xlsx",
+      "bytes": 1600033,
+      "sha256": "9a6b0af3d8dca33f31675c1cdfe0a62988a911725133d887d3aeb79f1f1f70c0"
+    },
+    {
+      "source": "experiments/results/72_video_qr_opencv_retinex_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_opencv_retinex_karsilastirmasi.xlsx",
+      "bytes": 1668384,
+      "sha256": "6147db8831a47f3d9945d1a440cbebb7bf2ebf3b4134ceffef13e2479f6da0c1"
+    },
+    {
+      "source": "experiments/results/72_video_qr_clahe_retinex_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_clahe_retinex_karsilastirmasi.xlsx",
+      "bytes": 3264565,
+      "sha256": "e15d9eee53b6a65ac638006eb17a1e32c2b730a70c96224cbaed0797c128a3d8"
+    },
+    {
+      "source": "experiments/results/72_video_qr_clahe_retinex_dondurme_karsilastirmasi.xlsx",
+      "path": "experiments/results/72_video_qr_clahe_retinex_dondurme_karsilastirmasi.xlsx",
+      "bytes": 1602035,
+      "sha256": "036dbc718cf45dfe575e8007d583ae34cebdba573a12504f2e81c33c7a1371f8"
+    },
+    {
+      "source": "experiments/compare_chen_low_light.py",
+      "path": "experiments/compare_chen_low_light.py",
+      "bytes": 17099,
+      "sha256": "09bd500fd43b7eafa317e6b926f653dde0dee6fdd83073970ae3b2ee64feb0ef"
+    },
+    {
+      "source": "experiments/compare_rotation.py",
+      "path": "experiments/compare_rotation.py",
+      "bytes": 13927,
+      "sha256": "e8feae536941b0328a511669ac938410b252b228a11ed15dfdbed82578142332"
+    },
+    {
+      "source": "experiments/train_qr_retinex_unet.py",
+      "path": "experiments/train_qr_retinex_unet.py",
+      "bytes": 4367,
+      "sha256": "53e89118c31953e330657c5e6117ffe5e118cdae7bfab6493f1dcc7f1d08c02d"
+    },
+    {
+      "source": "experiments/compare_retinex_unet_low_light.py",
+      "path": "experiments/compare_retinex_unet_low_light.py",
+      "bytes": 9679,
+      "sha256": "1365601856aca5659b24c739b6310b2e5de26ef90336450569b2046b21a1125c"
+    },
+    {
+      "source": "experiments/compare_adaptive_unet.py",
+      "path": "experiments/compare_adaptive_unet.py",
+      "bytes": 11022,
+      "sha256": "8bd6ac01b141fc5f98bfee0071039e735e37710a8e553e492fb924c9ba7a9689"
+    },
+    {
+      "source": "experiments/compare_vlight.py",
+      "path": "experiments/compare_vlight.py",
+      "bytes": 10536,
+      "sha256": "646192294c4431895cffefa7a3fe4e2d3741498519716c742960bc83c2214707"
+    },
+    {
+      "source": "experiments/compare_retinex_then_rotation.py",
+      "path": "experiments/compare_retinex_then_rotation.py",
+      "bytes": 4244,
+      "sha256": "b6313d4386448e6357bb4f6e70244ad2ff4b19cfccbec244d966ddc928377e3d"
+    },
+    {
+      "source": "experiments/compare_opencv_retinex.py",
+      "path": "experiments/compare_opencv_retinex.py",
+      "bytes": 10216,
+      "sha256": "413a23ba22455fb5a7197020b1ea9c3bf55ead536d62886bfd3411e6f4108416"
+    },
+    {
+      "source": "experiments/compare_clahe_retinex.py",
+      "path": "experiments/compare_clahe_retinex.py",
+      "bytes": 13030,
+      "sha256": "68e8e1b508fc5b5f4d10812494dbeb3576206e7defd35d99d4d0343e601c3e56"
+    },
+    {
+      "source": "experiments/compare_clahe_retinex_rotation.py",
+      "path": "experiments/compare_clahe_retinex_rotation.py",
+      "bytes": 4348,
+      "sha256": "b6433064d091b277a504213a3deb3c7e99bf3809cfcf32484879bc620d5176bf"
+    }
+  ]
+}
