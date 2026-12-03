@@ -1,0 +1,5357 @@
+{
+  "validation": {
+    "videos": 72,
+    "passages": 360,
+    "roi_pairs": 22801,
+    "camera_frames": 17752,
+    "original_differences": {
+      "v2": {
+        "count": 0,
+        "first": null
+      },
+      "clahe": {
+        "count": 0,
+        "first": null
+      },
+      "adaptive": {
+        "count": 0,
+        "first": null
+      },
+      "proposed": {
+        "count": 0,
+        "first": null
+      }
+    },
+    "opencv_archive": {
+      "source": "/tmp/qr72/opencv-retinex-measurements.json",
+      "checked": 22801,
+      "previous_correct_frames": 3938,
+      "current_correct_frames": 3937,
+      "count": 1,
+      "first": [
+        "synthetic_qr_05_Parlak_Işık_90.mp4",
+        1,
+        56,
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        []
+      ],
+      "counts_by_video": {
+        "synthetic_qr_05_Parlak_Işık_90.mp4": 1
+      }
+    },
+    "complete": true,
+    "input_exceptions": [],
+    "new_reference_counts": {
+      "v2": 184,
+      "clahe": 190,
+      "adaptive": 187,
+      "proposed": 193
+    },
+    "old_reference_counts": {
+      "v2": 184,
+      "clahe": 190,
+      "adaptive": 187,
+      "proposed": 193
+    }
+  },
+  "summary": [
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "Pyzbar V2",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 360,
+      "Doğru geçiş": 184,
+      "ROI sayısı": 22801,
+      "Doğru kare": 8856,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 933.3333333333334,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 292.997068331,
+      "ROI duvar toplam (sn)": 293.082199625,
+      "ROI CPU Ortalama (ms)": 12.850185006403228,
+      "ROI CPU Medyan (ms)": 11.443451,
+      "ROI CPU P90 (ms)": 17.119016,
+      "ROI CPU P95 (ms)": 18.96214,
+      "ROI duvar Ortalama (ms)": 12.853918671330206,
+      "ROI duvar Medyan (ms)": 11.447609,
+      "ROI duvar P90 (ms)": 17.121435,
+      "ROI duvar P95 (ms)": 18.966425,
+      "Kamera karesi CPU Ortalama (ms)": 19.38965444583416,
+      "Kamera karesi CPU Medyan (ms)": 19.651328,
+      "Kamera karesi CPU P90 (ms)": 29.898207,
+      "Kamera karesi CPU P95 (ms)": 32.73634,
+      "Kamera karesi duvar Ortalama (ms)": 19.395288175832174,
+      "Kamera karesi duvar Medyan (ms)": 19.65602,
+      "Kamera karesi duvar P90 (ms)": 29.911484,
+      "Kamera karesi duvar P95 (ms)": 32.7462855
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9052,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 335.616252457,
+      "ROI duvar toplam (sn)": 335.717267398,
+      "ROI CPU Ortalama (ms)": 14.719365486469894,
+      "ROI CPU Medyan (ms)": 13.920565,
+      "ROI CPU P90 (ms)": 20.158695,
+      "ROI CPU P95 (ms)": 22.092888,
+      "ROI duvar Ortalama (ms)": 14.723795772027543,
+      "ROI duvar Medyan (ms)": 13.923196,
+      "ROI duvar P90 (ms)": 20.165939,
+      "ROI duvar P95 (ms)": 22.103248,
+      "Kamera karesi CPU Ortalama (ms)": 22.210062368936537,
+      "Kamera karesi CPU Medyan (ms)": 21.793202,
+      "Kamera karesi CPU P90 (ms)": 34.657784,
+      "Kamera karesi CPU P95 (ms)": 37.72994,
+      "Kamera karesi duvar Ortalama (ms)": 22.21674723036199,
+      "Kamera karesi duvar Medyan (ms)": 21.796284,
+      "Kamera karesi duvar P90 (ms)": 34.665397,
+      "Kamera karesi duvar P95 (ms)": 37.738347000000005
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "V2 + adaptif Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 187,
+      "ROI sayısı": 22801,
+      "Doğru kare": 8995,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5857,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 946.6666666666669,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 445.4068905330003,
+      "ROI duvar toplam (sn)": 445.568394502,
+      "ROI CPU Ortalama (ms)": 19.53453315788781,
+      "ROI CPU Medyan (ms)": 15.7520125,
+      "ROI CPU P90 (ms)": 35.321178,
+      "ROI CPU P95 (ms)": 38.882127,
+      "ROI duvar Ortalama (ms)": 19.54161635463357,
+      "ROI duvar Medyan (ms)": 15.759315,
+      "ROI duvar P90 (ms)": 35.3379805,
+      "ROI duvar P95 (ms)": 38.890131,
+      "Kamera karesi CPU Ortalama (ms)": 29.475672724042088,
+      "Kamera karesi CPU Medyan (ms)": 26.75482,
+      "Kamera karesi CPU P90 (ms)": 60.615556,
+      "Kamera karesi CPU P95 (ms)": 68.208083,
+      "Kamera karesi duvar Ortalama (ms)": 29.48636056528357,
+      "Kamera karesi duvar Medyan (ms)": 26.76189,
+      "Kamera karesi duvar P90 (ms)": 60.633897,
+      "Kamera karesi duvar P95 (ms)": 68.24949749999999
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7682435250003,
+      "ROI duvar toplam (sn)": 486.944631905,
+      "ROI CPU Ortalama (ms)": 21.348548025305906,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.438523,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.356284018464105,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4630775,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.21284121004567,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.22451405631659,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "OpenCV V2",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 360,
+      "Doğru geçiş": 139,
+      "ROI sayısı": 22801,
+      "Doğru kare": 3937,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 300.0,
+      "İlk doğru okuma P90 (video ms)": 1533.3333333333333,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 221.59760782,
+      "ROI duvar toplam (sn)": 221.658995048,
+      "ROI CPU Ortalama (ms)": 9.718767063725275,
+      "ROI CPU Medyan (ms)": 8.801474,
+      "ROI CPU P90 (ms)": 12.165357,
+      "ROI CPU P95 (ms)": 14.031314,
+      "ROI duvar Ortalama (ms)": 9.72145936792246,
+      "ROI duvar Medyan (ms)": 8.803931,
+      "ROI duvar P90 (ms)": 12.168111,
+      "ROI duvar P95 (ms)": 14.043928,
+      "Kamera karesi CPU Ortalama (ms)": 14.664655404672093,
+      "Kamera karesi CPU Medyan (ms)": 16.039013,
+      "Kamera karesi CPU P90 (ms)": 21.701227,
+      "Kamera karesi CPU P95 (ms)": 24.487009999999998,
+      "Kamera karesi duvar Ortalama (ms)": 14.668717824631065,
+      "Kamera karesi duvar Medyan (ms)": 16.045016,
+      "Kamera karesi duvar P90 (ms)": 21.704755,
+      "Kamera karesi duvar P95 (ms)": 24.4952445
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "ZXing-C++",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 360,
+      "Doğru geçiş": 183,
+      "ROI sayısı": 22801,
+      "Doğru kare": 8839,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 966.6666666666666,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 7.895378093,
+      "ROI duvar toplam (sn)": 7.911856339,
+      "ROI CPU Ortalama (ms)": 0.3462733254243235,
+      "ROI CPU Medyan (ms)": 0.320913,
+      "ROI CPU P90 (ms)": 0.513335,
+      "ROI CPU P95 (ms)": 0.605803,
+      "ROI duvar Ortalama (ms)": 0.346996023814745,
+      "ROI duvar Medyan (ms)": 0.321624,
+      "ROI duvar P90 (ms)": 0.514212,
+      "ROI duvar P95 (ms)": 0.606731,
+      "Kamera karesi CPU Ortalama (ms)": 0.5224920980080736,
+      "Kamera karesi CPU Medyan (ms)": 0.459782,
+      "Kamera karesi CPU P90 (ms)": 0.863285,
+      "Kamera karesi CPU P95 (ms)": 0.9894229999999999,
+      "Kamera karesi duvar Ortalama (ms)": 0.5235825781880749,
+      "Kamera karesi duvar Medyan (ms)": 0.460772,
+      "Kamera karesi duvar P90 (ms)": 0.865347,
+      "Kamera karesi duvar P95 (ms)": 0.9910220000000001
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Tümü",
+      "Yöntem": "WeChatQRCode",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 360,
+      "Doğru geçiş": 208,
+      "ROI sayısı": 22801,
+      "Doğru kare": 10429,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 866.6666666666666,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 828.829434071,
+      "ROI duvar toplam (sn)": 829.006579868,
+      "ROI CPU Ortalama (ms)": 36.350573837594844,
+      "ROI CPU Medyan (ms)": 34.653988,
+      "ROI CPU P90 (ms)": 82.523319,
+      "ROI CPU P95 (ms)": 89.097342,
+      "ROI duvar Ortalama (ms)": 36.35834304933994,
+      "ROI duvar Medyan (ms)": 34.679338,
+      "ROI duvar P90 (ms)": 82.542783,
+      "ROI duvar P95 (ms)": 89.132975,
+      "Kamera karesi CPU Ortalama (ms)": 54.849409970948315,
+      "Kamera karesi CPU Medyan (ms)": 53.853684,
+      "Kamera karesi CPU P90 (ms)": 101.305649,
+      "Kamera karesi CPU P95 (ms)": 133.0578865,
+      "Kamera karesi duvar Ortalama (ms)": 54.861132940771625,
+      "Kamera karesi duvar Medyan (ms)": 53.867479,
+      "Kamera karesi duvar P90 (ms)": 101.348655,
+      "Kamera karesi duvar P95 (ms)": 133.1040955
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "Pyzbar V2",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 120,
+      "Doğru geçiş": 28,
+      "ROI sayısı": 6531,
+      "Doğru kare": 337,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1373.3333333333335,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 81.056607713,
+      "ROI duvar toplam (sn)": 81.080390633,
+      "ROI CPU Ortalama (ms)": 12.411056149594243,
+      "ROI CPU Medyan (ms)": 10.955598,
+      "ROI CPU P90 (ms)": 16.165615,
+      "ROI CPU P95 (ms)": 17.1997565,
+      "ROI duvar Ortalama (ms)": 12.414697693002603,
+      "ROI duvar Medyan (ms)": 10.961704,
+      "ROI duvar P90 (ms)": 16.167,
+      "ROI duvar P95 (ms)": 17.2051435,
+      "Kamera karesi CPU Ortalama (ms)": 17.810724612832345,
+      "Kamera karesi CPU Medyan (ms)": 16.006697,
+      "Kamera karesi CPU P90 (ms)": 27.541121,
+      "Kamera karesi CPU P95 (ms)": 29.8367885,
+      "Kamera karesi duvar Ortalama (ms)": 17.815950479674797,
+      "Kamera karesi duvar Medyan (ms)": 16.008277,
+      "Kamera karesi duvar P90 (ms)": 27.543996,
+      "Kamera karesi duvar P95 (ms)": 29.8432075
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 433,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 100.58489225,
+      "ROI duvar toplam (sn)": 100.615468962,
+      "ROI CPU Ortalama (ms)": 15.40114718266728,
+      "ROI CPU Medyan (ms)": 14.319111,
+      "ROI CPU P90 (ms)": 19.452035,
+      "ROI CPU P95 (ms)": 20.6524035,
+      "ROI duvar Ortalama (ms)": 15.405828963711528,
+      "ROI duvar Medyan (ms)": 14.327529,
+      "ROI duvar P90 (ms)": 19.459599,
+      "ROI duvar P95 (ms)": 20.654659000000002,
+      "Kamera karesi CPU Ortalama (ms)": 22.101712206108548,
+      "Kamera karesi CPU Medyan (ms)": 19.245352,
+      "Kamera karesi CPU P90 (ms)": 33.945096,
+      "Kamera karesi CPU P95 (ms)": 36.2187185,
+      "Kamera karesi duvar Ortalama (ms)": 22.10843088595913,
+      "Kamera karesi duvar Medyan (ms)": 19.248654,
+      "Kamera karesi duvar P90 (ms)": 33.949816,
+      "Kamera karesi duvar P95 (ms)": 36.231206
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "V2 + adaptif Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 31,
+      "ROI sayısı": 6531,
+      "Doğru kare": 476,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5857,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 213.05254565,
+      "ROI duvar toplam (sn)": 213.138927966,
+      "ROI CPU Ortalama (ms)": 32.62173413719185,
+      "ROI CPU Medyan (ms)": 33.206108,
+      "ROI CPU P90 (ms)": 40.880577,
+      "ROI CPU P95 (ms)": 43.444205749999995,
+      "ROI duvar Ortalama (ms)": 32.63496064400551,
+      "ROI duvar Medyan (ms)": 33.213609,
+      "ROI duvar P90 (ms)": 40.8950905,
+      "ROI duvar P95 (ms)": 43.4551525,
+      "Kamera karesi CPU Ortalama (ms)": 46.81444641836959,
+      "Kamera karesi CPU Medyan (ms)": 40.600012,
+      "Kamera karesi CPU P90 (ms)": 72.353132,
+      "Kamera karesi CPU P95 (ms)": 76.32749050000001,
+      "Kamera karesi duvar Ortalama (ms)": 46.83342737112722,
+      "Kamera karesi duvar Medyan (ms)": 40.608488,
+      "Kamera karesi duvar P90 (ms)": 72.383308,
+      "Kamera karesi duvar P95 (ms)": 76.3645415
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.322999053,
+      "ROI duvar toplam (sn)": 231.415175925,
+      "ROI CPU Ortalama (ms)": 35.419231213137344,
+      "ROI CPU Medyan (ms)": 36.261292,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.43334495865871,
+      "ROI duvar Medyan (ms)": 36.2778635,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.829048352669744,
+      "Kamera karesi CPU Medyan (ms)": 44.02026,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.849302554383655,
+      "Kamera karesi duvar Medyan (ms)": 44.040302,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "OpenCV V2",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 120,
+      "Doğru geçiş": 17,
+      "ROI sayısı": 6531,
+      "Doğru kare": 92,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 33.333333333333336,
+      "İlk doğru okuma P90 (video ms)": 1620.0,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 59.955696643,
+      "ROI duvar toplam (sn)": 59.971326746,
+      "ROI CPU Ortalama (ms)": 9.180170975807687,
+      "ROI CPU Medyan (ms)": 8.601603,
+      "ROI CPU P90 (ms)": 11.438204,
+      "ROI CPU P95 (ms)": 12.478254,
+      "ROI duvar Ortalama (ms)": 9.182564193232277,
+      "ROI duvar Medyan (ms)": 8.604925,
+      "ROI duvar P90 (ms)": 11.444063,
+      "ROI duvar P95 (ms)": 12.480253000000001,
+      "Kamera karesi CPU Ortalama (ms)": 13.174180760931664,
+      "Kamera karesi CPU Medyan (ms)": 11.173995,
+      "Kamera karesi CPU P90 (ms)": 19.645079,
+      "Kamera karesi CPU P95 (ms)": 21.26908,
+      "Kamera karesi duvar Ortalama (ms)": 13.177615193583827,
+      "Kamera karesi duvar Medyan (ms)": 11.179952,
+      "Kamera karesi duvar P90 (ms)": 19.647741,
+      "Kamera karesi duvar P95 (ms)": 21.2715005
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "ZXing-C++",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 120,
+      "Doğru geçiş": 31,
+      "ROI sayısı": 6531,
+      "Doğru kare": 464,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1300.0,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 1.625392376,
+      "ROI duvar toplam (sn)": 1.629379953,
+      "ROI CPU Ortalama (ms)": 0.24887343071505127,
+      "ROI CPU Medyan (ms)": 0.229121,
+      "ROI CPU P90 (ms)": 0.319872,
+      "ROI CPU P95 (ms)": 0.3653535,
+      "ROI duvar Ortalama (ms)": 0.24948399219108866,
+      "ROI duvar Medyan (ms)": 0.229741,
+      "ROI duvar P90 (ms)": 0.32054,
+      "ROI duvar P95 (ms)": 0.36632299999999995,
+      "Kamera karesi CPU Ortalama (ms)": 0.3571505989892331,
+      "Kamera karesi CPU Medyan (ms)": 0.330692,
+      "Kamera karesi CPU P90 (ms)": 0.511757,
+      "Kamera karesi CPU P95 (ms)": 0.5704845000000001,
+      "Kamera karesi duvar Ortalama (ms)": 0.35802679696769946,
+      "Kamera karesi duvar Medyan (ms)": 0.331363,
+      "Kamera karesi duvar P90 (ms)": 0.512784,
+      "Kamera karesi duvar P95 (ms)": 0.5729215000000001
+    },
+    {
+      "Aile": "Çözücü karşılaştırması",
+      "Grup": "Loş",
+      "Yöntem": "WeChatQRCode",
+      "Zaman kaynağı": "Tek çağrıda doğrudan ölçüm",
+      "Geçiş": 120,
+      "Doğru geçiş": 31,
+      "ROI sayısı": 6531,
+      "Doğru kare": 558,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1033.3333333333333,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 240.290661874,
+      "ROI duvar toplam (sn)": 240.342353249,
+      "ROI CPU Ortalama (ms)": 36.79232305527484,
+      "ROI CPU Medyan (ms)": 39.74396,
+      "ROI CPU P90 (ms)": 53.506165,
+      "ROI CPU P95 (ms)": 58.09854300000001,
+      "ROI duvar Ortalama (ms)": 36.800237827132136,
+      "ROI duvar Medyan (ms)": 39.755838,
+      "ROI duvar P90 (ms)": 53.523762,
+      "ROI duvar P95 (ms)": 58.1278515,
+      "Kamera karesi CPU Ortalama (ms)": 52.79953018545374,
+      "Kamera karesi CPU Medyan (ms)": 47.68756,
+      "Kamera karesi CPU P90 (ms)": 88.808214,
+      "Kamera karesi CPU P95 (ms)": 97.818117,
+      "Kamera karesi duvar Ortalama (ms)": 52.8108884308943,
+      "Kamera karesi duvar Medyan (ms)": 47.709947,
+      "Kamera karesi duvar P90 (ms)": 88.817526,
+      "Kamera karesi duvar P95 (ms)": 97.834449
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 23,
+      "ROI sayısı": 5783,
+      "Doğru kare": 81,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 533.3333333333334,
+      "İlk doğru okuma P90 (video ms)": 1486.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.419694019,
+      "ROI duvar toplam (sn)": 119.471196439,
+      "ROI CPU Ortalama (ms)": 20.65012865623379,
+      "ROI CPU Medyan (ms)": 20.056608,
+      "ROI CPU P90 (ms)": 25.0253294,
+      "ROI CPU P95 (ms)": 26.736836399999998,
+      "ROI duvar Ortalama (ms)": 20.659034487117413,
+      "ROI duvar Medyan (ms)": 20.063953,
+      "ROI duvar P90 (ms)": 25.038711400000004,
+      "ROI duvar P95 (ms)": 26.7428573,
+      "Kamera karesi CPU Ortalama (ms)": 29.413717738669952,
+      "Kamera karesi CPU Medyan (ms)": 24.4711595,
+      "Kamera karesi CPU P90 (ms)": 44.1789041,
+      "Kamera karesi CPU P95 (ms)": 46.862559299999994,
+      "Kamera karesi duvar Ortalama (ms)": 29.426403063793106,
+      "Kamera karesi duvar Medyan (ms)": 24.485815,
+      "Kamera karesi duvar P90 (ms)": 44.2095224,
+      "Kamera karesi duvar P95 (ms)": 46.888834499999994
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 23,
+      "ROI sayısı": 5783,
+      "Doğru kare": 81,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 533.3333333333334,
+      "İlk doğru okuma P90 (video ms)": 1486.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.419694019,
+      "ROI duvar toplam (sn)": 119.471196439,
+      "ROI CPU Ortalama (ms)": 20.65012865623379,
+      "ROI CPU Medyan (ms)": 20.056608,
+      "ROI CPU P90 (ms)": 25.0253294,
+      "ROI CPU P95 (ms)": 26.736836399999998,
+      "ROI duvar Ortalama (ms)": 20.659034487117413,
+      "ROI duvar Medyan (ms)": 20.063953,
+      "ROI duvar P90 (ms)": 25.038711400000004,
+      "ROI duvar P95 (ms)": 26.7428573,
+      "Kamera karesi CPU Ortalama (ms)": 29.413717738669952,
+      "Kamera karesi CPU Medyan (ms)": 24.4711595,
+      "Kamera karesi CPU P90 (ms)": 44.1789041,
+      "Kamera karesi CPU P95 (ms)": 46.862559299999994,
+      "Kamera karesi duvar Ortalama (ms)": 29.426403063793106,
+      "Kamera karesi duvar Medyan (ms)": 24.485815,
+      "Kamera karesi duvar P90 (ms)": 44.2095224,
+      "Kamera karesi duvar P95 (ms)": 46.888834499999994
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Özgün gri → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 0,
+      "ROI sayısı": 5783,
+      "Doğru kare": 0,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": null,
+      "İlk doğru okuma P90 (video ms)": null,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 12.020080997,
+      "ROI duvar toplam (sn)": 12.024780928,
+      "ROI CPU Ortalama (ms)": 2.0785199718139373,
+      "ROI CPU Medyan (ms)": 2.013906,
+      "ROI CPU P90 (ms)": 2.4031156,
+      "ROI CPU P95 (ms)": 2.5397052999999996,
+      "ROI duvar Ortalama (ms)": 2.0793326868407402,
+      "ROI duvar Medyan (ms)": 2.014514,
+      "ROI duvar P90 (ms)": 2.4047248,
+      "ROI duvar P95 (ms)": 2.5401937,
+      "Kamera karesi CPU Ortalama (ms)": 2.9606110830049257,
+      "Kamera karesi CPU Medyan (ms)": 2.4284425,
+      "Kamera karesi CPU P90 (ms)": 4.306547,
+      "Kamera karesi CPU P95 (ms)": 4.5600758,
+      "Kamera karesi duvar Ortalama (ms)": 2.9617687014778324,
+      "Kamera karesi duvar Medyan (ms)": 2.428889,
+      "Kamera karesi duvar P90 (ms)": 4.3074914,
+      "Kamera karesi duvar P95 (ms)": 4.56100985
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Özgün gri → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 0,
+      "ROI sayısı": 5783,
+      "Doğru kare": 0,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": null,
+      "İlk doğru okuma P90 (video ms)": null,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 12.020080997,
+      "ROI duvar toplam (sn)": 12.024780928,
+      "ROI CPU Ortalama (ms)": 2.0785199718139373,
+      "ROI CPU Medyan (ms)": 2.013906,
+      "ROI CPU P90 (ms)": 2.4031156,
+      "ROI CPU P95 (ms)": 2.5397052999999996,
+      "ROI duvar Ortalama (ms)": 2.0793326868407402,
+      "ROI duvar Medyan (ms)": 2.014514,
+      "ROI duvar P90 (ms)": 2.4047248,
+      "ROI duvar P95 (ms)": 2.5401937,
+      "Kamera karesi CPU Ortalama (ms)": 2.9606110830049257,
+      "Kamera karesi CPU Medyan (ms)": 2.4284425,
+      "Kamera karesi CPU P90 (ms)": 4.306547,
+      "Kamera karesi CPU P95 (ms)": 4.5600758,
+      "Kamera karesi duvar Ortalama (ms)": 2.9617687014778324,
+      "Kamera karesi duvar Medyan (ms)": 2.428889,
+      "Kamera karesi duvar P90 (ms)": 4.3074914,
+      "Kamera karesi duvar P95 (ms)": 4.56100985
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Özgün gri → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 0,
+      "ROI sayısı": 5783,
+      "Doğru kare": 0,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": null,
+      "İlk doğru okuma P90 (video ms)": null,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 10.971573248,
+      "ROI duvar toplam (sn)": 10.979952802,
+      "ROI CPU Ortalama (ms)": 1.897211351893481,
+      "ROI CPU Medyan (ms)": 1.880985,
+      "ROI CPU P90 (ms)": 1.9720924,
+      "ROI CPU P95 (ms)": 2.1104139,
+      "ROI duvar Ortalama (ms)": 1.8986603496455128,
+      "ROI duvar Medyan (ms)": 1.882241,
+      "ROI duvar P90 (ms)": 1.973428,
+      "ROI duvar P95 (ms)": 2.1125223999999996,
+      "Kamera karesi CPU Ortalama (ms)": 2.702357942857143,
+      "Kamera karesi CPU Medyan (ms)": 1.9659935,
+      "Kamera karesi CPU P90 (ms)": 3.8230175,
+      "Kamera karesi CPU P95 (ms)": 3.90164095,
+      "Kamera karesi duvar Ortalama (ms)": 2.704421872413793,
+      "Kamera karesi duvar Medyan (ms)": 1.967279,
+      "Kamera karesi duvar P90 (ms)": 3.8258137,
+      "Kamera karesi duvar P95 (ms)": 3.9044136
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Özgün gri → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 0,
+      "ROI sayısı": 5783,
+      "Doğru kare": 0,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": null,
+      "İlk doğru okuma P90 (video ms)": null,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 10.971573248,
+      "ROI duvar toplam (sn)": 10.979952802,
+      "ROI CPU Ortalama (ms)": 1.897211351893481,
+      "ROI CPU Medyan (ms)": 1.880985,
+      "ROI CPU P90 (ms)": 1.9720924,
+      "ROI CPU P95 (ms)": 2.1104139,
+      "ROI duvar Ortalama (ms)": 1.8986603496455128,
+      "ROI duvar Medyan (ms)": 1.882241,
+      "ROI duvar P90 (ms)": 1.973428,
+      "ROI duvar P95 (ms)": 2.1125223999999996,
+      "Kamera karesi CPU Ortalama (ms)": 2.702357942857143,
+      "Kamera karesi CPU Medyan (ms)": 1.9659935,
+      "Kamera karesi CPU P90 (ms)": 3.8230175,
+      "Kamera karesi CPU P95 (ms)": 3.90164095,
+      "Kamera karesi duvar Ortalama (ms)": 2.704421872413793,
+      "Kamera karesi duvar Medyan (ms)": 1.967279,
+      "Kamera karesi duvar P90 (ms)": 3.8258137,
+      "Kamera karesi duvar P95 (ms)": 3.9044136
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Retinex → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 11,
+      "ROI sayısı": 5783,
+      "Doğru kare": 15,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 766.6666666666666,
+      "İlk doğru okuma P90 (video ms)": 1733.3333333333333,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 61.366170848,
+      "ROI duvar toplam (sn)": 61.404172278,
+      "ROI CPU Ortalama (ms)": 10.611476888812033,
+      "ROI CPU Medyan (ms)": 10.342196,
+      "ROI CPU P90 (ms)": 12.812295800000001,
+      "ROI CPU P95 (ms)": 13.7800047,
+      "ROI duvar Ortalama (ms)": 10.618048120006916,
+      "ROI duvar Medyan (ms)": 10.347059,
+      "ROI duvar P90 (ms)": 12.8212582,
+      "ROI duvar P95 (ms)": 13.7843422,
+      "Kamera karesi CPU Ortalama (ms)": 15.114820405911331,
+      "Kamera karesi CPU Medyan (ms)": 12.783198,
+      "Kamera karesi CPU P90 (ms)": 22.5727823,
+      "Kamera karesi CPU P95 (ms)": 24.436699499999992,
+      "Kamera karesi duvar Ortalama (ms)": 15.12418036403941,
+      "Kamera karesi duvar Medyan (ms)": 12.7905305,
+      "Kamera karesi duvar P90 (ms)": 22.5812748,
+      "Kamera karesi duvar P95 (ms)": 24.447266499999994
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Retinex → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 11,
+      "ROI sayısı": 5783,
+      "Doğru kare": 15,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 766.6666666666666,
+      "İlk doğru okuma P90 (video ms)": 1733.3333333333333,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 61.366170848,
+      "ROI duvar toplam (sn)": 61.404172278,
+      "ROI CPU Ortalama (ms)": 10.611476888812033,
+      "ROI CPU Medyan (ms)": 10.342196,
+      "ROI CPU P90 (ms)": 12.812295800000001,
+      "ROI CPU P95 (ms)": 13.7800047,
+      "ROI duvar Ortalama (ms)": 10.618048120006916,
+      "ROI duvar Medyan (ms)": 10.347059,
+      "ROI duvar P90 (ms)": 12.8212582,
+      "ROI duvar P95 (ms)": 13.7843422,
+      "Kamera karesi CPU Ortalama (ms)": 15.114820405911331,
+      "Kamera karesi CPU Medyan (ms)": 12.783198,
+      "Kamera karesi CPU P90 (ms)": 22.5727823,
+      "Kamera karesi CPU P95 (ms)": 24.436699499999992,
+      "Kamera karesi duvar Ortalama (ms)": 15.12418036403941,
+      "Kamera karesi duvar Medyan (ms)": 12.7905305,
+      "Kamera karesi duvar P90 (ms)": 22.5812748,
+      "Kamera karesi duvar P95 (ms)": 24.447266499999994
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Retinex → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 11,
+      "ROI sayısı": 5783,
+      "Doğru kare": 41,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 300.0,
+      "İlk doğru okuma P90 (video ms)": 1233.3333333333333,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 59.135630973,
+      "ROI duvar toplam (sn)": 59.176839937,
+      "ROI CPU Ortalama (ms)": 10.225770529655888,
+      "ROI CPU Medyan (ms)": 9.984253,
+      "ROI CPU P90 (ms)": 11.9055832,
+      "ROI CPU P95 (ms)": 12.835945499999996,
+      "ROI duvar Ortalama (ms)": 10.232896409648971,
+      "ROI duvar Medyan (ms)": 9.991676,
+      "ROI duvar P90 (ms)": 11.9172678,
+      "ROI duvar P95 (ms)": 12.8412683,
+      "Kamera karesi CPU Ortalama (ms)": 14.565426348029556,
+      "Kamera karesi CPU Medyan (ms)": 11.9002915,
+      "Kamera karesi CPU P90 (ms)": 21.643573,
+      "Kamera karesi CPU P95 (ms)": 22.916739999999997,
+      "Kamera karesi duvar Ortalama (ms)": 14.575576339162563,
+      "Kamera karesi duvar Medyan (ms)": 11.908650999999999,
+      "Kamera karesi duvar P90 (ms)": 21.656165499999997,
+      "Kamera karesi duvar P95 (ms)": 22.9343403
+    },
+    {
+      "Aile": "Zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Retinex → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 11,
+      "ROI sayısı": 5783,
+      "Doğru kare": 41,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 300.0,
+      "İlk doğru okuma P90 (video ms)": 1233.3333333333333,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 59.135630973,
+      "ROI duvar toplam (sn)": 59.176839937,
+      "ROI CPU Ortalama (ms)": 10.225770529655888,
+      "ROI CPU Medyan (ms)": 9.984253,
+      "ROI CPU P90 (ms)": 11.9055832,
+      "ROI CPU P95 (ms)": 12.835945499999996,
+      "ROI duvar Ortalama (ms)": 10.232896409648971,
+      "ROI duvar Medyan (ms)": 9.991676,
+      "ROI duvar P90 (ms)": 11.9172678,
+      "ROI duvar P95 (ms)": 12.8412683,
+      "Kamera karesi CPU Ortalama (ms)": 14.565426348029556,
+      "Kamera karesi CPU Medyan (ms)": 11.9002915,
+      "Kamera karesi CPU P90 (ms)": 21.643573,
+      "Kamera karesi CPU P95 (ms)": 22.916739999999997,
+      "Kamera karesi duvar Ortalama (ms)": 14.575576339162563,
+      "Kamera karesi duvar Medyan (ms)": 11.908650999999999,
+      "Kamera karesi duvar P90 (ms)": 21.656165499999997,
+      "Kamera karesi duvar P95 (ms)": 22.9343403
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9052,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 335.616252457,
+      "ROI duvar toplam (sn)": 335.717267398,
+      "ROI CPU Ortalama (ms)": 14.719365486469894,
+      "ROI CPU Medyan (ms)": 13.920565,
+      "ROI CPU P90 (ms)": 20.158695,
+      "ROI CPU P95 (ms)": 22.092888,
+      "ROI duvar Ortalama (ms)": 14.723795772027543,
+      "ROI duvar Medyan (ms)": 13.923196,
+      "ROI duvar P90 (ms)": 20.165939,
+      "ROI duvar P95 (ms)": 22.103248,
+      "Kamera karesi CPU Ortalama (ms)": 22.210062368936537,
+      "Kamera karesi CPU Medyan (ms)": 21.793202,
+      "Kamera karesi CPU P90 (ms)": 34.657784,
+      "Kamera karesi CPU P95 (ms)": 37.72994,
+      "Kamera karesi duvar Ortalama (ms)": 22.21674723036199,
+      "Kamera karesi duvar Medyan (ms)": 21.796284,
+      "Kamera karesi duvar P90 (ms)": 34.665397,
+      "Kamera karesi duvar P95 (ms)": 37.738347000000005
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7682435250003,
+      "ROI duvar toplam (sn)": 486.944631905,
+      "ROI CPU Ortalama (ms)": 21.348548025305906,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.438523,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.356284018464105,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4630775,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.21284121004567,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.22451405631659,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "Özgün gri → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9052,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 379.3686305030003,
+      "ROI duvar toplam (sn)": 379.498216394,
+      "ROI CPU Ortalama (ms)": 16.638245274461646,
+      "ROI CPU Medyan (ms)": 16.556335,
+      "ROI CPU P90 (ms)": 22.5688135,
+      "ROI CPU P95 (ms)": 24.182089,
+      "ROI duvar Ortalama (ms)": 16.643928616902766,
+      "ROI duvar Medyan (ms)": 16.560913,
+      "ROI duvar P90 (ms)": 22.584457,
+      "ROI duvar P95 (ms)": 24.1845455,
+      "Kamera karesi CPU Ortalama (ms)": 25.105461617563364,
+      "Kamera karesi CPU Medyan (ms)": 24.318058,
+      "Kamera karesi CPU P90 (ms)": 38.427245,
+      "Kamera karesi CPU P95 (ms)": 41.591945,
+      "Kamera karesi duvar Ortalama (ms)": 25.11403721752366,
+      "Kamera karesi duvar Medyan (ms)": 24.323271,
+      "Kamera karesi duvar P90 (ms)": 38.444588,
+      "Kamera karesi duvar P95 (ms)": 41.602632
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "Özgün gri → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9052,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 378.3201227540003,
+      "ROI duvar toplam (sn)": 378.453388268,
+      "ROI CPU Ortalama (ms)": 16.592260109381165,
+      "ROI CPU Medyan (ms)": 16.499918,
+      "ROI CPU P90 (ms)": 22.4251605,
+      "ROI CPU P95 (ms)": 24.025957,
+      "ROI duvar Ortalama (ms)": 16.598104831717908,
+      "ROI duvar Medyan (ms)": 16.5056375,
+      "ROI duvar P90 (ms)": 22.430217,
+      "ROI duvar P95 (ms)": 24.032786,
+      "Kamera karesi CPU Ortalama (ms)": 25.036074565151214,
+      "Kamera karesi CPU Medyan (ms)": 24.226058,
+      "Kamera karesi CPU P90 (ms)": 38.317618,
+      "Kamera karesi CPU P95 (ms)": 41.365061,
+      "Kamera karesi duvar Ortalama (ms)": 25.04489367136523,
+      "Kamera karesi duvar Medyan (ms)": 24.235213,
+      "Kamera karesi duvar P90 (ms)": 38.329578,
+      "Kamera karesi duvar P95 (ms)": 41.3922385
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "Retinex → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9067,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 428.7147203540003,
+      "ROI duvar toplam (sn)": 428.877607744,
+      "ROI CPU Ortalama (ms)": 18.80245253953774,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 28.9270755,
+      "ROI CPU P95 (ms)": 31.0602365,
+      "ROI duvar Ortalama (ms)": 18.80959640998202,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 28.939039,
+      "ROI duvar P95 (ms)": 31.08042,
+      "Kamera karesi CPU Ortalama (ms)": 28.371035692806565,
+      "Kamera karesi CPU Medyan (ms)": 27.319338,
+      "Kamera karesi CPU P90 (ms)": 49.131754,
+      "Kamera karesi CPU P95 (ms)": 54.9381055,
+      "Kamera karesi duvar Ortalama (ms)": 28.381815084640326,
+      "Kamera karesi duvar Medyan (ms)": 27.330381,
+      "Kamera karesi duvar P90 (ms)": 49.165751,
+      "Kamera karesi duvar P95 (ms)": 54.9628445
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Tümü",
+      "Yöntem": "Retinex → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 191,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9093,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1000.0,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 426.4841804790003,
+      "ROI duvar toplam (sn)": 426.650275403,
+      "ROI CPU Ortalama (ms)": 18.704626133897634,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 28.5270535,
+      "ROI CPU P95 (ms)": 30.67011,
+      "ROI duvar Ortalama (ms)": 18.71191067948774,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 28.5366485,
+      "ROI duvar P95 (ms)": 30.683653,
+      "Kamera karesi CPU Ortalama (ms)": 28.22342535100258,
+      "Kamera karesi CPU Medyan (ms)": 27.121127,
+      "Kamera karesi CPU P90 (ms)": 48.654586,
+      "Kamera karesi CPU P95 (ms)": 54.1435095,
+      "Kamera karesi duvar Ortalama (ms)": 28.234417007676527,
+      "Kamera karesi duvar Medyan (ms)": 27.129675,
+      "Kamera karesi duvar P90 (ms)": 48.675668,
+      "Kamera karesi duvar P95 (ms)": 54.171431999999996
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 433,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 100.58489225,
+      "ROI duvar toplam (sn)": 100.615468962,
+      "ROI CPU Ortalama (ms)": 15.40114718266728,
+      "ROI CPU Medyan (ms)": 14.319111,
+      "ROI CPU P90 (ms)": 19.452035,
+      "ROI CPU P95 (ms)": 20.6524035,
+      "ROI duvar Ortalama (ms)": 15.405828963711528,
+      "ROI duvar Medyan (ms)": 14.327529,
+      "ROI duvar P90 (ms)": 19.459599,
+      "ROI duvar P95 (ms)": 20.654659000000002,
+      "Kamera karesi CPU Ortalama (ms)": 22.101712206108548,
+      "Kamera karesi CPU Medyan (ms)": 19.245352,
+      "Kamera karesi CPU P90 (ms)": 33.945096,
+      "Kamera karesi CPU P95 (ms)": 36.2187185,
+      "Kamera karesi duvar Ortalama (ms)": 22.10843088595913,
+      "Kamera karesi duvar Medyan (ms)": 19.248654,
+      "Kamera karesi duvar P90 (ms)": 33.949816,
+      "Kamera karesi duvar P95 (ms)": 36.231206
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.322999053,
+      "ROI duvar toplam (sn)": 231.415175925,
+      "ROI CPU Ortalama (ms)": 35.419231213137344,
+      "ROI CPU Medyan (ms)": 36.261292,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.43334495865871,
+      "ROI duvar Medyan (ms)": 36.2778635,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.829048352669744,
+      "Kamera karesi CPU Medyan (ms)": 44.02026,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.849302554383655,
+      "Kamera karesi duvar Medyan (ms)": 44.040302,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "Özgün gri → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 433,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 123.923386031,
+      "ROI duvar toplam (sn)": 123.968760414,
+      "ROI CPU Ortalama (ms)": 18.974641866636045,
+      "ROI CPU Medyan (ms)": 18.281051,
+      "ROI CPU P90 (ms)": 23.307881,
+      "ROI CPU P95 (ms)": 24.5275875,
+      "ROI duvar Ortalama (ms)": 18.981589406522737,
+      "ROI duvar Medyan (ms)": 18.286625,
+      "ROI duvar P90 (ms)": 23.311912,
+      "ROI duvar P95 (ms)": 24.53137225,
+      "Kamera karesi CPU Ortalama (ms)": 27.229924419028784,
+      "Kamera karesi CPU Medyan (ms)": 23.598613,
+      "Kamera karesi CPU P90 (ms)": 40.612044,
+      "Kamera karesi CPU P95 (ms)": 42.783476500000006,
+      "Kamera karesi duvar Ortalama (ms)": 27.239894619644033,
+      "Kamera karesi duvar Medyan (ms)": 23.602538,
+      "Kamera karesi duvar P90 (ms)": 40.625078,
+      "Kamera karesi duvar P95 (ms)": 42.8105155
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "Özgün gri → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 433,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 122.874878282,
+      "ROI duvar toplam (sn)": 122.923932288,
+      "ROI CPU Ortalama (ms)": 18.814098649823915,
+      "ROI CPU Medyan (ms)": 18.019396,
+      "ROI CPU P90 (ms)": 23.0742065,
+      "ROI CPU P95 (ms)": 24.234737250000002,
+      "ROI duvar Ortalama (ms)": 18.821609598530088,
+      "ROI duvar Medyan (ms)": 18.024814,
+      "ROI duvar P90 (ms)": 23.0785075,
+      "ROI duvar P95 (ms)": 24.2423535,
+      "Kamera karesi CPU Ortalama (ms)": 26.999533790815203,
+      "Kamera karesi CPU Medyan (ms)": 23.320149,
+      "Kamera karesi CPU P90 (ms)": 40.138288,
+      "Kamera karesi CPU P95 (ms)": 42.371202,
+      "Kamera karesi duvar Ortalama (ms)": 27.010312522083062,
+      "Kamera karesi duvar Medyan (ms)": 23.325063,
+      "Kamera karesi duvar P90 (ms)": 40.151153,
+      "Kamera karesi duvar P95 (ms)": 42.4083875
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "Retinex → doğrudan Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 448,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 173.269475882,
+      "ROI duvar toplam (sn)": 173.348151764,
+      "ROI CPU Ortalama (ms)": 26.530313257081605,
+      "ROI CPU Medyan (ms)": 27.003527,
+      "ROI CPU P90 (ms)": 32.2811815,
+      "ROI CPU P95 (ms)": 34.071944,
+      "ROI duvar Ortalama (ms)": 26.54235978625019,
+      "ROI duvar Medyan (ms)": 27.012021,
+      "ROI duvar P90 (ms)": 32.2947395,
+      "ROI duvar P95 (ms)": 34.08579725,
+      "Kamera karesi CPU Ortalama (ms)": 38.07283583432213,
+      "Kamera karesi CPU Medyan (ms)": 32.411886,
+      "Kamera karesi CPU P90 (ms)": 57.305641,
+      "Kamera karesi CPU P95 (ms)": 60.645998500000005,
+      "Kamera karesi duvar Ortalama (ms)": 38.09012343748627,
+      "Kamera karesi duvar Medyan (ms)": 32.43117,
+      "Kamera karesi duvar P90 (ms)": 57.319859,
+      "Kamera karesi duvar P95 (ms)": 60.687652
+    },
+    {
+      "Aile": "V2 + CLAHE üzerine",
+      "Grup": "Loş",
+      "Yöntem": "Retinex → sabit geometri ve eşikleme → Pyzbar",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 30,
+      "ROI sayısı": 6531,
+      "Doğru kare": 474,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 171.038936007,
+      "ROI duvar toplam (sn)": 171.120819423,
+      "ROI CPU Ortalama (ms)": 26.188782117133666,
+      "ROI CPU Medyan (ms)": 26.578348,
+      "ROI CPU P90 (ms)": 31.7607475,
+      "ROI CPU P95 (ms)": 33.47259875,
+      "ROI duvar Ortalama (ms)": 26.201319770785485,
+      "ROI duvar Medyan (ms)": 26.591685,
+      "ROI duvar P90 (ms)": 31.776122,
+      "ROI duvar P95 (ms)": 33.49194850000001,
+      "Kamera karesi CPU Ortalama (ms)": 37.582715009228735,
+      "Kamera karesi CPU Medyan (ms)": 32.108547,
+      "Kamera karesi CPU P90 (ms)": 56.550446,
+      "Kamera karesi CPU P95 (ms)": 59.5182195,
+      "Kamera karesi duvar Ortalama (ms)": 37.60070741001978,
+      "Kamera karesi duvar Medyan (ms)": 32.116451,
+      "Kamera karesi duvar P90 (ms)": 56.567282,
+      "Kamera karesi duvar P95 (ms)": 59.5568495
+    },
+    {
+      "Aile": "Retinex ölçekleme",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7682435250003,
+      "ROI duvar toplam (sn)": 486.944631905,
+      "ROI CPU Ortalama (ms)": 21.348548025305906,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.438523,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.356284018464105,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4630775,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.21284121004567,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.22451405631659,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "Retinex ölçekleme",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen, ölçeklenmiş Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9105,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 487.2868787110003,
+      "ROI duvar toplam (sn)": 487.460516558,
+      "ROI CPU Ortalama (ms)": 21.371294184948027,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.5146995,
+      "ROI CPU P95 (ms)": 42.204891,
+      "ROI duvar Ortalama (ms)": 21.378909545984826,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.538181,
+      "ROI duvar P95 (ms)": 42.2175455,
+      "Kamera karesi CPU Ortalama (ms)": 32.247162908543444,
+      "Kamera karesi CPU Medyan (ms)": 29.328788,
+      "Kamera karesi CPU P90 (ms)": 66.120037,
+      "Kamera karesi CPU P95 (ms)": 74.014803,
+      "Kamera karesi duvar Ortalama (ms)": 32.2586537329098,
+      "Kamera karesi duvar Medyan (ms)": 29.338401,
+      "Kamera karesi duvar P90 (ms)": 66.141524,
+      "Kamera karesi duvar P95 (ms)": 74.0324455
+    },
+    {
+      "Aile": "Retinex ölçekleme",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.322999053,
+      "ROI duvar toplam (sn)": 231.415175925,
+      "ROI CPU Ortalama (ms)": 35.419231213137344,
+      "ROI CPU Medyan (ms)": 36.261292,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.43334495865871,
+      "ROI duvar Medyan (ms)": 36.2778635,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.829048352669744,
+      "Kamera karesi CPU Medyan (ms)": 44.02026,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.849302554383655,
+      "Kamera karesi duvar Medyan (ms)": 44.040302,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "Retinex ölçekleme",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen, ölçeklenmiş Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 486,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.841634239,
+      "ROI duvar toplam (sn)": 231.931060578,
+      "ROI CPU Ortalama (ms)": 35.49864251094778,
+      "ROI CPU Medyan (ms)": 36.356822,
+      "ROI CPU P90 (ms)": 44.498054,
+      "ROI CPU P95 (ms)": 47.01090025,
+      "ROI duvar Ortalama (ms)": 35.512335106109326,
+      "ROI duvar Medyan (ms)": 36.3818965,
+      "ROI duvar P90 (ms)": 44.508875,
+      "ROI duvar P95 (ms)": 47.03624025,
+      "Kamera karesi CPU Ortalama (ms)": 50.94300906152493,
+      "Kamera karesi CPU Medyan (ms)": 44.228368,
+      "Kamera karesi CPU P90 (ms)": 78.243533,
+      "Kamera karesi CPU P95 (ms)": 82.5194235,
+      "Kamera karesi duvar Ortalama (ms)": 50.96265888332235,
+      "Kamera karesi duvar Medyan (ms)": 44.24884,
+      "Kamera karesi duvar P90 (ms)": 78.258685,
+      "Kamera karesi duvar P95 (ms)": 82.5789575
+    },
+    {
+      "Aile": "Retinex ölçekleme / zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 23,
+      "ROI sayısı": 5783,
+      "Doğru kare": 81,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 533.3333333333334,
+      "İlk doğru okuma P90 (video ms)": 1486.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.419694019,
+      "ROI duvar toplam (sn)": 119.471196439,
+      "ROI CPU Ortalama (ms)": 20.65012865623379,
+      "ROI CPU Medyan (ms)": 20.056608,
+      "ROI CPU P90 (ms)": 25.0253294,
+      "ROI CPU P95 (ms)": 26.736836399999998,
+      "ROI duvar Ortalama (ms)": 20.659034487117413,
+      "ROI duvar Medyan (ms)": 20.063953,
+      "ROI duvar P90 (ms)": 25.038711400000004,
+      "ROI duvar P95 (ms)": 26.7428573,
+      "Kamera karesi CPU Ortalama (ms)": 29.413717738669952,
+      "Kamera karesi CPU Medyan (ms)": 24.4711595,
+      "Kamera karesi CPU P90 (ms)": 44.1789041,
+      "Kamera karesi CPU P95 (ms)": 46.862559299999994,
+      "Kamera karesi duvar Ortalama (ms)": 29.426403063793106,
+      "Kamera karesi duvar Medyan (ms)": 24.485815,
+      "Kamera karesi duvar P90 (ms)": 44.2095224,
+      "Kamera karesi duvar P95 (ms)": 46.888834499999994
+    },
+    {
+      "Aile": "Retinex ölçekleme / zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen V2 → CLAHE → loşta Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 23,
+      "ROI sayısı": 5783,
+      "Doğru kare": 81,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 533.3333333333334,
+      "İlk doğru okuma P90 (video ms)": 1486.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.419694019,
+      "ROI duvar toplam (sn)": 119.471196439,
+      "ROI CPU Ortalama (ms)": 20.65012865623379,
+      "ROI CPU Medyan (ms)": 20.056608,
+      "ROI CPU P90 (ms)": 25.0253294,
+      "ROI CPU P95 (ms)": 26.736836399999998,
+      "ROI duvar Ortalama (ms)": 20.659034487117413,
+      "ROI duvar Medyan (ms)": 20.063953,
+      "ROI duvar P90 (ms)": 25.038711400000004,
+      "ROI duvar P95 (ms)": 26.7428573,
+      "Kamera karesi CPU Ortalama (ms)": 29.413717738669952,
+      "Kamera karesi CPU Medyan (ms)": 24.4711595,
+      "Kamera karesi CPU P90 (ms)": 44.1789041,
+      "Kamera karesi CPU P95 (ms)": 46.862559299999994,
+      "Kamera karesi duvar Ortalama (ms)": 29.426403063793106,
+      "Kamera karesi duvar Medyan (ms)": 24.485815,
+      "Kamera karesi duvar P90 (ms)": 44.2095224,
+      "Kamera karesi duvar P95 (ms)": 46.888834499999994
+    },
+    {
+      "Aile": "Retinex ölçekleme / zor ROI",
+      "Grup": "Tümü",
+      "Yöntem": "Önerilen, ölçeklenmiş Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 14,
+      "ROI sayısı": 5783,
+      "Doğru kare": 53,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 400.0,
+      "İlk doğru okuma P90 (video ms)": 1346.6666666666672,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.938329205,
+      "ROI duvar toplam (sn)": 119.987081092,
+      "ROI CPU Ortalama (ms)": 20.73981137904202,
+      "ROI CPU Medyan (ms)": 20.108282,
+      "ROI CPU P90 (ms)": 24.996872200000002,
+      "ROI CPU P95 (ms)": 26.6562815,
+      "ROI duvar Ortalama (ms)": 20.748241586028016,
+      "ROI duvar Medyan (ms)": 20.120106,
+      "ROI duvar P90 (ms)": 25.011584199999998,
+      "ROI duvar P95 (ms)": 26.661856899999997,
+      "Kamera karesi CPU Ortalama (ms)": 29.5414603953202,
+      "Kamera karesi CPU Medyan (ms)": 24.738415,
+      "Kamera karesi CPU P90 (ms)": 43.640193499999995,
+      "Kamera karesi CPU P95 (ms)": 46.439299599999984,
+      "Kamera karesi duvar Ortalama (ms)": 29.553468249261087,
+      "Kamera karesi duvar Medyan (ms)": 24.7430705,
+      "Kamera karesi duvar P90 (ms)": 43.657754999999995,
+      "Kamera karesi duvar P95 (ms)": 46.4957114
+    },
+    {
+      "Aile": "Retinex ölçekleme / zor ROI",
+      "Grup": "Loş",
+      "Yöntem": "Önerilen, ölçeklenmiş Retinex",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 118,
+      "Doğru geçiş": 14,
+      "ROI sayısı": 5783,
+      "Doğru kare": 53,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 400.0,
+      "İlk doğru okuma P90 (video ms)": 1346.6666666666672,
+      "Kamera karesi (≥1 ROI)": 4060,
+      "ROI CPU toplam (sn)": 119.938329205,
+      "ROI duvar toplam (sn)": 119.987081092,
+      "ROI CPU Ortalama (ms)": 20.73981137904202,
+      "ROI CPU Medyan (ms)": 20.108282,
+      "ROI CPU P90 (ms)": 24.996872200000002,
+      "ROI CPU P95 (ms)": 26.6562815,
+      "ROI duvar Ortalama (ms)": 20.748241586028016,
+      "ROI duvar Medyan (ms)": 20.120106,
+      "ROI duvar P90 (ms)": 25.011584199999998,
+      "ROI duvar P95 (ms)": 26.661856899999997,
+      "Kamera karesi CPU Ortalama (ms)": 29.5414603953202,
+      "Kamera karesi CPU Medyan (ms)": 24.738415,
+      "Kamera karesi CPU P90 (ms)": 43.640193499999995,
+      "Kamera karesi CPU P95 (ms)": 46.439299599999984,
+      "Kamera karesi duvar Ortalama (ms)": 29.553468249261087,
+      "Kamera karesi duvar Medyan (ms)": 24.7430705,
+      "Kamera karesi duvar P90 (ms)": 43.657754999999995,
+      "Kamera karesi duvar P95 (ms)": 46.4957114
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 190,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9052,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 969.9999999999998,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 335.616252457,
+      "ROI duvar toplam (sn)": 335.717267398,
+      "ROI CPU Ortalama (ms)": 14.719365486469894,
+      "ROI CPU Medyan (ms)": 13.920565,
+      "ROI CPU P90 (ms)": 20.158695,
+      "ROI CPU P95 (ms)": 22.092888,
+      "ROI duvar Ortalama (ms)": 14.723795772027543,
+      "ROI duvar Medyan (ms)": 13.923196,
+      "ROI duvar P90 (ms)": 20.165939,
+      "ROI duvar P95 (ms)": 22.103248,
+      "Kamera karesi CPU Ortalama (ms)": 22.210062368936537,
+      "Kamera karesi CPU Medyan (ms)": 21.793202,
+      "Kamera karesi CPU P90 (ms)": 34.657784,
+      "Kamera karesi CPU P95 (ms)": 37.72994,
+      "Kamera karesi duvar Ortalama (ms)": 22.21674723036199,
+      "Kamera karesi duvar Medyan (ms)": 21.796284,
+      "Kamera karesi duvar P90 (ms)": 34.665397,
+      "Kamera karesi duvar P95 (ms)": 37.738347000000005
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "reference (80, 135, 160, 480)",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7682435250003,
+      "ROI duvar toplam (sn)": 486.944631905,
+      "ROI CPU Ortalama (ms)": 21.348548025305906,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.438523,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.356284018464105,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4630775,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.21284121004567,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.22451405631659,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "median_60 (60, 135, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 191,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9126,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 4846,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 966.6666666666666,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 467.09789016300033,
+      "ROI duvar toplam (sn)": 467.265000383,
+      "ROI CPU Ortalama (ms)": 20.485851066312883,
+      "ROI CPU Medyan (ms)": 17.547092,
+      "ROI CPU P90 (ms)": 37.2900455,
+      "ROI CPU P95 (ms)": 41.017237,
+      "ROI duvar Ortalama (ms)": 20.493180140476294,
+      "ROI duvar Medyan (ms)": 17.5534955,
+      "ROI duvar P90 (ms)": 37.3010515,
+      "ROI duvar P95 (ms)": 41.026648,
+      "Kamera karesi CPU Ortalama (ms)": 30.9111170778241,
+      "Kamera karesi CPU Medyan (ms)": 28.031463,
+      "Kamera karesi CPU P90 (ms)": 60.833793,
+      "Kamera karesi CPU P95 (ms)": 71.743596,
+      "Kamera karesi duvar Ortalama (ms)": 30.922175923697967,
+      "Kamera karesi duvar Medyan (ms)": 28.040371,
+      "Kamera karesi duvar P90 (ms)": 60.856141,
+      "Kamera karesi duvar P95 (ms)": 71.76066800000001
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "median_100 (100, 135, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5988,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 490.9514359410003,
+      "ROI duvar toplam (sn)": 491.129433785,
+      "ROI CPU Ortalama (ms)": 21.532013330160957,
+      "ROI CPU Medyan (ms)": 18.265567,
+      "ROI CPU P90 (ms)": 38.70646,
+      "ROI CPU P95 (ms)": 42.338353,
+      "ROI duvar Ortalama (ms)": 21.53981991074953,
+      "ROI duvar Medyan (ms)": 18.2712825,
+      "ROI duvar P90 (ms)": 38.716037,
+      "ROI duvar P95 (ms)": 42.354153,
+      "Kamera karesi CPU Ortalama (ms)": 32.489672155449675,
+      "Kamera karesi CPU Medyan (ms)": 29.549272,
+      "Kamera karesi CPU P90 (ms)": 66.731332,
+      "Kamera karesi CPU P95 (ms)": 74.3497655,
+      "Kamera karesi duvar Ortalama (ms)": 32.50145151115082,
+      "Kamera karesi duvar Medyan (ms)": 29.561118,
+      "Kamera karesi duvar P90 (ms)": 66.755747,
+      "Kamera karesi duvar P95 (ms)": 74.37559949999999
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "p90_115 (80, 115, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5779,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.6883967460003,
+      "ROI duvar toplam (sn)": 486.864755781,
+      "ROI CPU Ortalama (ms)": 21.345046127187402,
+      "ROI CPU Medyan (ms)": 18.1692325,
+      "ROI CPU P90 (ms)": 38.4381635,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.352780833340642,
+      "ROI duvar Medyan (ms)": 18.1765115,
+      "ROI duvar P90 (ms)": 38.4567465,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.207557193170544,
+      "Kamera karesi CPU Medyan (ms)": 29.318444,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.219228097478656,
+      "Kamera karesi duvar Medyan (ms)": 29.323284,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "p90_155 (80, 155, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7682435250003,
+      "ROI duvar toplam (sn)": 486.944631905,
+      "ROI CPU Ortalama (ms)": 21.348548025305906,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.438523,
+      "ROI CPU P95 (ms)": 42.091773,
+      "ROI duvar Ortalama (ms)": 21.356284018464105,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4630775,
+      "ROI duvar P95 (ms)": 42.1080185,
+      "Kamera karesi CPU Ortalama (ms)": 32.21284121004567,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.145141,
+      "Kamera karesi CPU P95 (ms)": 74.03546850000001,
+      "Kamera karesi duvar Ortalama (ms)": 32.22451405631659,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.160477,
+      "Kamera karesi duvar P95 (ms)": 74.0627755
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "scene_120 (80, 135, 120, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 540.034440182,
+      "ROI duvar toplam (sn)": 540.260864488,
+      "ROI CPU Ortalama (ms)": 23.684682258760578,
+      "ROI CPU Medyan (ms)": 20.1438835,
+      "ROI CPU P90 (ms)": 40.9951945,
+      "ROI CPU P95 (ms)": 44.632953,
+      "ROI duvar Ortalama (ms)": 23.69461271382834,
+      "ROI duvar Medyan (ms)": 20.1495505,
+      "ROI duvar P90 (ms)": 41.012821,
+      "ROI duvar P95 (ms)": 44.651554,
+      "Kamera karesi CPU Ortalama (ms)": 35.737836025544304,
+      "Kamera karesi CPU Medyan (ms)": 32.848645,
+      "Kamera karesi CPU P90 (ms)": 69.66887,
+      "Kamera karesi CPU P95 (ms)": 77.609208,
+      "Kamera karesi duvar Ortalama (ms)": 35.752820097147776,
+      "Kamera karesi duvar Medyan (ms)": 32.858049,
+      "Kamera karesi duvar P90 (ms)": 69.688762,
+      "Kamera karesi duvar P95 (ms)": 77.6345175
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "scene_200 (80, 135, 200, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 550.0251548839999,
+      "ROI duvar toplam (sn)": 550.212682259,
+      "ROI CPU Ortalama (ms)": 24.12285228209289,
+      "ROI CPU Medyan (ms)": 20.531547,
+      "ROI CPU P90 (ms)": 41.5039025,
+      "ROI CPU P95 (ms)": 45.1957135,
+      "ROI duvar Ortalama (ms)": 24.13107680623657,
+      "ROI duvar Medyan (ms)": 20.537483,
+      "ROI duvar P90 (ms)": 41.521262,
+      "ROI duvar P95 (ms)": 45.207915,
+      "Kamera karesi CPU Ortalama (ms)": 36.398991124611214,
+      "Kamera karesi CPU Medyan (ms)": 33.501877,
+      "Kamera karesi CPU P90 (ms)": 70.280779,
+      "Kamera karesi CPU P95 (ms)": 78.268414,
+      "Kamera karesi duvar Ortalama (ms)": 36.411401115677315,
+      "Kamera karesi duvar Medyan (ms)": 33.509486,
+      "Kamera karesi duvar P90 (ms)": 70.310061,
+      "Kamera karesi duvar P95 (ms)": 78.291954
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "roi_320 (80, 135, 160, 320)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5784,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 488.7322043190003,
+      "ROI duvar toplam (sn)": 488.909830361,
+      "ROI CPU Ortalama (ms)": 21.43468287877725,
+      "ROI CPU Medyan (ms)": 18.179793,
+      "ROI CPU P90 (ms)": 38.926524,
+      "ROI CPU P95 (ms)": 42.504907,
+      "ROI duvar Ortalama (ms)": 21.442473152975744,
+      "ROI duvar Medyan (ms)": 18.1849765,
+      "ROI duvar P90 (ms)": 38.942511,
+      "ROI duvar P95 (ms)": 42.5228545,
+      "Kamera karesi CPU Ortalama (ms)": 32.34281015942029,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.398091,
+      "Kamera karesi CPU P95 (ms)": 74.673911,
+      "Kamera karesi duvar Ortalama (ms)": 32.354564910396405,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.415896,
+      "Kamera karesi duvar P95 (ms)": 74.6957875
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Tümü",
+      "Yöntem": "roi_640 (80, 135, 160, 640)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 360,
+      "Doğru geçiş": 193,
+      "ROI sayısı": 22801,
+      "Doğru kare": 9133,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 993.3333333333337,
+      "Kamera karesi (≥1 ROI)": 15111,
+      "ROI CPU toplam (sn)": 486.7284681270003,
+      "ROI duvar toplam (sn)": 486.904958022,
+      "ROI CPU Ortalama (ms)": 21.346803566817247,
+      "ROI CPU Medyan (ms)": 18.174353,
+      "ROI CPU P90 (ms)": 38.440357,
+      "ROI CPU P95 (ms)": 42.0888935,
+      "ROI duvar Ortalama (ms)": 21.354544012192445,
+      "ROI duvar Medyan (ms)": 18.18169,
+      "ROI duvar P90 (ms)": 38.4551445,
+      "ROI duvar P95 (ms)": 42.1024395,
+      "Kamera karesi CPU Ortalama (ms)": 32.21020899523526,
+      "Kamera karesi CPU Medyan (ms)": 29.32009,
+      "Kamera karesi CPU P90 (ms)": 66.136335,
+      "Kamera karesi CPU P95 (ms)": 74.0268015,
+      "Kamera karesi duvar Ortalama (ms)": 32.22188855946,
+      "Kamera karesi duvar Medyan (ms)": 29.334295,
+      "Kamera karesi duvar P90 (ms)": 66.152582,
+      "Kamera karesi duvar P95 (ms)": 74.054811
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "V2 + CLAHE",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 29,
+      "ROI sayısı": 6531,
+      "Doğru kare": 433,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 0,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 100.58489225,
+      "ROI duvar toplam (sn)": 100.615468962,
+      "ROI CPU Ortalama (ms)": 15.40114718266728,
+      "ROI CPU Medyan (ms)": 14.319111,
+      "ROI CPU P90 (ms)": 19.452035,
+      "ROI CPU P95 (ms)": 20.6524035,
+      "ROI duvar Ortalama (ms)": 15.405828963711528,
+      "ROI duvar Medyan (ms)": 14.327529,
+      "ROI duvar P90 (ms)": 19.459599,
+      "ROI duvar P95 (ms)": 20.654659000000002,
+      "Kamera karesi CPU Ortalama (ms)": 22.101712206108548,
+      "Kamera karesi CPU Medyan (ms)": 19.245352,
+      "Kamera karesi CPU P90 (ms)": 33.945096,
+      "Kamera karesi CPU P95 (ms)": 36.2187185,
+      "Kamera karesi duvar Ortalama (ms)": 22.10843088595913,
+      "Kamera karesi duvar Medyan (ms)": 19.248654,
+      "Kamera karesi duvar P90 (ms)": 33.949816,
+      "Kamera karesi duvar P95 (ms)": 36.231206
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "reference (80, 135, 160, 480)",
+      "Zaman kaynağı": "Ölçülen aşamaların toplamı",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.322999053,
+      "ROI duvar toplam (sn)": 231.415175925,
+      "ROI CPU Ortalama (ms)": 35.419231213137344,
+      "ROI CPU Medyan (ms)": 36.261292,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.43334495865871,
+      "ROI duvar Medyan (ms)": 36.2778635,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.829048352669744,
+      "Kamera karesi CPU Medyan (ms)": 44.02026,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.849302554383655,
+      "Kamera karesi duvar Medyan (ms)": 44.040302,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "median_60 (60, 135, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 30,
+      "ROI sayısı": 6531,
+      "Doğru kare": 507,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 4846,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 211.652645691,
+      "ROI duvar toplam (sn)": 211.735544403,
+      "ROI CPU Ortalama (ms)": 32.40738718282039,
+      "ROI CPU Medyan (ms)": 34.7503645,
+      "ROI CPU P90 (ms)": 43.396616,
+      "ROI CPU P95 (ms)": 45.86419,
+      "ROI duvar Ortalama (ms)": 32.42008029444189,
+      "ROI duvar Medyan (ms)": 34.760309,
+      "ROI duvar P90 (ms)": 43.410756,
+      "ROI duvar P95 (ms)": 45.887398250000004,
+      "Kamera karesi CPU Ortalama (ms)": 46.506843702702696,
+      "Kamera karesi CPU Medyan (ms)": 41.594779,
+      "Kamera karesi CPU P90 (ms)": 76.05895,
+      "Kamera karesi CPU P95 (ms)": 80.62985950000001,
+      "Kamera karesi duvar Ortalama (ms)": 46.52505919644034,
+      "Kamera karesi duvar Medyan (ms)": 41.601442,
+      "Kamera karesi duvar P90 (ms)": 76.092476,
+      "Kamera karesi duvar P95 (ms)": 80.6760415
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "median_100 (100, 135, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5988,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 235.506191469,
+      "ROI duvar toplam (sn)": 235.599977805,
+      "ROI CPU Ortalama (ms)": 36.05974452135967,
+      "ROI CPU Medyan (ms)": 36.534344,
+      "ROI CPU P90 (ms)": 44.495661,
+      "ROI CPU P95 (ms)": 46.9943905,
+      "ROI duvar Ortalama (ms)": 36.074104701423984,
+      "ROI duvar Medyan (ms)": 36.551221,
+      "ROI duvar P90 (ms)": 44.512813,
+      "ROI duvar P95 (ms)": 47.01373725,
+      "Kamera karesi CPU Ortalama (ms)": 51.74822928345419,
+      "Kamera karesi CPU Medyan (ms)": 44.507182,
+      "Kamera karesi CPU P90 (ms)": 78.775526,
+      "Kamera karesi CPU P95 (ms)": 83.150333,
+      "Kamera karesi duvar Ortalama (ms)": 51.76883713579433,
+      "Kamera karesi duvar Medyan (ms)": 44.542486,
+      "Kamera karesi duvar P90 (ms)": 78.808248,
+      "Kamera karesi duvar P95 (ms)": 83.187734
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "p90_115 (80, 115, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5779,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.243152274,
+      "ROI duvar toplam (sn)": 231.335299801,
+      "ROI CPU Ortalama (ms)": 35.407005401010565,
+      "ROI CPU Medyan (ms)": 36.259095,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.42111465334558,
+      "ROI duvar Medyan (ms)": 36.275002,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.81150346605142,
+      "Kamera karesi CPU Medyan (ms)": 43.999266,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.83175121973193,
+      "Kamera karesi duvar Medyan (ms)": 44.016514,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "p90_155 (80, 155, 160, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.322999053,
+      "ROI duvar toplam (sn)": 231.415175925,
+      "ROI CPU Ortalama (ms)": 35.419231213137344,
+      "ROI CPU Medyan (ms)": 36.261292,
+      "ROI CPU P90 (ms)": 44.257031,
+      "ROI CPU P95 (ms)": 46.807603,
+      "ROI duvar Ortalama (ms)": 35.43334495865871,
+      "ROI duvar Medyan (ms)": 36.2778635,
+      "ROI duvar P90 (ms)": 44.302082,
+      "ROI duvar P95 (ms)": 46.8366495,
+      "Kamera karesi CPU Ortalama (ms)": 50.829048352669744,
+      "Kamera karesi CPU Medyan (ms)": 44.02026,
+      "Kamera karesi CPU P90 (ms)": 78.524018,
+      "Kamera karesi CPU P95 (ms)": 82.7603735,
+      "Kamera karesi duvar Ortalama (ms)": 50.849302554383655,
+      "Kamera karesi duvar Medyan (ms)": 44.040302,
+      "Kamera karesi duvar P90 (ms)": 78.563415,
+      "Kamera karesi duvar P95 (ms)": 82.8211235
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "scene_120 (80, 135, 120, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 247.3809928,
+      "ROI duvar toplam (sn)": 247.488958636,
+      "ROI CPU Ortalama (ms)": 37.87796551829735,
+      "ROI CPU Medyan (ms)": 38.663744,
+      "ROI CPU P90 (ms)": 47.034072,
+      "ROI CPU P95 (ms)": 49.6090325,
+      "ROI duvar Ortalama (ms)": 37.89449680538968,
+      "ROI duvar Medyan (ms)": 38.674212,
+      "ROI duvar P90 (ms)": 47.054003,
+      "ROI duvar P95 (ms)": 49.625735,
+      "Kamera karesi CPU Ortalama (ms)": 54.35750226323885,
+      "Kamera karesi CPU Medyan (ms)": 47.520513,
+      "Kamera karesi CPU P90 (ms)": 82.014703,
+      "Kamera karesi CPU P95 (ms)": 86.29428150000001,
+      "Kamera karesi duvar Ortalama (ms)": 54.381225804438586,
+      "Kamera karesi duvar Medyan (ms)": 47.542082,
+      "Kamera karesi duvar P90 (ms)": 82.064008,
+      "Kamera karesi duvar P95 (ms)": 86.36279099999999
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "scene_200 (80, 135, 200, 480)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 250.378758219,
+      "ROI duvar toplam (sn)": 250.473909845,
+      "ROI CPU Ortalama (ms)": 38.33697109462563,
+      "ROI CPU Medyan (ms)": 39.1031215,
+      "ROI CPU P90 (ms)": 47.607204,
+      "ROI CPU P95 (ms)": 50.18394825,
+      "ROI duvar Ortalama (ms)": 38.35154032230899,
+      "ROI duvar Medyan (ms)": 39.1207,
+      "ROI duvar P90 (ms)": 47.616133,
+      "ROI duvar P95 (ms)": 50.2100045,
+      "Kamera karesi CPU Ortalama (ms)": 55.01620703559657,
+      "Kamera karesi CPU Medyan (ms)": 48.229734,
+      "Kamera karesi CPU P90 (ms)": 82.782769,
+      "Kamera karesi CPU P95 (ms)": 86.993946,
+      "Kamera karesi duvar Ortalama (ms)": 55.03711488573939,
+      "Kamera karesi duvar Medyan (ms)": 48.245562,
+      "Kamera karesi duvar P90 (ms)": 82.822277,
+      "Kamera karesi duvar P95 (ms)": 87.03840500000001
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "roi_320 (80, 135, 160, 320)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5784,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 233.286959847,
+      "ROI duvar toplam (sn)": 233.380374381,
+      "ROI CPU Ortalama (ms)": 35.71994485484612,
+      "ROI CPU Medyan (ms)": 36.719718,
+      "ROI CPU P90 (ms)": 44.639919,
+      "ROI CPU P95 (ms)": 47.211527000000004,
+      "ROI duvar Ortalama (ms)": 35.73424810610933,
+      "ROI duvar Medyan (ms)": 36.736188,
+      "ROI duvar P90 (ms)": 44.6573765,
+      "ROI duvar P95 (ms)": 47.2343055,
+      "Kamera karesi CPU Ortalama (ms)": 51.260593242584044,
+      "Kamera karesi CPU Medyan (ms)": 44.2813,
+      "Kamera karesi CPU P90 (ms)": 79.377213,
+      "Kamera karesi CPU P95 (ms)": 83.80164049999999,
+      "Kamera karesi duvar Ortalama (ms)": 51.28111939815425,
+      "Kamera karesi duvar Medyan (ms)": 44.290881,
+      "Kamera karesi duvar P90 (ms)": 79.411071,
+      "Kamera karesi duvar P95 (ms)": 83.82168
+    },
+    {
+      "Aile": "Eşik duyarlılığı",
+      "Grup": "Loş",
+      "Yöntem": "roi_640 (80, 135, 160, 640)",
+      "Zaman kaynağı": "Önbellekten koşullu maliyet tahmini",
+      "Geçiş": 120,
+      "Doğru geçiş": 32,
+      "ROI sayısı": 6531,
+      "Doğru kare": 514,
+      "Yanlış içerikli kare": 0,
+      "Retinex tetikleme": 5783,
+      "İlk doğru okuma medyan (video ms)": 0.0,
+      "İlk doğru okuma P90 (video ms)": 1266.6666666666667,
+      "Kamera karesi (≥1 ROI)": 4551,
+      "ROI CPU toplam (sn)": 231.283223655,
+      "ROI duvar toplam (sn)": 231.375502042,
+      "ROI CPU Ortalama (ms)": 35.41314096692696,
+      "ROI CPU Medyan (ms)": 36.25439,
+      "ROI CPU P90 (ms)": 44.253169,
+      "ROI CPU P95 (ms)": 46.807835499999996,
+      "ROI duvar Ortalama (ms)": 35.4272702560098,
+      "ROI duvar Medyan (ms)": 36.2690965,
+      "ROI duvar P90 (ms)": 44.290812,
+      "ROI duvar P95 (ms)": 46.829091500000004,
+      "Kamera karesi CPU Ortalama (ms)": 50.820308427818055,
+      "Kamera karesi CPU Medyan (ms)": 44.042155,
+      "Kamera karesi CPU P90 (ms)": 78.526478,
+      "Kamera karesi CPU P95 (ms)": 82.7405525,
+      "Kamera karesi duvar Ortalama (ms)": 50.840584935618544,
+      "Kamera karesi duvar Medyan (ms)": 44.052208,
+      "Kamera karesi duvar P90 (ms)": 78.565865,
+      "Kamera karesi duvar P95 (ms)": 82.8066215
+    }
+  ],
+  "pairs": [
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "v2",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 9,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 277,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 184,
+        "Daha erken": 22,
+        "Aynı": 162,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "adaptive",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 6,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 138,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 187,
+        "Daha erken": 16,
+        "Aynı": 171,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "opencv",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 54,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 5258,
+        "Kaybedilen kare": 62,
+        "Ortak doğru geçiş": 139,
+        "Daha erken": 86,
+        "Aynı": 50,
+        "Daha geç": 3,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": -166.66666666666666
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_00_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_00_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_00_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_00_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_00_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_00_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_01_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_01_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_05_Aydınlık_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_05_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_05_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_05_Parlak_Işık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Aydınlık_180.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Aydınlık_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "proposed",
+      "candidate": "zxing",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 11,
+        "Ek doğru kare": 582,
+        "Kaybedilen kare": 876,
+        "Ortak doğru geçiş": 182,
+        "Daha erken": 37,
+        "Aynı": 111,
+        "Daha geç": 34,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          5
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_03_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "v2",
+      "candidate": "zxing",
+      "metrics": {
+        "Ek doğru geçiş": 6,
+        "Kaybedilen geçiş": 7,
+        "Ek doğru kare": 725,
+        "Kaybedilen kare": 742,
+        "Ortak doğru geçiş": 177,
+        "Daha erken": 44,
+        "Aynı": 106,
+        "Daha geç": 27,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_03_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "proposed",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 16,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 1420,
+        "Kaybedilen kare": 124,
+        "Ortak doğru geçiş": 192,
+        "Daha erken": 74,
+        "Aynı": 111,
+        "Daha geç": 7,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_01_Aydınlık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          4
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "v2",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 24,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 1660,
+        "Kaybedilen kare": 87,
+        "Ortak doğru geçiş": 184,
+        "Daha erken": 79,
+        "Aynı": 100,
+        "Daha geç": 5,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_01_Aydınlık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          4
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Tümü",
+      "baseline": "zxing",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 26,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 1640,
+        "Kaybedilen kare": 50,
+        "Ortak doğru geçiş": 182,
+        "Daha erken": 64,
+        "Aynı": 114,
+        "Daha geç": 4,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_01_Aydınlık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_01_Parlak_Işık_270.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Aydınlık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_02_Parlak_Işık_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_03_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_06_Parlak_Işık_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Aydınlık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_270.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          2
+        ],
+        [
+          "synthetic_qr_07_Parlak_Işık_90.mp4",
+          4
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "v2",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 4,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 177,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 28,
+        "Daha erken": 11,
+        "Aynı": 17,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "adaptive",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 38,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 31,
+        "Daha erken": 5,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "opencv",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 15,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 422,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 17,
+        "Daha erken": 9,
+        "Aynı": 8,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": -33.333333333333336
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_00_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_05_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "proposed",
+      "candidate": "zxing",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 91,
+        "Ortak doğru geçiş": 31,
+        "Daha erken": 3,
+        "Aynı": 23,
+        "Daha geç": 5,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "v2",
+      "candidate": "zxing",
+      "metrics": {
+        "Ek doğru geçiş": 4,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 140,
+        "Kaybedilen kare": 13,
+        "Ortak doğru geçiş": 27,
+        "Daha erken": 7,
+        "Aynı": 19,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "proposed",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 73,
+        "Kaybedilen kare": 29,
+        "Ortak doğru geçiş": 31,
+        "Daha erken": 5,
+        "Aynı": 23,
+        "Daha geç": 3,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "v2",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 224,
+        "Kaybedilen kare": 3,
+        "Ortak doğru geçiş": 28,
+        "Daha erken": 11,
+        "Aynı": 16,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          3
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Çözücü karşılaştırması",
+      "light": "Loş",
+      "baseline": "zxing",
+      "candidate": "wechat",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 113,
+        "Kaybedilen kare": 19,
+        "Ortak doğru geçiş": 30,
+        "Daha erken": 7,
+        "Aynı": 21,
+        "Daha geç": 2,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Tümü",
+      "baseline": "gray_direct",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 11,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          3
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Tümü",
+      "baseline": "gray_warp_threshold",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 11,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_07_Loş_ 180.mp4",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Tümü",
+      "baseline": "gray_direct",
+      "candidate": "gray_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Tümü",
+      "baseline": "retinex_direct",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 8,
+        "Kaybedilen geçiş": 8,
+        "Ek doğru kare": 38,
+        "Kaybedilen kare": 12,
+        "Ortak doğru geçiş": 3,
+        "Daha erken": 2,
+        "Aynı": 1,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": -433.33333333333326
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_07_Loş_ 180.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ]
+      ]
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Tümü",
+      "baseline": "retinex_warp_threshold",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 13,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 55,
+        "Kaybedilen kare": 15,
+        "Ortak doğru geçiş": 10,
+        "Daha erken": 1,
+        "Aynı": 6,
+        "Daha geç": 3,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Loş_270.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Loş",
+      "baseline": "gray_direct",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 11,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          3
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Loş",
+      "baseline": "gray_warp_threshold",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 11,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_02_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_05_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_07_Loş_ 180.mp4",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Loş",
+      "baseline": "gray_direct",
+      "candidate": "gray_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 0,
+        "Daha erken": 0,
+        "Aynı": 0,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": null
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Loş",
+      "baseline": "retinex_direct",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 8,
+        "Kaybedilen geçiş": 8,
+        "Ek doğru kare": 38,
+        "Kaybedilen kare": 12,
+        "Ortak doğru geçiş": 3,
+        "Daha erken": 2,
+        "Aynı": 1,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": -433.33333333333326
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_06_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_07_Loş_ 180.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ]
+      ]
+    },
+    {
+      "family": "Zor ROI",
+      "light": "Loş",
+      "baseline": "retinex_warp_threshold",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 13,
+        "Kaybedilen geçiş": 1,
+        "Ek doğru kare": 55,
+        "Kaybedilen kare": 15,
+        "Ortak doğru geçiş": 10,
+        "Daha erken": 1,
+        "Aynı": 6,
+        "Daha geç": 3,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_01_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_02_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_07_Loş_270.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_06_Loş_270.mp4",
+          1
+        ]
+      ]
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "gray_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 0,
+        "Aynı": 190,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "gray_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 0,
+        "Aynı": 190,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 2,
+        "Aynı": 188,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 2,
+        "Aynı": 188,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "gray_direct",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 2,
+        "Aynı": 188,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Tümü",
+      "baseline": "gray_warp_threshold",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 2,
+        "Aynı": 188,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "gray_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 0,
+        "Aynı": 29,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "gray_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 0,
+        "Aynı": 29,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 2,
+        "Aynı": 27,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 2,
+        "Aynı": 27,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "proposed",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "gray_direct",
+      "candidate": "retinex_direct",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 15,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 2,
+        "Aynı": 27,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "V2 + CLAHE üzerine",
+      "light": "Loş",
+      "baseline": "gray_warp_threshold",
+      "candidate": "retinex_warp_threshold",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 41,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 2,
+        "Aynı": 27,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Retinex ölçekleme",
+      "light": "Tümü",
+      "baseline": "proposed",
+      "candidate": "proposed_rescaled",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 3,
+        "Ek doğru kare": 7,
+        "Kaybedilen kare": 35,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 1,
+        "Aynı": 187,
+        "Daha geç": 2,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Retinex ölçekleme",
+      "light": "Loş",
+      "baseline": "proposed",
+      "candidate": "proposed_rescaled",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 3,
+        "Ek doğru kare": 7,
+        "Kaybedilen kare": 35,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 1,
+        "Aynı": 26,
+        "Daha geç": 2,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Retinex ölçekleme / zor ROI",
+      "light": "Tümü",
+      "baseline": "proposed",
+      "candidate": "proposed_rescaled",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 10,
+        "Ek doğru kare": 7,
+        "Kaybedilen kare": 35,
+        "Ortak doğru geçiş": 13,
+        "Daha erken": 1,
+        "Aynı": 11,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_07_Loş_90.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Retinex ölçekleme / zor ROI",
+      "light": "Loş",
+      "baseline": "proposed",
+      "candidate": "proposed_rescaled",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 10,
+        "Ek doğru kare": 7,
+        "Kaybedilen kare": 35,
+        "Ortak doğru geçiş": 13,
+        "Daha erken": 1,
+        "Aynı": 11,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_07_Loş_90.mp4",
+          1
+        ]
+      ],
+      "lost": [
+        [
+          "synthetic_qr_00_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_01_Loş_270.mp4",
+          3
+        ],
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_04_Loş_180.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_270.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_04_Loş_90.mp4",
+          4
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "reference",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "median_60",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 74,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 2,
+        "Aynı": 188,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "median_100",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "p90_115",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "p90_155",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "scene_120",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "scene_200",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "roi_320",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "clahe",
+      "candidate": "roi_640",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 190,
+        "Daha erken": 3,
+        "Aynı": 187,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "median_60",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 2,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 7,
+        "Ortak doğru geçiş": 191,
+        "Daha erken": 0,
+        "Aynı": 190,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "median_100",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "p90_115",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "p90_155",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "scene_120",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "scene_200",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "roi_320",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Tümü",
+      "baseline": "reference",
+      "candidate": "roi_640",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 193,
+        "Daha erken": 0,
+        "Aynı": 193,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "reference",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "median_60",
+      "metrics": {
+        "Ek doğru geçiş": 1,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 74,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 2,
+        "Aynı": 27,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "median_100",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "p90_115",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "p90_155",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "scene_120",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "scene_200",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "roi_320",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "clahe",
+      "candidate": "roi_640",
+      "metrics": {
+        "Ek doğru geçiş": 3,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 81,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 29,
+        "Daha erken": 3,
+        "Aynı": 26,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [
+        [
+          "synthetic_qr_03_Loş_ 90.mp4",
+          1
+        ],
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "median_60",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 2,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 7,
+        "Ortak doğru geçiş": 30,
+        "Daha erken": 0,
+        "Aynı": 29,
+        "Daha geç": 1,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": [
+        [
+          "synthetic_qr_03_Loş_180.mp4",
+          5
+        ],
+        [
+          "synthetic_qr_06_Loş_180.mp4",
+          5
+        ]
+      ]
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "median_100",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "p90_115",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "p90_155",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "scene_120",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "scene_200",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "roi_320",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    },
+    {
+      "family": "Eşik duyarlılığı",
+      "light": "Loş",
+      "baseline": "reference",
+      "candidate": "roi_640",
+      "metrics": {
+        "Ek doğru geçiş": 0,
+        "Kaybedilen geçiş": 0,
+        "Ek doğru kare": 0,
+        "Kaybedilen kare": 0,
+        "Ortak doğru geçiş": 32,
+        "Daha erken": 0,
+        "Aynı": 32,
+        "Daha geç": 0,
+        "Eşleşmiş medyan ilk okuma farkı (ms)": 0.0
+      },
+      "gained": [],
+      "lost": []
+    }
+  ],
+  "commands": {
+    "replay": "/tmp/qr-major-deps/venv/bin/python -u experiments/revision_qr_replay.py --dataset /tmp/qr72 --payloads /tmp/qr-v2-aydinlik-180/payloads.json --reference experiments/results/72_video_qr_okuma_sonuclari.xlsx --historical experiments/results/72_video_qr_clahe_retinex_karsilastirmasi.xlsx --wechat-models /tmp/qr-major-deps/wechat-onnx --output experiments/results/major_revision_72_videos",
+    "export": "/tmp/qr-major-deps/venv/bin/python experiments/revision_qr_report.py experiments/results/major_revision_72_videos --opencv-reference /tmp/qr72/opencv-retinex-measurements.json",
+    "verify": "/tmp/qr-major-deps/venv/bin/python '/home/mumine/Downloads/arzu qr code navigation/experiments/revision_qr_verify.py' experiments/results/major_revision_72_videos --opencv-reference /tmp/qr72/opencv-retinex-measurements.json"
+  }
+}

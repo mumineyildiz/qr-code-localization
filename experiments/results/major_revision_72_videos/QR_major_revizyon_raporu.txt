@@ -1,0 +1,89 @@
+QR kod okuma makalesinin major revizyon deneyleri
+
+Veri ve yeniden üretim
+72 video, 17752 kaynak kare, 360 baskı geçişi ve 22801 benzersiz tam görünür video–baskı–kare kaydı işlendi.
+Video manifesti /tmp/qr72/git-media.json. Boyut ve Git blob SHA-1 ile doğrulanan video sayısı 72.
+Video dosyaları /tmp/qr72/videos/00.mp4–71.mp4.
+Referans köşeler /tmp/qr72/identified/00.json–71.json.
+Kare dönüşümleri /tmp/qr72/prepared/00.npz–71.npz.
+Beklenen QR içerikleri /tmp/qr-v2-aydinlik-180/payloads.json. Karşılaştırma kayıtlı hex içeriğin baytlarıyla yapıldı.
+Özgün deneyin yöntem sayfası, bu baytların QR_video_cekim_kayit_tablosu.csv dosyasından geldiğini kaydeder. Bu koşuda önceki deneyle aynı yerel JSON kullanıldı.
+ROI ve görünürlük referansı experiments/results/72_video_qr_okuma_sonuclari.xlsx. Özgün deney experiments/results/72_video_qr_clahe_retinex_karsilastirmasi.xlsx.
+Orijinal ROI çıkarımı için compare_chen_low_light.measure_video çalıştırıldı. Ana çalışma kitabındaki her video, baskı sırası ve kare anahtarı ayrı doğrulandı.
+
+Özgün deneyle karşılaştırma
+Pyzbar V2 — özgün 184/360, yeni 184/360, ayrışan ROI 0.
+V2 + CLAHE — özgün 190/360, yeni 190/360, ayrışan ROI 0.
+V2 + adaptif Retinex — özgün 187/360, yeni 187/360, ayrışan ROI 0.
+Önerilen V2 → CLAHE → loşta Retinex — özgün 193/360, yeni 193/360, ayrışan ROI 0.
+OpenCV V2’nin ayrı arşivindeki 22801 ROI ile karşılaştırmada 3938 → 3937 doğru kare, 1 ayrışan ROI. Arşiv /tmp/qr72/opencv-retinex-measurements.json.
+İlk OpenCV ayrışması [video, baskı, kare, eski doğru/yanlış, yeni doğru/yanlış, çıktı] ['synthetic_qr_05_Parlak_Işık_90.mp4', 1, 56, [True, False], [False, False], []].
+Ayrı tanı çalıştırmasında aynı ROI pikselleri kullanıldı. Farklı OpenCV rassal durum tohumlarıyla hem doğru sonuç hem boş sonuç gözlendi. Ayrıntılar opencv_ayrisma_kontrolu.log dosyasındadır.
+
+Makalede kullanılabilecek bulgular
+1. Ana akış 193/360 geçiş ve 9.133/22.801 doğru ROI ile sonuçlandı. CLAHE’ye karşı eşleştirilmiş fark 3 ek geçiş, 0 kayıp geçiş, 81 ek kare, 0 kayıp kare. Toplam ROI CPU 335,6 sn’den 486,8 sn’ye çıktı. Pyzbar V2 184/360 geçiş okudu.
+2. Aynı 5783 zor ROI’de doğrudan çözme için özgün gri ve Retinex kolları 0 ve 15 kare okudu. Sabit geometri ve eşikleme altında değerler 0 ve 41. İkinci çiftte köşeler, 256×256 çıktı, 42 px kenar ve 31/5 eşik ayarları ortaktı.
+3. Dört kol V2 + CLAHE’ye ayrı ayrı eklendiğinde, sırayla 190/360 geçiş ve 9.052 kare, 190/360 geçiş ve 9.052 kare, 190/360 geçiş ve 9.067 kare, 191/360 geçiş ve 9.093 kare okundu. Dinamik dörtgenleriyle mevcut üretim akışı 193/360 geçişte başarılı oldu. Sabit geometri kolları çevrimdışı referans dörtgenlerinden yararlanır.
+4. ZXing-C++ 183/360 geçiş ve 8.839/22.801 ROI okudu. Yanlış içerikli kare 0. Önerilen akıştan bu çözücüye geçildiğinde 1 ek geçiş, 11 kayıp geçiş, 582 ek kare, 876 kayıp kare. Medyan ROI CPU 0,321 ms. Loşta 31/120 geçiş.
+5. WeChatQRCode 208/360 geçiş ve 10.429/22.801 ROI okudu. Yanlış içerikli kare 0. Önerilen akıştan bu çözücüye geçildiğinde 16 ek geçiş, 1 kayıp geçiş, 1420 ek kare, 124 kayıp kare. Medyan ROI CPU 34,654 ms. Loşta 31/120 geçiş.
+6. Aynı 5783 tetiklemede ölçeklenmiş üretim akışı 190/360 geçiş ve 9.105/22.801 kare okudu. Kırpılmış üretim akışına göre 0 ek geçiş, 3 kayıp geçiş, 7 ek kare, 35 kayıp kare.
+7. Tümü eşik duyarlılığı, tetikleme 4846–5988, doğru geçiş 191–193, doğru kare 9126–9133. Eşik seçenekleri aynı veri üzerinde tarandı ve ayrı bağımsız doğrulama yapılmadı.
+   Loş eşik duyarlılığı, tetikleme 4846–5988, doğru geçiş 30–32, doğru kare 507–514. Eşik seçenekleri aynı veri üzerinde tarandı ve ayrı bağımsız doğrulama yapılmadı.
+8. Önerilen akışın ortalama/medyan/P90/P95 ROI CPU süreleri 21,35/18,17/38,44/42,09 ms. Aynı kamera karesindeki ROI süreleri toplandığında değerler 32,21/29,32/66,15/74,04 ms. Bu ölçüm QR bölgelerinin işlem bütçesini gösterir.
+
+Ölçüm ve yeniden çalıştırma bilgileri
+Geçiş — En az bir tam görünür karede beklenen ham QR baytlarının eşleşmesi. Yanlış içerik, aynı ROI kabul ölçütünü sağlayan ve beklenen baytlardan farklı en az bir içerik bulunan kare sayısıdır.
+Çözücü girişi — Tüm çözücüler, özgün çözünürlükte aynı BGR ROI piksellerini aldı. Köşe merkezi ROI merkezinden 0,60 yarı kenar uzaklığında kabul edildi. Köşe veremeyen çözücü çıktıları ana deney kuralına göre değerlendirildi.
+ZXing-C++ — QRCode formatı. Döndürme, küçültme ve ters çevirme açık. LocalAverage eşikleme, HRI metin modu, is_pure=False, ean_add_on_symbol=Ignore, return_errors=False, try_denoise=False. Karşılaştırma metin yerine Barcode.bytes üzerinden.
+OpenCV / WeChat — QRCodeDetector ve WeChatQRCode model çıktıları Python str olarak alındı. UTF-8 ile bayta çevrildi, metin normalizasyonu yok. Özgün OpenCV okuyucusu UnicodeDecodeError ile dönen çözümü atlar. WeChat için ONNX algılama ve süper çözünürlük açık.
+Zor ROI seçimi — V2 ve CLAHE herhangi bir içerik döndürmedi ve aynı sahne ile QR bölgesi loşluk koşulu sağlandı. Dört kol aynı seçilmiş ROI’lerin tamamında çalıştı.
+Ortak dörtgen — identified/XX.json içindeki bağımsız referans köşeleri prepared/XX.npz içindeki ters kare dönüşümü ile kareye taşınıp ROI koordinatına çevrildi. Her iki kolda aynı matris, 256×256 çıktı ve 42 piksel beyaz kenar. Gaussian adaptif eşik blockSize 31 ve C 5.
+Özgün Retinex çıktısı — BGR → RGB → 0–1 → modelin aydınlatma katmanı → 0–1 kırpma → 255 ile çarpma → yuvarlama → uint8 → gri. Üretim kolu Retinex sonrası doğrudan okur ve gerekirse kendi dörtgen tespitiyle yeniden dener.
+Ölçeklenmiş Retinex çıktısı — Tanı betiği /tmp/qr72/diagnose_retinex_saturation.py ile aynı. Aydınlatılan tüm RGB kanalları 8 bit dönüşümünden önce ortak max(1, maxRGB) değerine bölündü. Ardından 0–1, 255, yuvarlama, uint8 ve gri. Aynı çözücü akışı.
+Eşik sırası — Yöntem adındaki değerler sırasıyla medyan, P90, sahne uzun kenarı ve ROI uzun kenarıdır. Referans (80, 135, 160, 480). Her ayarda tek bir değer değiştirildi ve seçenekler bu 72 video üzerinde tarandı.
+Ölçülen zaman — Tek çalışan. Aynı karede doğrudan ölçülen thread CPU ve monoton duvar saati süreleri. Birden çok adım içeren yöntemde ilgili aşamaların süreleri toplandı. Video açma/okuma, ROI kırpma, model yükleme ve sonuç kaydı hariç.
+Tahmin edilen zaman — Referans dışındaki eşik ayarlarında, gerçekten ölçülmüş parlaklık ve çözme aşamaları kayıttan koşullara göre toplandı. Bu ayarlar ayrı tam akış zamanlaması olarak sunulmaz.
+Kamera karesi toplamı — Aynı video ve kaynak karedeki değerlendirilen tüm ROI sürelerinin toplamı. Ölçülen tam karelik uçtan uca kamera gecikmesi değildir. Parlaklık sahne süresi tam görünür ROI sayısıyla paylaştırılır.
+İlk doğru okuma — İlk doğru kare − ilk tam görünür kare, 30 FPS nominal hızla ms’ye dönüştürüldü. Medyan ve P90 yalnızca mutlak doğru okuma bulunan geçişler üzerinden.
+İzlenebilirlik — roi_iz.csv.gz ve video_records/XX.json.gz kare düzeyinde veri içerir. Özgün dörtgen, durum, olası konum filtresi, dönen baytlar, eşik ve süre bilgisi saklandı.
+
+Donanım ve bağımlılıklar
+Architecture:                         x86_64
+CPU(s):                               8
+Thread(s) per core:                   2
+Core(s) per socket:                   4
+Model name:                           11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+MemTotal:       32581692 kB
+Linux-5.15.0-139-generic-x86_64-with-glibc2.31
+pid 3's current affinity list: 2
+1 çalışan, OpenCV 1 iş parçacığı, PyTorch 1 işlem/ 1 işlemler arası iş parçacığı.
+python 3.11.18
+opencv 5.1.0
+opencv_distribution 5.1.0.95
+torch 2.4.1+cpu
+numpy 1.24.4
+pyzbar 0.1.9
+zbar_api 0.23
+zxing_cpp 3.2.0.post1
+openpyxl 3.1.5
+Retinex ağırlıkları /home/mumine/Downloads/arzu qr code navigation/src/models/qr_retinex_unet_lolv1.pt SHA-256 9c9181713ec2af337b91f2440dff224738adce200f41d293ac19f0dc70e0df91.
+WeChat yapılandırması ['ONNX detection and super-resolution', '/tmp/qr-major-deps/wechat-onnx/detect_2026april.onnx', '/tmp/qr-major-deps/wechat-onnx/sr_2026april.onnx', 'scale_factor=-1.0'].
+/tmp/qr-major-deps/wechat-onnx/detect_2026april.onnx SHA-256 a533c75ec6866759eb28ff8cfb11d30b4887f838124a9ff4ac477e25ad6c7f9f
+/tmp/qr-major-deps/wechat-onnx/sr_2026april.onnx SHA-256 125ab273d59717c5bf4c5dfb674aa9630d3df42e05b99d2d6fa5ffea32fe34f6
+OpenCV contrib paketi bu koşuda NumPy 1.24.4 sabit tutularak kuruldu. Arayüzlerin çalışması ve özgün deneyle uyum kare bazında sınandı.
+
+Çalıştırılan komutlar
+export PYTHONDONTWRITEBYTECODE=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENCV_FFMPEG_THREADS=1 LD_LIBRARY_PATH=/tmp/qr-major-deps/venv/lib/python3.11/site-packages/cv2/../../lib64:/tmp/qr-v2-native/usr/lib/x86_64-linux-gnu LIBRARY_PATH=/tmp/qr-v2-native/usr/lib/x86_64-linux-gnu
+taskset -c 2 /tmp/qr-major-deps/venv/bin/python -u experiments/revision_qr_replay.py --dataset /tmp/qr72 --payloads /tmp/qr-v2-aydinlik-180/payloads.json --reference experiments/results/72_video_qr_okuma_sonuclari.xlsx --historical experiments/results/72_video_qr_clahe_retinex_karsilastirmasi.xlsx --wechat-models /tmp/qr-major-deps/wechat-onnx --output experiments/results/major_revision_72_videos
+/tmp/qr-major-deps/venv/bin/python experiments/revision_qr_report.py experiments/results/major_revision_72_videos --opencv-reference /tmp/qr72/opencv-retinex-measurements.json
+/tmp/qr-major-deps/venv/bin/python '/home/mumine/Downloads/arzu qr code navigation/experiments/revision_qr_verify.py' experiments/results/major_revision_72_videos --opencv-reference /tmp/qr72/opencv-retinex-measurements.json
+
+Yerel çıktılar
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/QR_major_revizyon_sonuclari.xlsx
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/roi_iz.csv.gz
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/ozet_ve_dogrulama.json
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/environment.json
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/calistirma.log
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/dogrulama.log
+/home/mumine/Downloads/arzu qr code navigation/experiments/results/major_revision_72_videos/video_records
