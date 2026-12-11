@@ -1,56 +1,109 @@
-# QR Code Reading Reliability for Indoor Assistive Navigation
+# QR Code Reading under Print Degradation and Variable Illumination
 
-**Research focus:** reliable QR payload decoding from moving-camera sequences. Hospital wayfinding is the intended application context, not a clinically validated navigation result.
+Data, code and raw results for the article
 
-**Project:** QR Code Localization — QR Kod ile Konum Belirleme  
-**Student researcher:** Arzu Coşgun  
-**Advisor:** Arş. Gör. Dr. Mümine Yıldız  
-**Institution:** Necmettin Erbakan University
+> A. Coşgun Şamakon and M. Yıldız, “QR Code Reading under Print Degradation and Variable Illumination: A Comparative Evaluation of Decoders and Conditional Enhancement Strategies”, submitted to *Algorithms* (MDPI), 2026.
 
-## Research question
-Can a confidence-controlled combination of QR-region tracking, perspective rectification and adaptive preprocessing improve correct payload decoding during a marker passage, at an acceptable computational cost?
+The study compares four open-source QR decoders (a Pyzbar-based reader, OpenCV `QRCodeDetector`, WeChatQRCode and ZXing-C++), alone and combined with CLAHE, a Retinex-based enhancer and LIME, on 72 smartphone videos of floor-mounted QR prints. It also analyzes AdaptLIME-QR, a cascade that applies LIME after failed reads only when both the scene and the region of interest (ROI) are dim.
 
-This is the research hypothesis. `src/` includes the original scripts and experimental QR-decoding variants from the project archive.
+Department of Mechatronics Engineering, Necmettin Erbakan University, Konya, Türkiye. Funded in part by TÜBİTAK 2209-A (grant 1919B012306993).
 
-## Repository contents
-| Location | Contents |
+## Dataset
+
+`data/videos/` holds the 72 MP4 recordings: 8 QR identities × 3 illumination conditions × 3 in-plane camera orientations. Each video shows five prints of the same QR code in the order clean, pronounced stain, surface mark/crease, local damage and central occlusion, i.e. 360 print passes and 22,801 fully visible print–frame pairs in total.
+
+- **Recording:** Samsung Galaxy S22, handheld horizontally about 30 cm above the prints, 1× zoom, nominal 30 frames/s, 1080 × 1920 or 1920 × 1080 pixels, automatic camera filters disabled. The videos are real recordings; the prefix `synthetic_qr_` in the file names refers only to the digitally generated QR codes that were printed.
+- **File names:** `synthetic_qr_<ID>_<illumination>_<orientation>.mp4`, where the illumination labels are Turkish: `Aydınlık` = daylight (ceiling lamps on), `Loş` = dim (lamps off), `Parlak_Işık` = flash. Three file names contain a space before the orientation (for example `synthetic_qr_03_Loş_ 90.mp4`); they are kept unchanged because the result files refer to them.
+- **Expected payloads:** `data/manifests/qr72_payloads.json` (hex bytes per QR identity).
+- **Reference annotations:** `data/annotations/qr72_reference_annotations.zip` contains `files.json` (the videos in the index order used by the scripts), `identified/NN.json` (the reference corner quadrilateral of each of the five prints; its `quality` field records whether a quadrilateral is a reference, manually marked, or estimated) and `prepared/NN.npz` (one 3 × 3 frame-to-reference transform per video frame, array `t`).
+
+## Repository layout
+
+| Path | Contents |
 |---|---|
-| `src/legacy/` | Original uploaded Python files, including the third-party AiPhile helper |
-| `src/qr_reader_demo.py` | Previously added independent demo; not the original algorithm |
-| `reports/2242/` | Selected original QR-HYS reports and working notes |
-| `reports/2209/` | Original TÜBİTAK 2209-A proposal and report files |
-| `figures/2242/` | Historical project figures, including a QR marker and prototype app screenshot |
-| `data/raw/2242/` | Historical floor-camera footage, QR-reader recordings, robot demonstrations and presentation media |
-| `data/manifests/2242_assets.json` | Original archive paths, sizes and SHA-256 checksums |
-| `docs/research_scope.md` | Scope, hypothesis and permissible claims |
-| `docs/code_review.md` | Known issues in the historical code |
-| `experiments/` | Comparison scripts, evaluation protocol, annotation templates and original result files |
-| `manuscript/` | Manuscript drafts and figures |
-| `references/` | Project references and bibliography |
-| `archive/` | Historical files and workspace artifacts kept with the snapshot |
+| `src/` | Decoder pipelines and enhancement steps used by the experiments (`qr_zxing_clahe_lime_hizli.py` is AdaptLIME-QR; `qr_video_isik_tahmini_hizli.py` the histogram-based dimness decision; `qr_zxing_low_light_retries.py` LIME; `qr_retinex_unet.py` the Retinex-based enhancer) |
+| `src/models/qr_retinex_unet_lolv1.pt` | Weights of the Retinex-based enhancer (trained on LOL-v1, 1,000 steps) |
+| `experiments/` | Benchmark, report and analysis scripts (see below); the `compare_*` and `revision_*` modules provide shared helpers imported by the benchmarks |
+| `experiments/results/` | Raw results and frame-level records behind the reported numbers |
 
-The [import guide](docs/arzu_qr_navigation_import.md) lists all paths and explains how to restore the six files stored in parts.
+## Results and their sources
 
-## Historical context
-The TÜBİTAK 2242 QR-HYS work describes hospital assistance using floor QR markers, a mobile application and a proposed wheelchair architecture. The related 2209-A project investigates QR-based indoor localization. Historical records include a small robot prototype and QR reading demonstrations. These do not establish full-size autonomous wheelchair performance or accessibility outcomes with users.
+| File in `experiments/results/` | Used for |
+|---|---|
+| `72_video_13_yontem_5_tekrar_ortak_kosu.xlsx` | Table 1, Figure 2(d), the print-condition table and the times to first correct read (common experiment: 13 configurations, five repetitions, one pinned CPU core) |
+| `72_video_13_yontem_5_tekrar_kare_kayitlari.zip` | Per-ROI records of all five repetitions of the common experiment, with `environment.json` (software versions, CPU, command line, SHA-256 of the inputs) |
+| `pairwise_tests_adaptlime_vs_12.csv` | McNemar and sign-flip tests with Holm adjustment (Section 4), produced by `stats_pairwise_tests.py` |
+| `72_video_zxing_ablasyon_capa_5_tekrar.xlsx`, `…_kare_kayitlari.zip` | Ablation table: ZXing-C++, + CLAHE, + LIME in dim, AdaptLIME-QR (separate five-repetition experiment) |
+| `72_video_zxing_clahe_lime_hizli_dogrudan_test.xlsx` | Paired comparison of the earlier and final implementations of the cascade (87.65 s versus 73.25 s) |
+| `lime_threshold_sensitivity.csv` | Threshold sensitivity of the dimness decision (Section 3.3.1), produced by `lime_threshold_sensitivity.py` from `major_revision_72_videos/video_records/` (scene and ROI brightness of every ROI), `major_revision_72_videos/lime_threshold_uncached_roi_brightness.csv` (six ROI values recomputed from the videos) and the decoding outcomes in `72_video_zxing_clahe_lime_karsilastirmasi.xlsx`; no CPU time is measured |
+| `72_video_cekim_hizi.xlsx` | Video durations used for the camera-speed estimate |
+| `72_video_qr_okuma_sonuclari.xlsx` | Reference input: the 360 print passes and their fully visible frames |
+| `72_video_tablo_i_tek_cekirdek_dogrudan.xlsx`, `72_video_zxing_clahe_lime_karsilastirmasi.xlsx` | Reference inputs against which the benchmarks verify their decoded outputs |
 
-## Code and environment
-Historical code only:
+Sheet and column names in the workbooks are in Turkish.
+
+## Reproducing the results
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python3.11 -m venv .venv && source .venv/bin/activate
 sudo apt-get install libzbar0
-python -m pip install -r requirements-legacy.txt
-python src/legacy/qr_kod_asil_okuma.py
+pip install -r requirements.txt
 ```
 
-The script opens camera 0 and GUI windows. Known runtime and tracking defects are documented in `docs/code_review.md`; this is an archival invocation, not a validated benchmark. Press `q` to quit. Original scripts require a desktop/camera; do not use them to control a wheelchair.
+The WeChatQRCode models (`detect_2026april.onnx`, `sr_2026april.onnx`) are available from <https://huggingface.co/opencv/opencv_contribution/tree/main/wechat_qr>; their SHA-256 hashes are recorded in `environment.json`.
 
-The separate demo uses `requirements-demo.txt`. No tested historical dependency lockfile was supplied.
+The benchmarks read a dataset folder with the layout `files.json`, `videos/NN.mp4`, `identified/NN.json`, `prepared/NN.npz`. It can be assembled from this repository:
 
-## Evaluation status
-`experiments/results/` contains the original comparison output files. The import verifies file integrity. The evaluation protocol is in `experiments/README.md`.
+```bash
+mkdir -p DATASET/videos
+unzip data/annotations/qr72_reference_annotations.zip -d DATASET
+python - <<'PY'
+import json, os
+names = json.load(open("DATASET/files.json", encoding="utf-8"))
+for i, name in enumerate(names):
+    os.symlink(os.path.abspath(f"data/videos/{name}"), f"DATASET/videos/{i:02d}.mp4")
+PY
+```
 
-## Source provenance and rights
-The [source inventory](data/manifests/arzu_qr_navigation_files.json) maps every file in the supplied ZIP to its repository location and SHA-256 checksum. Historical reports may contain third-party figures and draft claims. See `LICENSE-NOTE.md` and `docs/source_manifest.md` for source context.
+Common experiment (Table 1) and ablation:
+
+```bash
+python experiments/benchmark_qr_matched_runs.py --dataset DATASET \
+  --reference experiments/results/72_video_qr_okuma_sonuclari.xlsx \
+  --payloads data/manifests/qr72_payloads.json \
+  --table-reference experiments/results/72_video_tablo_i_tek_cekirdek_dogrudan.xlsx \
+  --wechat-models WECHAT_MODELS --checkpoints RUN_DIR --cpu 2 --repetitions 5
+python experiments/report_qr_matched_runs.py --checkpoints RUN_DIR --output OUT.xlsx \
+  --payloads data/manifests/qr72_payloads.json
+
+python experiments/benchmark_zxing_ablation_anchors.py --dataset DATASET \
+  --reference experiments/results/72_video_qr_okuma_sonuclari.xlsx \
+  --payloads data/manifests/qr72_payloads.json \
+  --decode-reference experiments/results/72_video_zxing_clahe_lime_karsilastirmasi.xlsx \
+  --main-manifest RUN_DIR/environment.json \
+  --main-report experiments/results/72_video_13_yontem_5_tekrar_ortak_kosu.xlsx \
+  --checkpoints ABLATION_DIR --cpu 2 --repetitions 5
+python experiments/report_qr_matched_runs.py --anchored-ablation --checkpoints ABLATION_DIR --output OUT.xlsx
+```
+
+Statistics, threshold sensitivity and camera speed, directly from the files in this repository:
+
+```bash
+python experiments/stats_pairwise_tests.py
+python experiments/lime_threshold_sensitivity.py
+python experiments/camera_speed_estimate.py --path-cm 90 100
+```
+
+Retinex-based enhancer weights (LOL-v1 `our485`/`eval15` folders required):
+
+```bash
+python experiments/train_qr_retinex_unet.py --dataset LOL_DIR --output src/models/qr_retinex_unet_lolv1.pt --steps 1000
+```
+
+## License
+
+Code: MIT License (`LICENSE`). Videos, annotations and result files: Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`).
+
+## Scope of the timing results
+
+CPU times cover the preprocessing and decoding of ROIs extracted in advance, measured with `thread_time_ns()` on one worker thread. Full-frame QR detection, ROI extraction and end-to-end performance on mobile hardware were not measured.
