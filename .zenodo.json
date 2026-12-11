@@ -1,0 +1,14 @@
+{
+  "title": "QR code reading under print degradation and variable illumination: videos, annotations, code and results",
+  "upload_type": "dataset",
+  "description": "<p>Data, code and raw results for the article \"QR Code Reading under Print Degradation and Variable Illumination: A Comparative Evaluation of Decoders and Conditional Enhancement Strategies\" (submitted to <i>Algorithms</i>, MDPI).</p><p>The record contains 72 smartphone videos of floor-mounted QR prints (8 QR identities, 3 illumination conditions, 3 in-plane camera orientations; 360 print passes and 22,801 fully visible print-frame pairs), the reference corner quadrilaterals and per-frame frame-to-reference transforms, the decoder and enhancement pipelines (Pyzbar-based reader, OpenCV, WeChatQRCode, ZXing-C++, CLAHE, Retinex-based enhancement, LIME and the AdaptLIME-QR cascade), the benchmark and analysis scripts, and the per-ROI records and result tables behind the reported numbers.</p><p>Code is licensed under the MIT License; videos, annotations and result files under CC BY 4.0 (see LICENSE and LICENSE-DATA.md).</p>",
+  "creators": [
+    {"name": "Coşgun Şamakon, Arzu", "affiliation": "Necmettin Erbakan University, Department of Mechatronics Engineering"},
+    {"name": "Yıldız, Mümine", "affiliation": "Necmettin Erbakan University, Department of Mechatronics Engineering"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["QR code reading", "moving-camera decoding", "print degradation", "low-light image enhancement", "LIME", "CLAHE", "ZXing-C++", "WeChatQRCode", "indoor wayfinding", "video dataset"],
+  "grants": [],
+  "notes": "Funded in part by TÜBİTAK 2209-A University Students Research Projects Support Program, grant number 1919B012306993.",
+  "access_right": "open"
+}
