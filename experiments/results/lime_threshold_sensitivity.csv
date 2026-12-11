@@ -1,0 +1,6 @@
+median_cutoff,p90_cutoff,lime_calls,correct_passes,correct_rois,dim_correct_passes,dim_correct_rois
+60,135,4774,183,9173,31,559
+80,115,5692,183,9175,31,561
+80,135,5696,183,9175,31,561
+80,155,5696,183,9175,31,561
+100,135,5891,183,9177,31,563
