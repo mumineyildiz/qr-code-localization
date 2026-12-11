@@ -1,0 +1,11 @@
+# Versions used for the timing experiments reported in the paper
+# (Python 3.11.18, Ubuntu 20.04.6 LTS, Intel Core i7-1165G7).
+# Pyzbar also needs the system ZBar library (ZBar 0.23; e.g. `sudo apt-get install libzbar0`).
+numpy==1.24.4
+opencv-contrib-python==5.1.0.95   # OpenCV 5.1.0 with the wechat_qrcode module
+pyzbar==0.1.9
+zxing-cpp==3.2.0.post1
+torch==2.4.1                      # CPU build; used only for the Retinex-based enhancer
+openpyxl
+pandas
+scipy
