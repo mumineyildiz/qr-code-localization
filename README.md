@@ -35,6 +35,7 @@ Department of Mechatronics Engineering, Necmettin Erbakan University, Konya, Tü
 | `pairwise_tests_adaptlime_vs_12.csv` | McNemar and sign-flip tests with Holm adjustment (Section 4), produced by `stats_pairwise_tests.py` |
 | `72_video_zxing_ablasyon_capa_5_tekrar.xlsx`, `…_kare_kayitlari.zip` | Ablation table: ZXing-C++, + CLAHE, + LIME in dim, AdaptLIME-QR (separate five-repetition experiment) |
 | `72_video_zxing_clahe_lime_hizli_dogrudan_test.xlsx` | Paired comparison of the earlier and final implementations of the cascade (87.65 s versus 73.25 s) |
+| `lime_threshold_sensitivity.csv` | Threshold sensitivity of the dimness decision (Section 3.3.1), produced by `lime_threshold_sensitivity.py` from `major_revision_72_videos/video_records/` (scene and ROI brightness of every ROI), `major_revision_72_videos/lime_threshold_uncached_roi_brightness.csv` (six ROI values recomputed from the videos) and the decoding outcomes in `72_video_zxing_clahe_lime_karsilastirmasi.xlsx`; no CPU time is measured |
 | `72_video_cekim_hizi.xlsx` | Video durations used for the camera-speed estimate |
 | `72_video_qr_okuma_sonuclari.xlsx` | Reference input: the 360 print passes and their fully visible frames |
 | `72_video_tablo_i_tek_cekirdek_dogrudan.xlsx`, `72_video_zxing_clahe_lime_karsilastirmasi.xlsx` | Reference inputs against which the benchmarks verify their decoded outputs |
@@ -85,10 +86,11 @@ python experiments/benchmark_zxing_ablation_anchors.py --dataset DATASET \
 python experiments/report_qr_matched_runs.py --anchored-ablation --checkpoints ABLATION_DIR --output OUT.xlsx
 ```
 
-Statistics and camera speed, directly from the files in this repository:
+Statistics, threshold sensitivity and camera speed, directly from the files in this repository:
 
 ```bash
 python experiments/stats_pairwise_tests.py
+python experiments/lime_threshold_sensitivity.py
 python experiments/camera_speed_estimate.py --path-cm 90 100
 ```
 
