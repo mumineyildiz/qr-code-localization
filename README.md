@@ -1,5 +1,7 @@
 # QR Code Reading under Print Degradation and Variable Illumination
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25103979.svg)](https://doi.org/10.5281/zenodo.25103979)
+
 Data, code and raw results for the article
 
 > A. Coşgun Şamakon and M. Yıldız, “QR Code Reading under Print Degradation and Variable Illumination: A Comparative Evaluation of Decoders and Conditional Enhancement Strategies”, submitted to *Algorithms* (MDPI), 2026.
@@ -99,6 +101,12 @@ Retinex-based enhancer weights (LOL-v1 `our485`/`eval15` folders required):
 ```bash
 python experiments/train_qr_retinex_unet.py --dataset LOL_DIR --output src/models/qr_retinex_unet_lolv1.pt --steps 1000
 ```
+
+## Citation
+
+If you use the videos, annotations or code, please cite the article and the archived dataset:
+
+> A. Coşgun Şamakon and M. Yıldız, *QR code reading under print degradation and variable illumination: videos, annotations, code and results* (v1.0), Zenodo, 2026. https://doi.org/10.5281/zenodo.25103979
 
 ## License
 
