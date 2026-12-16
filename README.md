@@ -102,6 +102,21 @@ Retinex-based enhancer weights (LOL-v1 `our485`/`eval15` folders required):
 python experiments/train_qr_retinex_unet.py --dataset LOL_DIR --output src/models/qr_retinex_unet_lolv1.pt --steps 1000
 ```
 
+End-to-end (full-frame) timing and Raspberry Pi 5 replication:
+
+```bash
+# QR localization (OpenCV QRCodeDetector) + the 13 ROI pipelines, on every frame
+taskset -c 2 python experiments/benchmark_qr_end_to_end.py --dataset DATASET \
+  --reference experiments/results/72_video_qr_okuma_sonuclari.xlsx \
+  --payloads data/manifests/qr72_payloads.json --wechat-models WECHAT_MODELS \
+  --output RUN_DIR --localizer detect --cpu 2          # or --localizer full --methods 0,3,6,9
+# Frame-by-frame agreement of another machine's ROI-level run with the published records
+python experiments/compare_frame_records.py --new PI_RUN_DIR \
+  --reference experiments/results/72_video_13_yontem_5_tekrar_kare_kayitlari.zip --output OUT_DIR
+```
+
+`pi/setup_pi.sh` and `pi/run_pi.sh` install and run all of this on a Raspberry Pi 5; `pi/KONTROL_LISTESI.md` is the step-by-step checklist (in Turkish).
+
 ## Citation
 
 If you use the videos, annotations or code, please cite the article and the archived dataset:

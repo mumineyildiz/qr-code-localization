@@ -146,6 +146,16 @@ def measure_one(job, args, repeat, payloads, readers):
             "passes": [(ref, [(row[0], *row[3:]) for row in rows]) for ref, rows in measured]}
 
 
+def describe_cpu():
+    """x86 lists 'model name'; Raspberry Pi (ARM) lists only 'Model'."""
+    lines = Path("/proc/cpuinfo").read_text().splitlines()
+    for key in ("model name", "Model"):
+        for line in lines:
+            if line.partition(":")[0].strip() == key:
+                return line.partition(":")[2].strip()
+    return platform.processor() or platform.machine()
+
+
 def manifest(args, jobs):
     sources = (Path(__file__), args.reference, args.payloads, args.table_reference, WEIGHTS,
                *sorted(args.wechat_models.glob("*.onnx")))
@@ -153,8 +163,7 @@ def manifest(args, jobs):
                    "zxing-cpp": version("zxing-cpp"), "pyzbar": version("pyzbar"), "numpy": version("numpy"),
                    "torch": torch.__version__, "opencv_threads": cv.getNumThreads(),
                    "torch_threads": torch.get_num_threads()}
-    cpu_model = next(line.partition(":")[2].strip() for line in Path("/proc/cpuinfo").read_text().splitlines()
-                     if line.startswith("model name"))
+    cpu_model = describe_cpu()
     return {"methods": METHODS, "environment": environment, "cpu": args.cpu, "cpu_model": cpu_model,
             "affinity": sorted(os.sched_getaffinity(0)), "command": shlex.join([sys.executable, *sys.argv]),
             "arguments": vars(args), "videos": [j[1] for j in jobs],
