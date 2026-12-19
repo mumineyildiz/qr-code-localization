@@ -115,7 +115,7 @@ python experiments/compare_frame_records.py --new PI_RUN_DIR \
   --reference experiments/results/72_video_13_yontem_5_tekrar_kare_kayitlari.zip --output OUT_DIR
 ```
 
-`pi/setup_pi.sh` and `pi/run_pi.sh` install and run all of this on a Raspberry Pi 5; `pi/KONTROL_LISTESI.md` is the step-by-step checklist (in Turkish).
+`pi/setup_pi.sh` and `pi/run_pi.sh` install and run all of this on a Raspberry Pi 5; `pi/KONTROL_LISTESI.md` is the step-by-step checklist (in Turkish). The Raspberry Pi 5 results reported in the manuscript are in `experiments/results/raspberry_pi5/`.
 
 ## Citation
 
