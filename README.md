@@ -130,7 +130,7 @@ python experiments/analysis_degradation_continuity.py \
 
 If you use the videos, annotations or code, please cite the article and the archived dataset:
 
-> A. Coşgun Şamakon and M. Yıldız, *QR code reading under print degradation and variable illumination: videos, annotations, code and results* (v1.0), Zenodo, 2026. https://doi.org/10.5281/zenodo.25103979
+> M. Yıldız and A. Coşgun Şamakon, *QR code reading under print degradation and variable illumination: videos, annotations, code and results*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25103979
 
 ## License
 
