@@ -1,0 +1,14 @@
+configuration,Clean,Mark / crease,Central occlusion,Pronounced stain,Local damage
+Pyzbar V2,69,46,31,23,15
+Pyzbar V2 + CLAHE + LIME,70,47,34,28,16
+Pyzbar V2 + CLAHE + Retinex,70,47,33,27,16
+OpenCV V2,62,39,19,6,13
+OpenCV V2 + CLAHE + LIME,63,41,20,10,14
+OpenCV V2 + CLAHE + Retinex,64,40,20,6,14
+ZXing-C++,69,47,34,18,15
+ZXing-C++ + CLAHE + LIME,69,47,35,19,15
+ZXing-C++ + CLAHE + Retinex,69,47,34,18,15
+WeChatQRCode,70,48,35,31,24
+WeChatQRCode + CLAHE + LIME,70,48,37,34,29
+WeChatQRCode + CLAHE + Retinex,70,48,37,34,27
+AdaptLIME-QR,69,47,34,18,15

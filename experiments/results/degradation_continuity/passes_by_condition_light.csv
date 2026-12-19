@@ -1,0 +1,16 @@
+configuration,condition,Daylight,Flash,Dim
+ZXing-C++,Clean,24,24,21
+ZXing-C++,Mark / crease,21,21,5
+ZXing-C++,Central occlusion,15,17,2
+ZXing-C++,Pronounced stain,9,9,0
+ZXing-C++,Local damage,6,6,3
+AdaptLIME-QR,Clean,24,24,21
+AdaptLIME-QR,Mark / crease,21,21,5
+AdaptLIME-QR,Central occlusion,15,17,2
+AdaptLIME-QR,Pronounced stain,9,9,0
+AdaptLIME-QR,Local damage,6,6,3
+WeChatQRCode + CLAHE + LIME,Clean,24,24,22
+WeChatQRCode + CLAHE + LIME,Mark / crease,21,22,5
+WeChatQRCode + CLAHE + LIME,Central occlusion,16,18,3
+WeChatQRCode + CLAHE + LIME,Pronounced stain,16,18,0
+WeChatQRCode + CLAHE + LIME,Local damage,12,14,3

@@ -1,0 +1,10 @@
+comparison,metric,passes,videos,mean difference,95% CI low,95% CI high,passes increased,passes decreased,sign test p
+AdaptLIME-QR - ZXing-C++,reads per pass,31,23,3.13,1.71,4.81,24,0,0.0
+AdaptLIME-QR - ZXing-C++,longest run (frames),31,23,2.23,1.22,3.48,18,0,1e-05
+AdaptLIME-QR - ZXing-C++,first-to-last (ms),31,23,181.72,68.89,335.3,20,0,0.0
+AdaptLIME-QR - ZXing-C++ + CLAHE,reads per pass,31,23,0.9,0.41,1.52,14,0,0.00012
+AdaptLIME-QR - ZXing-C++ + CLAHE,longest run (frames),31,23,0.58,0.14,1.18,8,0,0.00781
+AdaptLIME-QR - ZXing-C++ + CLAHE,first-to-last (ms),31,23,61.29,5.21,151.72,7,0,0.01562
+AdaptLIME-QR - ZXing-C++ + LIME in dim,reads per pass,31,23,0.55,0.19,0.88,10,0,0.00195
+AdaptLIME-QR - ZXing-C++ + LIME in dim,longest run (frames),31,23,0.32,0.07,0.58,5,0,0.0625
+AdaptLIME-QR - ZXing-C++ + LIME in dim,first-to-last (ms),31,23,8.6,2.08,16.67,6,0,0.03125

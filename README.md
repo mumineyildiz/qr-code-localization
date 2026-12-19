@@ -4,9 +4,9 @@
 
 Data, code and raw results for the article
 
-> A. Coşgun Şamakon and M. Yıldız, “QR Code Reading under Print Degradation and Variable Illumination: A Comparative Evaluation of Decoders and Conditional Enhancement Strategies”, submitted to *Algorithms* (MDPI), 2026.
+> M. Yıldız and A. Coşgun Şamakon, “Real-time QR code reading under print degradation and variable illumination: decoders, conditional enhancement and embedded evaluation on a Raspberry Pi 5”, manuscript in preparation, 2026.
 
-The study compares four open-source QR decoders (a Pyzbar-based reader, OpenCV `QRCodeDetector`, WeChatQRCode and ZXing-C++), alone and combined with CLAHE, a Retinex-based enhancer and LIME, on 72 smartphone videos of floor-mounted QR prints. It also analyzes AdaptLIME-QR, a cascade that applies LIME after failed reads only when both the scene and the region of interest (ROI) are dim.
+The study compares four open-source QR decoders (a Pyzbar-based reader, OpenCV `QRCodeDetector`, WeChatQRCode and ZXing-C++), alone and combined with CLAHE, a Retinex-based enhancer and LIME, on 72 smartphone videos of floor-mounted QR prints. It also analyzes AdaptLIME-QR, a cascade that applies LIME after failed reads only when both the scene and the region of interest (ROI) are dim. All configurations were timed per region on a laptop and on a Raspberry Pi 5, and end to end on the Raspberry Pi 5, for a two-stage pipeline with OpenCV QR localization and for full-frame decoding.
 
 Department of Mechatronics Engineering, Necmettin Erbakan University, Konya, Türkiye. Funded in part by TÜBİTAK 2209-A (grant 1919B012306993).
 
@@ -117,6 +117,15 @@ python experiments/compare_frame_records.py --new PI_RUN_DIR \
 
 `pi/setup_pi.sh` and `pi/run_pi.sh` install and run all of this on a Raspberry Pi 5; `pi/KONTROL_LISTESI.md` is the step-by-step checklist (in Turkish). The Raspberry Pi 5 results reported in the manuscript are in `experiments/results/raspberry_pi5/`.
 
+Print-degradation breakdown (Fig. 4), read continuity (Table 5) and the paired video-blocked bootstrap of the continuity gains, all from the stored frame records:
+
+```bash
+python experiments/analysis_degradation_continuity.py \
+  --main experiments/results/72_video_13_yontem_5_tekrar_kare_kayitlari.zip \
+  --ablation experiments/results/72_video_zxing_ablasyon_capa_5_tekrar_kare_kayitlari.zip \
+  --output experiments/results/degradation_continuity
+```
+
 ## Citation
 
 If you use the videos, annotations or code, please cite the article and the archived dataset:
@@ -129,4 +138,9 @@ Code: MIT License (`LICENSE`). Videos, annotations and result files: Creative Co
 
 ## Scope of the timing results
 
-CPU times cover the preprocessing and decoding of ROIs extracted in advance, measured with `thread_time_ns()` on one worker thread. Full-frame QR detection, ROI extraction and end-to-end performance on mobile hardware were not measured.
+All times are thread processor times (`thread_time_ns()`) of one process pinned to one core; wall-clock times were recorded as well.
+
+- **Region level (laptop, five repetitions; Raspberry Pi 5, one repetition):** preprocessing and decoding of ROIs extracted in advance from the reference annotations. Video reading and ROI extraction are not timed.
+- **End to end, two-stage (Raspberry Pi 5, Ubuntu 24.04 LTS):** OpenCV QR localization on each frame plus the region pipelines of every ROI in that frame. ROI cropping, inter-frame track assignment and bookkeeping are not timed. Reads are assigned to the fully visible reference print that contains the centre of the tracked ROI.
+- **End to end, full frame (Raspberry Pi 5):** each decoder searches the whole frame. Reads are assigned to the reference print that contains the centre of the decoded quadrilateral, or to the only fully visible print when no position is returned.
+- Video decoding is timed separately and is not part of the frame times. Camera acquisition and power were not measured.
