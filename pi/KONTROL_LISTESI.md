@@ -14,7 +14,7 @@ okuma sonuçları tekrardan tekrara değişmedi. Bu yüzden Pi'de tek tekrar yet
 | `e2e` | Uçtan uca: OpenCV ile QR bulma + ROI + 13 yapılandırma | Yeni tablo: kare süresi, FPS, 33,3 ms'ye uyum |
 | `full` | Uçtan uca, bulma adımı yok: 4 kod çözücü tüm kareyi tarar | Aynı tabloya 4 satır |
 
-`e2e` ve `full` dizüstünde de çalıştırılacak (bölüm F), çünkü dizüstünde de uçtan uca sayılar yok.
+`e2e` ve `full` isteğe bağlı olarak dizüstünde de çalıştırılabilir (bölüm F); makaledeki uçtan uca sonuçlar yalnız Pi'den gelir.
 
 ---
 
@@ -29,7 +29,8 @@ okuma sonuçları tekrardan tekrara değişmedi. Bu yüzden Pi'de tek tekrar yet
 
 ## B. İşletim sistemi
 
-- [ ] Raspberry Pi Imager ile **Raspberry Pi OS Lite (64-bit)** yazın. Masaüstü sürümü de olur ama Lite daha az arka plan yükü getirir.
+- [ ] Raspberry Pi Imager ile 64-bit bir işletim sistemi yazın: **Raspberry Pi OS Lite (64-bit)** ya da **Ubuntu 24.04 LTS (64-bit)**. Makaledeki ölçümler Ubuntu 24.04 ile yapıldı. Masaüstü sürümleri de olur ama arka plan yükü daha fazladır.
+- [ ] Ubuntu'da `vcgencmd` yoksa: `sudo apt install libraspberrypi-bin`
 - [ ] Imager ayarlarında: kullanıcı adı ve parola, Wi-Fi (gerekiyorsa), **SSH açık**.
 - [ ] Pi'yi açın ve dizüstünden bağlanın: `ssh kullanici@raspberrypi.local`
 - [ ] Sistemi güncelleyin: `sudo apt update && sudo apt full-upgrade -y && sudo reboot`
@@ -69,7 +70,7 @@ okuma sonuçları tekrardan tekrara değişmedi. Bu yüzden Pi'de tek tekrar yet
 - [ ] Başlatın: `cd ~/qr-pi/repo && bash pi/run_pi.sh all`
 - [ ] Oturumdan ayrılın: `Ctrl-b` sonra `d`. Geri dönmek için: `tmux attach -t qr`
 - [ ] İlerlemeyi izleyin: her video bitince `01/72 | ... s | video adı` satırı yazılır.
-- [ ] **İlk aşamanın (`roi`) ilk 5 videosunun süresini bana bildirin;** toplam süreyi oradan kestiririz. Dizüstünde bir tekrar yaklaşık 3 saat CPU sürüyordu; Pi'de birkaç katı olabilir. Üç aşama birlikte muhtemelen 1–2 gün sürer.
+- [ ] Süre: makaledeki ölçümde sıcaklık kaydı yaklaşık 10 saat tuttu. İlk aşamanın (`roi`) ilk birkaç videosunun süresinden toplamı kestirebilirsiniz.
 - [ ] Elektrik kesilir ya da Pi yeniden başlarsa aynı komutu tekrar verin; biten videolar atlanır.
 - [ ] Aşamaları ayrı ayrı da çalıştırabilirsiniz: `bash pi/run_pi.sh roi`, sonra `e2e`, sonra `full`.
 
@@ -91,10 +92,10 @@ Dizüstündeki mevcut ortamda, depo klasöründe (yeni betikleri almak için ön
 
 Betik bitince şunları yazdırır; kontrol edin:
 
-- [ ] `pi_vs_dizustu.txt` içinde **`New outcomes seen in no reference repetition: 0`**. Bu, Pi'nin okuma sonuçlarının dizüstüyle kare kare aynı olduğunu gösterir.
-  - 0 değilse `frame_mismatches.csv` hangi ROI'lerin farklı olduğunu listeler. Hata değil, raporlanacak bir bulgudur; bana gönderin.
+- [ ] `pi_vs_dizustu.txt`: `New outcomes seen in no reference repetition` sayısı **sıfır olmayabilir**. Makaledeki ölçümde 22.801 ROI'nin 1.568'inde (%6,9) en az bir yöntem farklı sonuç verdi; kazanılan ve kaybedilen okumalar dengeliydi. Olası neden, iki platformda video karelerinin çözülmesindeki küçük piksel farkları (doğrulanmadı).
+  - Asıl kontrol toplamlar: doğru geçiş sayıları dizüstüyle en fazla ±2, doğru ROI sayıları en fazla %0,3 farklı olmalı (`machine_comparison.csv`).
   - Dizüstünün kendi tekrarları arasında da 1 ROI farklı (OpenCV + CLAHE + LIME, aynı doğru sonuca farklı aşamada ulaşıyor). Karşılaştırma bu yüzden beş dizüstü tekrarının tümüne karşı yapılıyor.
-- [ ] `machine_comparison.csv`: her yapılandırma için Pi / dizüstü CPU oranı. Doğru geçiş ve doğru ROI sayıları iki sütunda aynı olmalı.
+- [ ] `machine_comparison.csv`: her yapılandırma için Pi / dizüstü CPU oranı (makalede 1,36–3,30) ve iki makinenin doğru geçiş / doğru ROI sayıları.
 - [ ] Sıcaklık özeti: `Kısma bayrakları: 0x0 -> SORUN YOK`. Uyarı varsa süreler etkilenmiş olabilir; bana yazın.
 
 ## H. Bana gönderilecekler
