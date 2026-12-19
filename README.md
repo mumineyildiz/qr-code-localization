@@ -1,6 +1,6 @@
 # QR Code Reading under Print Degradation and Variable Illumination
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25103979.svg)](https://doi.org/10.5281/zenodo.25103979)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25103978.svg)](https://doi.org/10.5281/zenodo.25103978)
 
 Data, code and raw results for the article
 
@@ -130,7 +130,7 @@ python experiments/analysis_degradation_continuity.py \
 
 If you use the videos, annotations or code, please cite the article and the archived dataset:
 
-> M. Yıldız and A. Coşgun Şamakon, *QR code reading under print degradation and variable illumination: videos, annotations, code and results*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25103979
+> M. Yıldız and A. Coşgun Şamakon, *QR code reading under print degradation and variable illumination: videos, annotations, code and results*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25103978
 
 ## License
 
