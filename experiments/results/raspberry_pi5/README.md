@@ -1,6 +1,6 @@
 # Raspberry Pi 5 results
 
-Results of the embedded experiments in the manuscript (Raspberry Pi 5, 8 GB, Ubuntu 24.04 LTS 64-bit,
+Results of the embedded experiments in the manuscript (Raspberry Pi 5, 8 GB, Ubuntu 26.04 64-bit, Linux 7.0.0-1024-raspi,
 one pinned core, one repetition). Produced with `pi/run_pi.sh` (see `pi/KONTROL_LISTESI.md`).
 
 | File | Content | Manuscript |

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Raspberry Pi 5 (8 GB; 64-bit Raspberry Pi OS veya Ubuntu 24.04) kurulumu:
+# Raspberry Pi 5 (8 GB; 64-bit Raspberry Pi OS veya Ubuntu 26.04) kurulumu:
 # depo + Python 3.11 ortamı + kütüphaneler + WeChat modelleri + DATASET klasörü + kısa deneme.
 # Kullanım:  bash setup_pi.sh            (varsayılan klasör: ~/qr-pi)
 # Ayarlar (isteğe bağlı ortam değişkenleri):

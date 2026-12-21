@@ -141,6 +141,6 @@ Code: MIT License (`LICENSE`). Videos, annotations and result files: Creative Co
 All times are thread processor times (`thread_time_ns()`) of one process pinned to one core; wall-clock times were recorded as well.
 
 - **Region level (laptop, five repetitions; Raspberry Pi 5, one repetition):** preprocessing and decoding of ROIs extracted in advance from the reference annotations. Video reading and ROI extraction are not timed.
-- **End to end, two-stage (Raspberry Pi 5, Ubuntu 24.04 LTS):** OpenCV QR localization on each frame plus the region pipelines of every ROI in that frame. ROI cropping, inter-frame track assignment and bookkeeping are not timed. Reads are assigned to the fully visible reference print that contains the centre of the tracked ROI.
+- **End to end, two-stage (Raspberry Pi 5, Ubuntu 26.04, Linux 7.0):** OpenCV QR localization on each frame plus the region pipelines of every ROI in that frame. ROI cropping, inter-frame track assignment and bookkeeping are not timed. Reads are assigned to the fully visible reference print that contains the centre of the tracked ROI.
 - **End to end, full frame (Raspberry Pi 5):** each decoder searches the whole frame. Reads are assigned to the reference print that contains the centre of the decoded quadrilateral, or to the only fully visible print when no position is returned.
 - Video decoding is timed separately and is not part of the frame times. Camera acquisition and power were not measured.

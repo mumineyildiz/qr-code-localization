@@ -29,7 +29,7 @@ okuma sonuçları tekrardan tekrara değişmedi. Bu yüzden Pi'de tek tekrar yet
 
 ## B. İşletim sistemi
 
-- [ ] Raspberry Pi Imager ile 64-bit bir işletim sistemi yazın: **Raspberry Pi OS Lite (64-bit)** ya da **Ubuntu 24.04 LTS (64-bit)**. Makaledeki ölçümler Ubuntu 24.04 ile yapıldı. Masaüstü sürümleri de olur ama arka plan yükü daha fazladır.
+- [ ] Raspberry Pi Imager ile 64-bit bir işletim sistemi yazın: **Raspberry Pi OS Lite (64-bit)** ya da **Ubuntu 26.04 (64-bit)**. Makaledeki ölçümler Ubuntu 26.04 (Linux 7.0.0-1024-raspi) ile yapıldı. Masaüstü sürümleri de olur ama arka plan yükü daha fazladır.
 - [ ] Ubuntu'da `vcgencmd` yoksa: `sudo apt install libraspberrypi-bin`
 - [ ] Imager ayarlarında: kullanıcı adı ve parola, Wi-Fi (gerekiyorsa), **SSH açık**.
 - [ ] Pi'yi açın ve dizüstünden bağlanın: `ssh kullanici@raspberrypi.local`
